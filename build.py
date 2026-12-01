@@ -6,6 +6,7 @@
                         終わったイベントも data/archive.json に残し、「今年は終了」のページとして残す
   venue/<slug>.html     施設ごとの子連れガイド（data/venues.json：駐車場・ベビーカー・授乳室・食事など）
   feature/<slug>.html   特集ページ（data/features.json で定義）
+                        "guide": true の特集はイベント一覧ではない読み物（data/guides/<slug>.html と .json）
   sitemap.xml           lastmod は中身が変わったページだけ更新する（data/lastmod.json に記録）
   data/pages.json       イベント id → ページのファイル名（app.js が使う）
   index.html の「エリア・特集から探す」の部分（BUILD:EXPLORE の印の間）と、
@@ -18,6 +19,7 @@ import hashlib
 import html
 import json
 import re
+import urllib.parse
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -669,7 +671,76 @@ def feature_match(ev, rule):
     return True
 
 
+def guide_list_html(places):
+    """読み物特集（一時預かりなど）の一覧。data-a は [0歳,1〜2歳,3歳以上] の受け入れ（絞り込み用）"""
+    rows = []
+    for p in places:
+        attrs = f' data-a="{"".join(str(x) for x in p["a"])}"'
+        attrs += " data-space" if p.get("space") else ""
+        attrs += " data-known" if p.get("known") else ""
+        tags = f'<span class="az-kind">{e(p["k"])}</span>'
+        if p.get("space"):
+            tags += '<span class="az-space">★専用スペース</span>'
+        if p.get("dare"):
+            tags += '<span class="az-dare">誰でも通園も</span>'
+        q = urllib.parse.quote(f'厚木市{p["addr"].split(" ")[0]} {p["n"]}')
+        rule = p.get("rule") or ""
+        if rule:
+            rule_html = f'<p class="az-rule">{e(rule)}</p>'
+        else:
+            rule_html = '<p class="az-rule az-none">予約の時期・締切は公開されていません。電話で確認してください。</p>'
+        if p.get("extra"):
+            rule_html += f'<p class="az-rule">{e(p["extra"])}</p>'
+        src = list(p.get("src") or []) + [["市の一覧", "https://www.city.atsugi.kanagawa.jp/soshiki/hoikuka/16/20228.html"]]
+        src_html = "・".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>' for t, u in src)
+        rows.append(f"""    <article class="az-en"{attrs}>
+      <div class="az-head"><h3>{e(p["n"])}</h3>{tags}</div>
+      <p class="az-meta"><span>厚木市{e(p["addr"])}</span><span>受入 {e(p["age"])}</span><a href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener">地図</a></p>
+      <p class="az-tel">☎ 046-{e(p["tel"])}</p>
+      {rule_html}
+      <p class="az-src">出典：{src_html}</p>
+    </article>""")
+    return '    <div class="az-list">\n' + "\n".join(rows) + "\n    </div>"
+
+
+def build_guide_page(ft, updated):
+    """イベントの一覧ではない、読み物の特集。中身は data/guides/<slug>.html、一覧は data/guides/<slug>.json"""
+    prefix = "../"
+    slug = ft["slug"]
+    body_src = (ROOT / "data/guides" / f"{slug}.html").read_text(encoding="utf-8")
+    data_path = ROOT / "data/guides" / f"{slug}.json"
+    data = json.loads(data_path.read_text(encoding="utf-8")) if data_path.exists() else {"places": []}
+    places = data.get("places", [])
+    checked = data.get("checked", "")
+    checked_jp = f"{int(checked[:4])}年{int(checked[5:7])}月{int(checked[8:10])}日" if len(checked) == 10 else ""
+    body_src = (body_src.replace("<!--LIST-->", guide_list_html(places))
+                .replace("<!--COUNT-->", str(len(places)))
+                .replace("<!--CHECKED-->", checked_jp))
+    body = f"""  <header class="cover">
+    <p class="eyebrow">特集・子育てに役立つ情報</p>
+    <h1>{e(ft["h1"])}</h1>
+    <p class="intro">{ft["intro_html"] if ft.get("intro_html") else e(ft["intro"])}</p>
+    <p class="meta">{e(checked_jp)}調べ　／　{len(places)}か所掲載</p>
+  </header>
+  <main class="guide-page">
+{body_src}
+  </main>"""
+    jsonld = []
+    if ft.get("faq"):
+        jsonld.append({
+            "@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                           for q, a in ft["faq"]],
+        })
+    crumbs = [("トップ", ""), (ft["h1"], f"feature/{slug}.html")]
+    return page(title=f"{ft['title']}｜{SITE_NAME}", description=ft["description"],
+                path=f"feature/{slug}.html", body=body, prefix=prefix, og_type="article",
+                jsonld=jsonld, crumbs=crumbs), None
+
+
 def build_feature_page(ft, events, today, updated, range_end):
+    if ft.get("guide"):
+        return build_guide_page(ft, updated)
     prefix = "../"
     matched = [x for x in events if feature_match(x, ft.get("match", {}))]
     if matched:
@@ -710,7 +781,7 @@ def build_explore(events, feature_counts):
         for c, s in CITIES
     )
     feats = " ".join(
-        f'<a class="chip-link" href="feature/{slug}.html">{e(label)}<span class="n">{n}</span></a>'
+        f'<a class="chip-link" href="feature/{slug}.html">{e(label)}' + (f'<span class="n">{n}</span>' if n is not None else "") + '</a>'
         for slug, label, n, show in feature_counts if show
     )
     return f"""<section class="explore" id="explore">
@@ -816,7 +887,7 @@ def main():
         pages[path] = text
         (ROOT / path).write_text(text, encoding="utf-8")
         urls.append(path)
-        feature_counts.append((ft["slug"], ft["label"], n, n > 0 or not ft.get("hideWhenEmpty")))
+        feature_counts.append((ft["slug"], ft["label"], n, n is None or n > 0 or not ft.get("hideWhenEmpty")))
 
     index_path = ROOT / "index.html"
     index = index_path.read_text(encoding="utf-8")

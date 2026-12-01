@@ -617,3 +617,59 @@ main { padding-block: 4px 32px; }
 .feature-venues ul { margin: 0; padding-left: 1.2em; font-size: 14px; line-height: 1.7; }
 .feature-venues li span { display: block; color: var(--muted, #666); font-size: 13px; }
 .notice.ended { font-weight: 700; }
+
+/* ---------- 読み物の特集（一時預かりなど：feature/ichiji-azukari.html） ---------- */
+.guide-page { padding-bottom: 24px; }
+.guide-page p { margin: 0 0 8px; }
+.az-sec { margin-top: 30px; }
+.az-band { background: var(--green); color: var(--green-ink); font-family: var(--display); font-weight: 400; font-size: 18px; line-height: 1.5; padding: 5px 12px; margin: 0 0 14px; text-wrap: balance; }
+.az-band small { font-family: var(--body); font-size: 12px; margin-left: 8px; }
+.az-mk { background: linear-gradient(transparent 55%, var(--marker) 55%); }
+.az-facts, .az-steps { list-style: none; margin: 0; padding: 0; }
+.az-facts li { display: grid; grid-template-columns: 2.6em 1fr; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+.az-facts li:first-child { border-top: 1px solid var(--hair); }
+.az-n { font-family: var(--display); font-size: 26px; line-height: 1; color: var(--green); }
+.az-facts b, .az-steps b { display: block; font-size: 16px; }
+.az-facts p, .az-steps p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.az-tbl { overflow-x: auto; }
+.az-tbl table { border-collapse: collapse; width: 100%; min-width: 500px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.az-tbl th, .az-tbl td { border: 1px solid var(--hair); padding: 7px 9px; text-align: right; }
+.az-tbl th { background: var(--green-tint); text-align: center; }
+.az-tbl td:first-child { text-align: left; }
+.az-big { font-weight: 700; font-size: 16px; }
+.az-notes { font-size: 13px; color: var(--muted); padding-left: 1.2em; margin: 10px 0 0; }
+.az-steps li { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--hair); }
+.az-when { font-family: var(--display); font-size: 14px; line-height: 1.4; color: var(--green); }
+.az-callout { border: 2px solid var(--rule); padding: 10px 14px; margin-top: 14px; font-size: 14px; }
+.az-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 10px; }
+.az-filters[hidden] { display: none; }
+.az-lbl { font-size: 12px; color: var(--muted); margin-left: 4px; }
+.az-chip { font: inherit; font-size: 13px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); padding: 3px 11px; border-radius: 999px; cursor: pointer; }
+.az-chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.az-count { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+.az-en { padding: 14px 0; border-bottom: 1px solid var(--hair); }
+.az-en[hidden] { display: none; }
+.az-list .az-en:first-child { border-top: 2px solid var(--rule); }
+.az-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.az-head h3 { margin: 0; font-size: 17px; line-height: 1.4; }
+.az-kind { font-size: 11px; border: 1px solid var(--muted); color: var(--muted); padding: 0 6px; white-space: nowrap; }
+.az-space { font-size: 11px; background: var(--marker); color: var(--ink); font-weight: 700; padding: 0 6px; white-space: nowrap; }
+.az-dare { font-size: 11px; border: 1px solid var(--green); color: var(--green); padding: 0 6px; white-space: nowrap; }
+.az-meta { display: flex; flex-wrap: wrap; gap: 0 14px; font-size: 13px; color: var(--muted); margin: 4px 0 2px !important; }
+.az-tel { font-weight: 700; font-size: 16px; margin: 0 0 4px !important; font-variant-numeric: tabular-nums; }
+.az-rule { font-size: 14px; margin: 0 0 4px !important; }
+.az-none { color: var(--muted); }
+.az-src { font-size: 12px; color: var(--muted); margin: 0 !important; }
+.az-small { font-size: 12px; color: var(--muted); margin-top: 10px !important; }
+.az-alt { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; }
+.az-alt > div { border-top: 3px solid var(--green); padding-top: 6px; min-width: 0; }
+.az-alt h3 { margin: 0 0 4px; font-size: 16px; }
+.az-alt p { font-size: 13.5px; color: var(--muted); }
+.az-alt b { color: var(--ink); }
+.az-ask { list-style: none; margin: 0; padding: 0; columns: 2 260px; column-gap: 24px; }
+.az-ask li { break-inside: avoid; position: relative; padding: 5px 0 5px 1.6em; font-size: 14px; }
+.az-ask li::before { content: ""; position: absolute; left: 0; top: .7em; width: .9em; height: .9em; border: 1.5px solid var(--ink); }
+.az-srcs { border-top: 1px solid var(--hair); padding-top: 10px; font-size: 13px; color: var(--muted); }
+.az-srcs h2 { font-size: 14px; margin: 0 0 4px; color: var(--ink); }
+.az-srcs ul { padding-left: 1.2em; margin: 0 0 6px; }
+@media (max-width: 520px) { .az-steps li { grid-template-columns: 1fr; gap: 2px; } }
