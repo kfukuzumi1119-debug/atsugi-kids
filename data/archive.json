@@ -152,8 +152,7 @@
    "city": "厚木市",
    "venue": "本厚木駅北口広場・南口駅前広場・南口歩道橋周辺",
    "start": "2026-11-06",
-   "end": "2027-01-01",
-   "dateNote": "点灯期間は2026年10月24日〜2027年1月11日（このサイトでは対象期間内の分を表示）",
+   "end": "2027-01-11",
    "time": "16:30〜22:00",
    "age": "どなたでも",
    "ages": [
@@ -270,8 +269,8 @@
     "2026-11-21"
    ],
    "start": "2026-11-21",
-   "end": "2027-01-01",
-   "dateNote": "点灯式・フード出店・音楽ステージは11月21日のみ。イルミネーション自体は2027年1月11日まで点灯（このサイトでは対象期間内の分を表示）",
+   "end": "2027-01-11",
+   "dateNote": "点灯式・フード出店・音楽ステージは11月21日のみ。イルミネーション自体は2027年1月11日まで点灯。",
    "time": "点灯式17:30〜。11月21日は音楽ステージ11:45〜16:15、フード出店10:00〜。点灯期間中は16:30〜21:00点灯",
    "age": "対象年齢の制限なし",
    "ages": [
@@ -379,8 +378,8 @@
    "city": "海老名市",
    "venue": "海老名駅周辺（自由通路・海老名中央公園・西口プロムナード・ビナウォークほか）",
    "start": "2026-11-01",
-   "end": "2027-01-01",
-   "dateNote": "点灯期間は2026年11月1日〜2027年2月14日（このサイトでは対象期間内の分を表示）",
+   "end": "2027-02-14",
+   "dateNote": "点灯期間は2026年11月1日〜2027年2月14日。",
    "time": "点灯17:00〜22:00（12月は16:00〜22:00）",
    "age": "どなたでも",
    "ages": [
@@ -1641,18 +1640,18 @@
  },
  "yamato-sirius-tegata": {
   "ev": {
-   "id": "yamato-sirius-tegata-1203",
-   "title": "屋内こども広場のてがたアート（12月）",
+   "id": "yamato-sirius-tegata-1222",
+   "title": "たんじょうび手形をとろう（1・2歳向け）",
    "category": "体験・工作",
    "city": "大和市",
-   "venue": "大和市文化創造拠点シリウス 屋内こども広場 多目的室",
+   "venue": "文化創造拠点シリウス 屋内こども広場 多目的室（大和駅から徒歩3分）",
    "dates": [
-    "2026-12-03"
+    "2026-12-22"
    ],
-   "start": "2026-12-03",
-   "end": "2026-12-03",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
    "time": "10:00〜11:00",
-   "age": "0〜3歳と保護者",
+   "age": "2024年12月生まれ（2歳）・2025年12月生まれ（1歳）の子どもと保護者",
    "ages": [
     "baby",
     "kinder"
@@ -1660,14 +1659,15 @@
    "free": true,
    "fee": "無料",
    "reserve": "closed",
-   "reserveNote": "申込10/30(金)10:00〜11/4(水)12:00。窓口・電話またはGoogleフォーム",
-   "summary": "子どもの手形を使ったアート作品を作る工作イベントです。",
-   "tip": "対象は0〜3歳です。申込期間が短いので、参加したい場合は早めに申し込むと安心です。",
-   "url": "https://yamato-bunka.jp/plaza/2026/013896.html",
-   "source": "大和市文化創造拠点シリウス公式"
+   "reserveNote": "申込期間は11月16日10時〜11月20日12時",
+   "summary": "手形アートと簡単なお誕生会を組み合わせた、1歳・2歳の誕生月の子ども向け工作企画です。",
+   "tip": "対象年齢外のきょうだいは有料の保育室を別途申し込めば利用できます。服が汚れる可能性があるため、必要に応じて着替えを持参すると安心です。",
+   "url": "https://yamato-bunka.jp/plaza/2026/013925.html",
+   "source": "大和市文化創造拠点シリウス"
   },
   "aliases": [
-   "yamato-sirius-tegata-1203"
+   "yamato-sirius-tegata-1203",
+   "yamato-sirius-tegata-1222"
   ]
  },
  "honatsugi-mylord-handmade-market": {
@@ -2531,11 +2531,12 @@
    "dates": [
     "2026-11-12",
     "2026-11-26",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-22"
    ],
    "start": "2026-11-12",
-   "end": "2026-12-10",
-   "dateNote": "毎月木曜に開催（11月12日・26日、12月10日）",
+   "end": "2026-12-22",
+   "dateNote": "毎月木曜に開催（11月12日・26日、12月10日・22日）",
    "time": "10:30〜11:30",
    "age": "未就園児と保護者",
    "ages": [
@@ -2681,8 +2682,8 @@
    "city": "海老名市",
    "venue": "海老名中央公園 特設会場",
    "start": "2026-12-12",
-   "end": "2027-01-01",
-   "dateNote": "実際の営業期間は2026年12月12日〜2027年2月14日（1月1日は運営休止。このサイトでは対象期間内の分を表示）",
+   "end": "2027-02-14",
+   "dateNote": "実際の営業期間は2026年12月12日〜2027年2月14日（1月1日は運営休止）。",
    "time": "平日14:00〜19:00、土日祝11:00〜20:00（最終受付は終了1時間前）",
    "age": "満4歳以上（未就学児は18歳以上の保護者同伴が必要）",
    "ages": [
@@ -4557,8 +4558,8 @@
    "city": "伊勢原市",
    "venue": "大山阿夫利神社",
    "start": "2027-01-01",
-   "end": "2027-01-02",
-   "dateNote": "初詣期間は2027年1月1日〜7日頃（このサイトでは対象期間内の分を表示）",
+   "end": "2027-01-07",
+   "dateNote": "初詣期間は2027年1月1日〜7日頃。1月1日は歳旦祭・福餅配布、1月7日は七草粥の筒粥祭・引目祭が行われる。",
    "age": "どなたでも（参道に階段が多く体力が必要）",
    "ages": [
     "school"
@@ -4573,6 +4574,471 @@
   },
   "aliases": [
    "isehara-oyama-hatsumode"
+  ]
+ },
+ "ayase-soutetsubus-stamp-rally": {
+  "ev": {
+   "id": "ayase-soutetsubus-stamp-rally-2026",
+   "title": "そうペンとぐるっと！お出かけスタンプラリー",
+   "category": "おでかけ",
+   "city": "綾瀬市",
+   "venue": "相鉄バス綾瀬営業所・旭営業所・横浜営業所",
+   "start": "2026-12-01",
+   "end": "2027-01-31",
+   "dateNote": "缶バッジの引換は2027年2月7日まで可能",
+   "time": "9:30〜17:00（スタンプ帳配布・引換時間）",
+   "age": "全年齢（相鉄バスのデジタル乗車券が必要）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "スタンプ帳自体は無料だが、移動にはデジタル乗車券「RYDE PASS」（1日乗り放題：大人600円・小児200円）が必要",
+   "reserve": "none",
+   "summary": "相鉄バスのキャラクター「そうペン」のスタンプ帳を持って、綾瀬・旭・横浜の3営業所を巡るスタンプラリー。",
+   "tip": "バス移動がメインの企画なので、バス好きの子にぴったり。スタンプ帳は数量限定なので早めの入手がおすすめ。",
+   "url": "https://iko-yo.net/events/614224",
+   "source": "いこーよ"
+  },
+  "aliases": [
+   "ayase-soutetsubus-stamp-rally-2026"
+  ]
+ },
+ "ebina-onkokan-sharyoannai-kikakuten": {
+  "ev": {
+   "id": "ebina-onkokan-sharyoannai-kikakuten",
+   "title": "第46回 海老名市温故館企画展「沿線案内の世界」",
+   "category": "室内・学び",
+   "city": "海老名市",
+   "venue": "海老名市温故館",
+   "start": "2026-12-01",
+   "end": "2027-02-28",
+   "dateNote": "12/7(月)と年末年始は休館。12/20(土)10:30〜に展示解説あり",
+   "time": "9:00〜17:15（入館16:45まで）",
+   "age": "幼児〜大人",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "大正〜昭和前期に鉄道会社が発行した「沿線案内」のパンフレットなどを集めた企画展。",
+   "tip": "電車好きの子にはたまらない展示内容。展示解説日に行くとより楽しめる。",
+   "url": "https://iko-yo.net/event_lites/detail/41030",
+   "source": "いこーよ"
+  },
+  "aliases": [
+   "ebina-onkokan-sharyoannai-kikakuten"
+  ]
+ },
+ "yamato-nishitsuruma-jidokan-kousaku": {
+  "ev": {
+   "id": "yamato-nishitsuruma-jidokan-kousaku",
+   "title": "西鶴間児童館だより（クリスマス工作・干支工作ほか）",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "西鶴間児童館",
+   "start": "2026-12-04",
+   "end": "2027-02-03",
+   "dateNote": "12月3日〜24日と1月6日〜2月3日の期間中に複数回実施（12/28〜1/5は休館、毎週月曜休館）。工作受付は16:00まで",
+   "age": "0歳〜大人（工作は主に未就学児・小学生向け）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "none",
+   "summary": "児童館でクリスマス工作や干支工作、伝承あそびなどを季節ごとに楽しめる定番プログラム。",
+   "tip": "入館時に手洗いが必要なのでハンカチ・タオルを持参すると安心。材料がなくなると終了するので早めの来館がおすすめ。",
+   "url": "https://iko-yo.net/event_lites/detail/41121",
+   "source": "いこーよ"
+  },
+  "aliases": [
+   "yamato-nishitsuruma-jidokan-kousaku"
+  ]
+ },
+ "atsugi-zennikusai": {
+  "ev": {
+   "id": "atsugi-zennikusai-2026",
+   "title": "第1回 全肉祭 in 神奈川",
+   "category": "お祭り",
+   "city": "厚木市",
+   "venue": "厚木中央公園",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "10:00〜21:00",
+   "age": "子どもから大人まで",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "入場は要確認（飲食は有料）",
+   "reserve": "none",
+   "summary": "全国から肉料理の屋台約60店舗が集まるグルメイベントで、企業ブースの無料体験やステージ企画も行われる。",
+   "tip": "大型エア遊具や射的、スーパーボールすくいなどの子ども向け縁日コーナーもあるので、食事だけでなく遊びも楽しめる。",
+   "url": "https://atsugi-lab.com/event-zennikusai-atsugi-2026/",
+   "source": "厚木らぼ"
+  },
+  "aliases": [
+   "atsugi-zennikusai-2026"
+  ]
+ },
+ "ebina-odakyu-fff": {
+  "ev": {
+   "id": "ebina-odakyu-fff-2026",
+   "title": "おだきゅう Family Fun フェスタ 2026",
+   "category": "体験・工作",
+   "city": "海老名市",
+   "venue": "海老名中央公園（海老名駅東口すぐ）",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "age": "子どもから家族で",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "入場無料（一部有料コンテンツあり）",
+   "reserve": "check",
+   "summary": "小田急電鉄主催の鉄道系ファミリーイベントで、仕事体験やロボットプログラミング体験、キャラクターステージなど約70ブースが並ぶ。",
+   "tip": "鉄道好きの子どもに人気が高く混雑しやすいので、午前中の早い時間の来場がおすすめ。",
+   "url": "https://report.iko-yo.net/articles/29307",
+   "source": "小田急電鉄/いこーよ"
+  },
+  "aliases": [
+   "ebina-odakyu-fff-2026"
+  ]
+ },
+ "yamato-sirius-mukashibanashi-kai": {
+  "ev": {
+   "id": "yamato-sirius-mukashibanashi-kai-1205",
+   "title": "昔ばなしをきく会",
+   "category": "室内・学び",
+   "city": "大和市",
+   "venue": "シリウス4階図書館 健康テラス",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "14:00〜14:45（13:40開場）",
+   "age": "幼児（定員25名）〜大人",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "none",
+   "reserveNote": "申込不要、幼児枠は定員25名",
+   "summary": "大和おはなしの会による、絵本の読み聞かせとは違う「語り」で昔話などを聞かせてくれる会。",
+   "tip": "幼児から大人まで一緒に楽しめる内容。申込不要で直接会場に行けば参加できる。",
+   "url": "https://iko-yo.net/event_lites/detail/40480",
+   "source": "いこーよ"
+  },
+  "aliases": [
+   "yamato-sirius-mukashibanashi-kai-1205"
+  ]
+ },
+ "ayase-kouenhiroba": {
+  "ev": {
+   "id": "ayase-kouenhiroba-1210",
+   "title": "公園ひろば",
+   "category": "自然・外遊び",
+   "city": "綾瀬市",
+   "venue": "寺尾中央公園／小園西公園（週替わり）",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17"
+   ],
+   "start": "2026-12-10",
+   "end": "2026-12-17",
+   "dateNote": "毎週木曜開催。第2木曜は寺尾中央公園、第3木曜は小園西公園（第1木曜の蓼川公園は開催済み）",
+   "time": "10:30〜11:00",
+   "age": "生後3か月以上の乳幼児と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "none",
+   "summary": "綾瀬市内の公園を会場に、子育て支援センターの職員と一緒に外遊びを楽しむ屋外プログラム。",
+   "tip": "公園に駐車場がないため、近隣から徒歩やベビーカーでの来場がすすめられる。",
+   "url": "https://www.city.ayase.kanagawa.jp/soshiki/kodomokatesenta/kosodateshiensite/4/2/572.html",
+   "source": "綾瀬市子育て支援センター"
+  },
+  "aliases": [
+   "ayase-kouenhiroba-1210"
+  ]
+ },
+ "ebina-vinamachi-violin-concert": {
+  "ev": {
+   "id": "ebina-vinamachi-violin-concert-1211",
+   "title": "0歳から♪ヴァイオリンの生演奏×親子音楽",
+   "category": "室内・学び",
+   "city": "海老名市",
+   "venue": "ビナまちリビング（ビナウォーク五番館M2階）",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "time": "10:30〜11:15（その後12:00頃まで自由交流）",
+   "age": "0〜3歳と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": false,
+   "fee": "親子1組1,700円（税込）",
+   "reserve": "required",
+   "reserveNote": "海老名市公式LINEから申込み。定員10組",
+   "summary": "ヴァイオリンの生演奏を聴きながら童謡を歌ったり体を動かしたりする、0〜3歳向けの親子音楽プログラム。",
+   "tip": "会場内でのおむつ替え・授乳に対応しているとされ、小さな赤ちゃん連れでも参加しやすい。定員10組と少人数制なので早めの申込みがおすすめ。",
+   "url": "https://iko-yo.net/events/597344",
+   "source": "いこーよ"
+  },
+  "aliases": [
+   "ebina-vinamachi-violin-concert-1211"
+  ]
+ },
+ "atsugi-seishonen-robot-programming": {
+  "ev": {
+   "id": "atsugi-seishonen-robot-programming-2026",
+   "title": "2026年度 ロボットプログラミング",
+   "category": "体験・工作",
+   "city": "厚木市",
+   "venue": "神奈川県立青少年センター科学部（プロミティあつぎビル2階）",
+   "dates": [
+    "2026-12-12",
+    "2026-12-27"
+   ],
+   "start": "2026-12-12",
+   "end": "2026-12-27",
+   "age": "小中学生",
+   "ages": [
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "required",
+   "reserveNote": "神奈川県電子申請システムで事前申込（抽選制）",
+   "summary": "ビジュアルプログラミングでロボットを動かし、迷路やロボットバトルなどの課題に挑戦する体験会。",
+   "tip": "本厚木駅から徒歩4分と通いやすい場所。プログラミング未経験の子でも参加しやすい内容。",
+   "url": "https://iko-yo.net/event_lites/detail/34666",
+   "source": "いこーよ"
+  },
+  "aliases": [
+   "atsugi-seishonen-robot-programming-2026"
+  ]
+ },
+ "ayase-nenreibetsu-salon": {
+  "ev": {
+   "id": "ayase-nenreibetsu-salon-1214",
+   "title": "年齢別サロン（よちよちサロン・赤ちゃんサロン）",
+   "category": "室内・学び",
+   "city": "綾瀬市",
+   "venue": "保健福祉プラザ",
+   "dates": [
+    "2026-12-14",
+    "2026-12-24"
+   ],
+   "start": "2026-12-14",
+   "end": "2026-12-24",
+   "dateNote": "よちよちサロン（歩ける子〜1歳11か月）は第2月曜（12/14）、赤ちゃんサロン（2か月〜未歩行）は第4木曜（12/24）に開催",
+   "time": "10:00〜11:30（赤ちゃんサロンのみ13:30〜15:00）",
+   "age": "2か月〜1歳11か月と保護者（年齢別に2コース）",
+   "ages": [
+    "baby"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "check",
+   "summary": "綾瀬市子育て支援センターが年齢ごとに分けて開く交流サロンで、同じ月齢・年齢の親子同士が交流できる。",
+   "tip": "月齢別に分かれているので、似た発達段階の子ども同士で遊ばせたい場合に向いている。",
+   "url": "https://www.city.ayase.kanagawa.jp/soshiki/kodomokatesenta/kosodateshiensite/4/2/1094.html",
+   "source": "綾瀬市子育て支援センター"
+  },
+  "aliases": [
+   "ayase-nenreibetsu-salon-1214"
+  ]
+ },
+ "ebina-vinawalk-xmas-ongakukai": {
+  "ev": {
+   "id": "ebina-vinawalk-xmas-ongakukai-1219",
+   "title": "クリスマス音楽会2026",
+   "category": "お祭り",
+   "city": "海老名市",
+   "venue": "ビナウォーク5番館1階 ビナステップ",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "11:00〜17:30",
+   "age": "記載なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "観覧無料",
+   "reserve": "none",
+   "summary": "ビナウォーク館内の広場で行われる、クリスマスシーズンの音楽ステージイベント。",
+   "tip": "長時間開催なので、買い物やお昼休憩の合間に立ち寄って一部だけ聴くという使い方もしやすい。",
+   "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/405",
+   "source": "ビナウォーク公式サイト"
+  },
+  "aliases": [
+   "ebina-vinawalk-xmas-ongakukai-1219"
+  ]
+ },
+ "ebina-vinawalk-xmas-frametree-kousaku": {
+  "ev": {
+   "id": "ebina-vinawalk-xmas-frametree-kousaku-1220",
+   "title": "クリスマスフレームツリーワークショップ",
+   "category": "体験・工作",
+   "city": "海老名市",
+   "venue": "ビナウォーク5番館2階 ビナワク広場",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "受付11:00〜、体験は12:00/13:00/14:00/15:00の4回制（各回15名）",
+   "age": "記載なし",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "要確認（当日館内で2,000円以上の購入レシート提示が参加条件）",
+   "reserve": "none",
+   "reserveNote": "事前予約不可。当日11時から会場受付で各回の整理券を先着60名に配布",
+   "summary": "フレーム型のミニクリスマスツリーを作れる、親子で参加しやすい季節限定の工作ワークショップ。",
+   "tip": "参加には当日ビナウォーク館内での買い物レシート提示が必要なので、持ち物を忘れずに。",
+   "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/406",
+   "source": "ビナウォーク公式サイト"
+  },
+  "aliases": [
+   "ebina-vinawalk-xmas-frametree-kousaku-1220"
+  ]
+ },
+ "ayase-ahirukurabu-xmaskai": {
+  "ev": {
+   "id": "ayase-ahirukurabu-xmaskai",
+   "title": "子育てサロン「あひるくらぶ」〜クリスマス会〜",
+   "category": "体験・工作",
+   "city": "綾瀬市",
+   "venue": "中央公民館",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "time": "10:00〜11:00",
+   "age": "未就学児と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "地域の子育てサロンが開くクリスマス会で、親子でふれあいながら季節の行事を楽しめる。",
+   "tip": "フェイスタオルを持参する必要があるので持ち物を忘れずに。申込・定員なしで参加しやすい。",
+   "url": "https://www.city.ayase.kanagawa.jp/soshiki/shogaigakushuka/kominkan_communitycenter/1/25270.html",
+   "source": "綾瀬市公式サイト"
+  },
+  "aliases": [
+   "ayase-ahirukurabu-xmaskai"
+  ]
+ },
+ "yamato-aeon-dome-planet-nenmatsu": {
+  "ev": {
+   "id": "yamato-aeon-dome-planet-nenmatsu-2026",
+   "title": "ドームプラネットとワークショップ（イオンモール大和）",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "イオンモール大和 1階 ライトコート",
+   "dates": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "time": "10:00〜18:00（12:00〜13:00休止）",
+   "age": "全年齢（小学2年生以下は保護者同伴）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "ドームプラネット1コンテンツ500円・2コンテンツ900円（2歳以下無料）、羊の絵付け体験1つ500円",
+   "reserve": "none",
+   "reserveNote": "予約不要、当日会場で受付",
+   "summary": "寝転んで360度映像を楽しめる移動式プラネタリウム「ドームプラネット」と、来年の干支「羊」の絵付け体験を同時に楽しめる年末恒例のイベント。",
+   "tip": "予約不要でふらっと立ち寄れるのが魅力。上映は入れ替え制で待ち時間が出ることもあるので、小さい子連れは時間に余裕をもって訪れたい。",
+   "url": "https://iko-yo.net/events/616097",
+   "source": "いこーよ"
+  },
+  "aliases": [
+   "yamato-aeon-dome-planet-nenmatsu-2026"
+  ]
+ },
+ "atsugi-mylord-shishimai": {
+  "ev": {
+   "id": "atsugi-mylord-shishimai-0102",
+   "title": "獅子舞がやってくる！",
+   "category": "お祭り",
+   "city": "厚木市",
+   "venue": "本厚木ミロード①正面入口前〜館内各所〜4階ミロにわ",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "①11:00〜、②14:00〜（各回約40分、1階〜4階を練り歩き）",
+   "age": "記載なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "none",
+   "summary": "お正月の縁起物として、獅子舞がミロード館内を練り歩きながら演舞を披露する新春恒例の催し。",
+   "tip": "館内を歩き回る形式なので、どのフロアにいても遭遇できる可能性がある。4階ミロにわでの演舞タイミングに合わせて待つのもおすすめ。",
+   "url": "https://www.odakyu-sc.com/honatsugi-mylord/eventcampaign/detail/273",
+   "source": "本厚木ミロード公式サイト"
+  },
+  "aliases": [
+   "atsugi-mylord-shishimai-0102"
+  ]
+ },
+ "yamato-kodomo-daigaku-obakeyashiki": {
+  "ev": {
+   "id": "yamato-kodomo-daigaku-obakeyashiki-0105",
+   "title": "大和こども市民大学「おばけ屋敷の裏側を知ろう！」",
+   "category": "室内・学び",
+   "city": "大和市",
+   "venue": "シリウス 601講習室",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "time": "14:00〜15:30",
+   "age": "大和市内在住・在学の小学4年生以上（空きがあれば市外も可）",
+   "ages": [
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "required",
+   "reserveNote": "申込締切2026年12月15日、定員15名（抽選）",
+   "summary": "「こわい」を演出するお仕事の工夫を学ぶ、子ども向けの職業体験型講座。",
+   "tip": "お化け屋敷の仕掛けを作る側の視点を学べる珍しい企画で、冬休みの自由研究にも使えそう。",
+   "url": "https://yamato-bunka.jp/learning/2026/014005.html",
+   "source": "大和市文化創造拠点シリウス"
+  },
+  "aliases": [
+   "yamato-kodomo-daigaku-obakeyashiki-0105"
   ]
  }
 }
