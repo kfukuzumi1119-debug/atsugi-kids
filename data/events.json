@@ -22,28 +22,6 @@
     "source": "いこーよ"
   },
   {
-    "id": "sagamihara-fureai-kaeru-2026",
-    "title": "秋季特別企画展「世界のカエル展〜ケロケロいろいろ大集合〜」",
-    "category": "室内・学び",
-    "city": "相模原市",
-    "venue": "相模川ふれあい科学館（アクアリウムさがみはら）",
-    "start": "2026-09-18",
-    "end": "2026-12-06",
-    "age": "どなたでも",
-    "ages": [
-      "baby",
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認（通常入館料）",
-    "reserve": "none",
-    "summary": "世界各地に生息するさまざまなカエルを地域ごとに紹介する特別展示です。",
-    "tip": "室内の科学館なので、雨の日のおでかけ先にぴったりです。生きものが好きな子におすすめです。",
-    "url": "https://sagamigawa-fureai.com/",
-    "source": "相模川ふれあい科学館公式"
-  },
-  {
     "id": "sagamihara-oyako-saru-2026",
     "title": "おやこサル",
     "category": "自然・外遊び",
@@ -123,6 +101,29 @@
     "tip": "雨の日のおでかけ先にも向いています。歴史や土器に興味がある子におすすめです。",
     "url": "https://sagamiharacitymuseum.jp/",
     "source": "相模原市立博物館公式"
+  },
+  {
+    "id": "atsugi-illumination-2026",
+    "title": "あつぎイルミネーション2026",
+    "category": "おでかけ",
+    "city": "厚木市",
+    "venue": "本厚木駅北口広場・南口駅前広場・南口歩道橋周辺",
+    "start": "2026-10-24",
+    "end": "2027-01-11",
+    "time": "16:30〜22:00",
+    "age": "どなたでも",
+    "ages": [
+      "baby",
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "none",
+    "summary": "本厚木駅周辺で冬の間続くイルミネーションです。駅前広場や歩道橋がライトで装飾されます。",
+    "tip": "本厚木駅のすぐそばなので、買い物や外食のついでに気軽に見られます。",
+    "url": "https://iko-yo.net/events/611637",
+    "source": "いこーよ"
   },
   {
     "id": "ebina-city-lights-2026",
@@ -232,7 +233,7 @@
     "city": "愛川町",
     "venue": "県立あいかわ公園 工芸工房村",
     "start": "2026-11-06",
-    "end": "2027-01-01",
+    "end": "2027-01-15",
     "dateNote": "通年実施の常設体験施設（月曜定休）",
     "time": "9:00〜17:00（11〜3月は16:30まで）、体験受付9:00〜12:00・13:00〜16:00",
     "age": "子どもから大人まで（内容により対象年齢あり）",
@@ -248,51 +249,6 @@
     "tip": "雨の日でも室内で楽しめます。小さな子には難しい工程もあるので、年齢にあった体験内容を電話で相談するとよいでしょう。",
     "url": "https://www.pref.kanagawa.jp/docs/u5r/cnt/f550/p12594.html",
     "source": "神奈川県観光情報サイト「旅たび相模」"
-  },
-  {
-    "id": "atsugi-illumination-2026",
-    "title": "あつぎイルミネーション2026",
-    "category": "おでかけ",
-    "city": "厚木市",
-    "venue": "本厚木駅北口広場・南口駅前広場・南口歩道橋周辺",
-    "start": "2026-11-06",
-    "end": "2027-01-11",
-    "time": "16:30〜22:00",
-    "age": "どなたでも",
-    "ages": [
-      "baby",
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "none",
-    "summary": "本厚木駅周辺で冬の間続くイルミネーションです。駅前広場や歩道橋がライトで装飾されます。",
-    "tip": "本厚木駅のすぐそばなので、買い物や外食のついでに気軽に見られます。",
-    "url": "https://iko-yo.net/events/611637",
-    "source": "いこーよ"
-  },
-  {
-    "id": "ebina-exe-30th-exhibit-2026",
-    "title": "EXE就役30周年記念展示",
-    "category": "室内・学び",
-    "city": "海老名市",
-    "venue": "ロマンスカーミュージアム",
-    "start": "2026-11-06",
-    "end": "2026-12-07",
-    "dateNote": "展示全体は2026年10月7日〜12月7日",
-    "age": "どなたでも",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認（通常の入館料が必要）",
-    "reserve": "none",
-    "summary": "小田急の特急車両「EXE」の就役30周年を記念した企画展で、歴史や車内サービスの変遷を紹介しています。",
-    "tip": "電車好きの子どもなら、常設展示とあわせて長い時間楽しめます。",
-    "url": "https://iko-yo.net/event_lites/detail/38328",
-    "source": "いこーよ"
   },
   {
     "id": "fujino-art-house-christmas-crafts-2026",
@@ -325,7 +281,7 @@
     "city": "大和市",
     "venue": "TOYLO PARK powered by リトルプラネット（イトーヨーカドー大和鶴間3階）",
     "start": "2026-11-09",
-    "end": "2027-01-01",
+    "end": "2027-01-06",
     "dateNote": "コラボ企画は2027年1月6日まで継続予定（このサイトでは対象期間内の分を表示）",
     "time": "10:00〜19:00（最終入場18:30）",
     "age": "0歳〜大人（幼児・小学生中心）",
@@ -778,10 +734,12 @@
     "venue": "伊勢原市立子ども科学館",
     "dates": [
       "2026-11-28",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-26",
+      "2027-01-09"
     ],
     "start": "2026-11-28",
-    "end": "2026-12-12",
+    "end": "2027-01-09",
     "dateNote": "11月28日(土)・12月12日(土)の2回開催、各日とも内容は同じ",
     "age": "親子向け",
     "ages": [
@@ -791,44 +749,12 @@
     "free": false,
     "fee": "要確認",
     "reserve": "required",
-    "reserveNote": "各日4組8名。11月1日からe-KANAGAWA電子申請で先着受付",
+    "reserveNote": "各日4組8名（1組2名）。11/28・12/12分は11月1日から、12/26・1/9分は12月1日からe-KANAGAWA電子申請で先着受付",
     "summary": "「エメラルド先生」が教える親子木工教室で、木材を使った製作を体験できる人気企画です。",
     "tip": "予約制のため、参加したい場合は早めに科学館へ申込方法を確認してください。",
     "url": "https://www.city.isehara.kanagawa.jp/kagakukan/",
     "source": "伊勢原市立子ども科学館公式",
     "time": "13:15〜15:15"
-  },
-  {
-    "id": "yamato-shimotsuruma-yokazou-2026",
-    "title": "下鶴間ふるさと館「ヨーカゾー」行事",
-    "category": "お祭り",
-    "city": "大和市",
-    "venue": "下鶴間ふるさと館",
-    "dates": [
-      "2026-11-28",
-      "2026-11-29",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "start": "2026-11-28",
-    "end": "2026-12-10",
-    "age": "どなたでも",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "none",
-    "summary": "12月8日に伝わる「ヨーカゾー」という行事にちなみ、目カゴを使った再現展示とパネル解説、スタンプラリーが行われます。",
-    "tip": "古民家での展示のため段差があります。スタンプラリーがあると子どもも飽きずに回れます。",
-    "url": "https://iko-yo.net/event_lites/detail/38484",
-    "source": "いこーよ"
   },
   {
     "id": "isehara-kagakukan-kirakira-stick",
@@ -837,7 +763,7 @@
     "city": "伊勢原市",
     "venue": "伊勢原市立子ども科学館",
     "start": "2026-11-28",
-    "end": "2027-01-02",
+    "end": "2027-01-15",
     "dateNote": "毎週土・日曜日・祝日に開催",
     "time": "11:00〜12:00、15:30〜16:20の2回制",
     "age": "4歳〜中学生",
@@ -1030,6 +956,29 @@
     "source": "いこーよ"
   },
   {
+    "id": "sagamiko-yamanami-illumination-2026",
+    "title": "さがみ湖やまなみイルミネーション",
+    "category": "おでかけ",
+    "city": "相模原市",
+    "venue": "県立相模湖公園・JR相模湖駅前広場",
+    "start": "2026-12-01",
+    "end": "2027-01-10",
+    "dateNote": "期間中は基本連日点灯。相模湖畔の「さがみ湖MORI MORI」で行われる「さがみ湖イルミリオン」とは別会場・別企画",
+    "age": "どなたでも",
+    "ages": [
+      "baby",
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "none",
+    "summary": "県立相模湖公園とJR相模湖駅前広場で行われる、冬の無料イルミネーション企画です。",
+    "tip": "相模湖駅前から公園まで歩いて行ける立地です。点灯時間や料金の公式情報がまだ確認できていないため、お出かけ前に相模原市へ確認すると安心です。",
+    "url": "https://ekitan.com/event/station-2174",
+    "source": "えきたん"
+  },
+  {
     "id": "zama-higashi-ohanashikai-1202",
     "title": "東地区文化センター「おはなし会」",
     "category": "室内・学び",
@@ -1102,56 +1051,6 @@
     "source": "いこーよ"
   },
   {
-    "id": "ario-hashimoto-nazotoki-christmas-2026",
-    "title": "周遊型謎解きゲーム「未完成のクリスマスツリー」",
-    "category": "体験・工作",
-    "city": "相模原市",
-    "venue": "アリオ橋本（相模原市緑区大山町1-22）",
-    "dates": [
-      "2026-12-05",
-      "2026-12-06"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "time": "10:00〜18:00（最終受付17:00）",
-    "age": "小さな子どもから大人まで",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "none",
-    "summary": "館内のクリスマス装飾やパネルを手がかりに全7問の謎を解く、親子で楽しめる周遊型のクリスマス企画。",
-    "tip": "館内を歩き回るのでベビーカーでも周りやすいが、休日は混み合うので開店直後の時間を狙うとスムーズ。",
-    "url": "https://iko-yo.net/events/615866",
-    "source": "いこーよ"
-  },
-  {
-    "id": "atsugi-iiyama-lightup-autumn-2026",
-    "title": "飯山ライトアップ＆秋のキャンペーン",
-    "category": "自然・外遊び",
-    "city": "厚木市",
-    "venue": "飯山白山森林公園 桜の広場／飯山観音長谷寺",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "age": "記載なし",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "check",
-    "summary": "飯山観音長谷寺周辺で紅葉や境内のライトアップを楽しめる、厚木市の秋恒例の企画です。",
-    "tip": "石段や山門のある境内のため、日が落ちると足元が見えにくくなる場所があり、歩きやすい靴での来訪がおすすめです。時間や内容の詳細は観光協会（046-240-1220）で確認するとよいでしょう。",
-    "url": "https://www.atsugi-kankou.jp/site/atsugi-flower/momijievent2026.html",
-    "source": "あつぎ観光なび"
-  },
-  {
     "id": "atsugi-library-bookstart-12",
     "title": "12月のブックスタート",
     "category": "室内・学び",
@@ -1214,7 +1113,7 @@
     "city": "厚木市",
     "venue": "子ども科学館 コスモシアター（厚木シティプラザ7階）",
     "start": "2026-12-05",
-    "end": "2027-01-01",
+    "end": "2027-01-15",
     "dateNote": "期間は2026年12月5日〜2027年2月23日（このサイトでは対象期間内の分を表示）。毎日15時「プラネタリウム おまえ うまそうだな」、水曜11時・土曜10時・日祝10時「きらきらタイム／ラビくんのうちゅうりょこう」、土日祝13時30分「ドラえもん 時間のひみつ」など曜日ごとに番組が異なる",
     "time": "回により異なる（各回45分、10時・水曜11時の回は30分）",
     "age": "対象年齢の制限なし",
@@ -1231,85 +1130,6 @@
     "tip": "番組は曜日や時間帯で内容が変わるため、お気に入りの作品の回を事前に確認してから行くとよい。観覧券は当日の先着販売のみ。",
     "url": "https://www.city.atsugi.kanagawa.jp/soshiki/seishonenka/kagakukan/home.html",
     "source": "厚木市公式サイト"
-  },
-  {
-    "id": "ebina-lalaport-christmas-market-2026",
-    "title": "ららぽーと海老名 presents 海老名クリスマスマーケット2026",
-    "category": "お祭り",
-    "city": "海老名市",
-    "venue": "海老名駅西口中心広場・プロムナード",
-    "dates": [
-      "2026-12-05",
-      "2026-12-06"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "time": "12:00〜19:00（一部ブースは17:00終了）",
-    "age": "子どもから大人まで、家族向け",
-    "ages": [
-      "baby",
-      "kinder",
-      "school"
-    ],
-    "free": true,
-    "fee": "入場無料",
-    "reserve": "check",
-    "reserveNote": "ワークショップ等の予約方法は公式ページに明記なし",
-    "summary": "海老名駅西口の広場とプロムナードを使った屋外のクリスマスマーケットで、屋台やワークショップの出店が予定されています。",
-    "tip": "週末の夕方は買い物客と重なり混みやすいので、ベビーカーで回るなら早めの時間帯がおすすめです。屋外のため防寒着で出かけてください。",
-    "url": "https://mitsui-shopping-park.com/lalaport/ebina/event/3693113.html",
-    "source": "三井ショッピングパーク ららぽーと海老名公式サイト"
-  },
-  {
-    "id": "ecopark-sagamihara-xmas-wreath-1205",
-    "title": "クリスマスリースづくり",
-    "category": "体験・工作",
-    "city": "相模原市",
-    "venue": "エコパークさがみはら（中央区富士見1-3-41）",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "9:30〜11:30",
-    "age": "小学生以上（小学校3年生以下は保護者同伴）",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": false,
-    "fee": "500円",
-    "reserve": "required",
-    "reserveNote": "2026年11月6日〜開催日前日までに電話・FAX等で申込（申込順、定員20人）",
-    "summary": "「木もれびの森」で採れた色とりどりの葉や実を使って、自分だけのクリスマスリースを作る体験講座です。",
-    "tip": "自然素材を使った工作のため、小さい子どもは保護者が手を添えて一緒に作る形になります。汚れてもよい服装で参加すると安心です。",
-    "url": "https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_project_/00_common/koho/sagamihara20261101.pdf",
-    "source": "広報さがみはら2026年11月1日号"
-  },
-  {
-    "id": "sagami-ono-library-ehon-ikuji-1205",
-    "title": "絵本で子育てワークショップ",
-    "category": "室内・学び",
-    "city": "相模原市",
-    "venue": "相模大野図書館（南区相模大野4-4-1、小田急線相模大野駅北口徒歩7分）",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "10:30〜10:50、11:10〜11:30（各回20分）",
-    "age": "0歳4カ月〜1歳6カ月の子どもとその家族",
-    "ages": [
-      "baby"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "required",
-    "reserveNote": "2026年11月5日から専用フォームで申込（申込順、各回定員9組）",
-    "summary": "わらべ歌や絵本の読み聞かせを通じて親子のふれあいを楽しむ、乳児向けの図書館プログラムです。",
-    "tip": "対象年齢が0歳4カ月〜1歳6カ月に限定された短時間（20分）の回なので、ぐずりやすい時間帯を避けて申込時間を選ぶとよいでしょう。駅から徒歩7分でベビーカーでも行きやすい立地です。",
-    "url": "https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_project_/00_common/koho/sagamihara20261101.pdf",
-    "source": "広報さがみはら2026年11月1日号"
   },
   {
     "id": "sagamiko-snow-paradise-2026",
@@ -1333,282 +1153,6 @@
     "tip": "濡れても良い防寒着・手袋・長靴があると安心。開園直後や平日午前中は比較的空いている。",
     "url": "https://www.sagamiko-resort.jp/",
     "source": "さがみ湖MORI MORI公式"
-  },
-  {
-    "id": "sagamiko-yukiwalder-sled-dec2026",
-    "title": "ユキワルダーとのそり滑り対決",
-    "category": "自然・外遊び",
-    "city": "相模原市",
-    "venue": "さがみ湖MORI MORI ソリゲレンデ",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "12:00〜",
-    "age": "未就学児は保護者同伴",
-    "ages": [
-      "baby",
-      "kinder",
-      "school"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "none",
-    "summary": "雪あそび広場「スノーパラダイス」の開園日に行われる、ご当地ヒーロー「ユキワルダー」とのそり滑り対決イベント。",
-    "tip": "当日はスノーパラダイス利用料・入園料が別途必要。開始直後は混み合うので早めの場所取りがおすすめ。",
-    "url": "https://www.sagamiko-resort.jp/",
-    "source": "さがみ湖MORI MORI公式"
-  },
-  {
-    "id": "soleil-sagami-xmas-cake-workshop-1205",
-    "title": "ソレイユマルシェワークショップ ミニクリスマスケーキを作ろう",
-    "category": "体験・工作",
-    "city": "相模原市",
-    "venue": "ソレイユさがみ（緑区橋本6-2-1）",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "13:30〜15:30",
-    "age": "年齢の明記なし。未就学児（2歳以上）の保育あり（要予約）",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": false,
-    "fee": "1,600円",
-    "reserve": "required",
-    "reserveNote": "2026年11月5日から電話・FAX等で申込（申込順、定員10人）。保育希望の場合は子の氏名・年齢を伝える",
-    "summary": "食品サンプルの樹脂などで本物そっくりのミニクリスマスケーキを作るワークショップです。",
-    "tip": "未就学児向けの保育（要予約）が用意されているため、作業に集中したい保護者は利用を検討できます。対象年齢の明記がないため、子ども自身が参加する場合は事前に施設へ確認するとよいでしょう。",
-    "url": "https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_project_/00_common/koho/sagamihara20261101.pdf",
-    "source": "広報さがみはら2026年11月1日号"
-  },
-  {
-    "id": "vinawalk-mocoron-towel-workshop-2026",
-    "title": "もころんオリジナルタオルワークショップ",
-    "category": "体験・工作",
-    "city": "海老名市",
-    "venue": "ビナウォーク5番館2階 ビナワク広場",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "受付11:00〜、開催12:00・13:00・14:00・15:00（各回15名）",
-    "age": "記載なし",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "check",
-    "reserveNote": "当日館内3,000円以上の購入レシート、公式Instagramのフォロー、小田急ポイントカード/アプリの提示で整理券を配布",
-    "summary": "ビナウォークのキャラクター「もころん」をデザインしたオリジナルタオルが作れる、条件付きの参加型ワークショップです。",
-    "tip": "参加には当日の買い物レシートなど複数の条件があるため、作りたい場合は午前中に必要な買い物や登録を済ませてから整理券をもらうとよいでしょう。",
-    "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/407",
-    "source": "ビナウォーク公式"
-  },
-  {
-    "id": "zama-christmas-arrangement-2026",
-    "title": "高校生から楽しく学ぼう！クリスマスのかわいいアレンジメントづくり",
-    "category": "体験・工作",
-    "city": "座間市",
-    "venue": "サニープレイス座間 1階活動室",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "10:00〜12:00",
-    "age": "座間市内在住の小学生（1・2年生は保護者同伴）",
-    "ages": [
-      "school"
-    ],
-    "free": false,
-    "fee": "材料費500円",
-    "reserve": "closed",
-    "reserveNote": "市LINE公式アカウントで11月10日まで申込み（多数抽選、定員20人）",
-    "summary": "地元の高校生が講師となり、小学生がクリスマスの飾りを手作りする工作教室です。",
-    "tip": "応募多数の場合は抽選となるため早めの申込みがおすすめです。低学年は保護者の付き添いが必要です。",
-    "url": "https://www.city.zama.kanagawa.jp/shisei/koho/kouhouzama/r8/1014202.html",
-    "source": "座間市公式（広報ざま令和8年11月号）"
-  },
-  {
-    "id": "zama-kamen-rider-super-live-2026",
-    "title": "仮面ライダースーパーライブ ハーモニーホール座間リニューアル記念",
-    "category": "おでかけ",
-    "city": "座間市",
-    "venue": "ハーモニーホール座間 大ホール",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "10:30開演・15:00開演の2回公演",
-    "age": "記載なし（仮面ライダー好きの未就学児〜小学生向け）",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "check",
-    "reserveNote": "チケット制。販売状況の記載がサイトにより異なり確認が取れていないため、事前にホールへ確認してください",
-    "summary": "改修を終えて再開するハーモニーホール座間を記念した、仮面ライダーが登場するヒーローショーです。",
-    "tip": "チケットの有無や当日券の扱いが情報源によって異なるため、行く前にホールへ電話確認するのが確実です。",
-    "url": "https://eplus.jp/sf/venue/2280040/events",
-    "source": "イープラス"
-  },
-  {
-    "id": "sagamihara-traffic-safety-festa-1205",
-    "title": "さがみんといっしょに！交通安全フェスタ",
-    "category": "体験・工作",
-    "city": "相模原市",
-    "venue": "オーノクロス広場・相模大野図書館ほか（相模原市南区相模大野4-4-3）",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "10:30〜15:00",
-    "age": "小さな子向けの体験あり（電動ミニカーは3歳以上・体重30kg未満・身長130cm未満、保護者同伴）",
-    "ages": [
-      "baby",
-      "kinder",
-      "school"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "none",
-    "reserveNote": "一部体験は当日先着",
-    "summary": "相模原市のマスコット「さがみん」も登場する交通安全イベントです。電動ミニカー体験やAED体験、交通事故のVR体験、金属探知機を使った宝探しなど、遊びながら交通安全を学べる内容が揃います。",
-    "tip": "雨天時は規模が縮小される可能性があるので事前に確認しておくと安心です。電動ミニカー体験には身長・体重・年齢の制限があります。相模大野駅周辺の屋外広場が中心の会場です。",
-    "url": "https://sagamihara.mypl.net/event/00000481391/",
-    "source": "まいぷれ（相模原）"
-  },
-  {
-    "id": "yamato-sirius-mukashibanashi-kai-1205",
-    "title": "昔ばなしをきく会",
-    "category": "室内・学び",
-    "city": "大和市",
-    "venue": "シリウス4階図書館 健康テラス",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "14:00〜14:45（13:40開場）",
-    "age": "幼児（定員25名）〜大人",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "none",
-    "reserveNote": "申込不要、幼児枠は定員25名",
-    "summary": "大和おはなしの会による、絵本の読み聞かせとは違う「語り」で昔話などを聞かせてくれる会。",
-    "tip": "幼児から大人まで一緒に楽しめる内容。申込不要で直接会場に行けば参加できる。",
-    "url": "https://iko-yo.net/event_lites/detail/40480",
-    "source": "いこーよ"
-  },
-  {
-    "id": "atsugi-zennikusai-2026",
-    "title": "第1回 全肉祭 in 神奈川",
-    "category": "お祭り",
-    "city": "厚木市",
-    "venue": "厚木中央公園",
-    "dates": [
-      "2026-12-05",
-      "2026-12-06"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "time": "10:00〜21:00",
-    "age": "子どもから大人まで",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "入場は要確認（飲食は有料）",
-    "reserve": "none",
-    "summary": "全国から肉料理の屋台約60店舗が集まるグルメイベントで、企業ブースの無料体験やステージ企画も行われる。",
-    "tip": "大型エア遊具や射的、スーパーボールすくいなどの子ども向け縁日コーナーもあるので、食事だけでなく遊びも楽しめる。",
-    "url": "https://atsugi-lab.com/event-zennikusai-atsugi-2026/",
-    "source": "厚木らぼ"
-  },
-  {
-    "id": "ebina-odakyu-fff-2026",
-    "title": "おだきゅう Family Fun フェスタ 2026",
-    "category": "体験・工作",
-    "city": "海老名市",
-    "venue": "海老名中央公園（海老名駅東口すぐ）",
-    "dates": [
-      "2026-12-05",
-      "2026-12-06"
-    ],
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "age": "子どもから家族で",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": true,
-    "fee": "入場無料（一部有料コンテンツあり）",
-    "reserve": "check",
-    "summary": "小田急電鉄主催の鉄道系ファミリーイベントで、仕事体験やロボットプログラミング体験、キャラクターステージなど約70ブースが並ぶ。",
-    "tip": "鉄道好きの子どもに人気が高く混雑しやすいので、午前中の早い時間の来場がおすすめ。",
-    "url": "https://report.iko-yo.net/articles/29307",
-    "source": "小田急電鉄/いこーよ"
-  },
-  {
-    "id": "atsugi-science-winter-2026",
-    "title": "サイエンスウインター2026",
-    "category": "体験・工作",
-    "city": "厚木市",
-    "venue": "厚木シティプラザ 6階サイエンスホール250・7階子ども科学館",
-    "dates": [
-      "2026-12-06"
-    ],
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "10:00〜16:00",
-    "age": "記載なし（例年、幼児から楽しめる内容）",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "none",
-    "reserveNote": "申込不要、直接会場へ",
-    "summary": "子ども科学館が年に一度開く科学の祭典。ブース形式の実験・工作体験やプラネタリウムの特別投影が行われる。",
-    "tip": "ブースが複数あり混雑しやすいため、午前中の早い時間に訪れると並ぶ時間を短くできる可能性がある。",
-    "url": "https://www.city.atsugi.kanagawa.jp/soshiki/seishonenka/kagakukan/events/34004.html",
-    "source": "厚木市公式サイト"
-  },
-  {
-    "id": "isehara-kagakukan-bathbomb-2026",
-    "title": "バスボムを作ろう！",
-    "category": "体験・工作",
-    "city": "伊勢原市",
-    "venue": "伊勢原市立子ども科学館",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "age": "小学生〜中学生（小学4年生以下は保護者同伴）",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": false,
-    "fee": "入館料のみ（大人300円・こども100円）",
-    "reserve": "required",
-    "summary": "手作りの入浴剤（バスボム）を作る工作教室です。",
-    "tip": "お風呂で使えるものを作れるので、ちょっとしたプレゼント作りにも向いています。",
-    "url": "https://www.city.isehara.kanagawa.jp/kagakukan/",
-    "source": "伊勢原市立子ども科学館公式",
-    "time": "10:30〜11:30",
-    "reserveNote": "11月1日からe-KANAGAWA電子申請で申込（先着順、定員12人）"
   },
   {
     "id": "isehara-kagakukan-kousaku-dec2026",
@@ -1641,126 +1185,6 @@
     "reserveNote": "各回先着8名。空きがあれば当日参加可。12/20・27分はe-KANAGAWA電子申請で12月1日から先着受付"
   },
   {
-    "id": "sagamiko-rinkan-park-wreath-1206",
-    "title": "クリスマスリース作り教室",
-    "category": "体験・工作",
-    "city": "相模原市",
-    "venue": "相模湖林間公園（緑区若柳1432-2）",
-    "dates": [
-      "2026-12-06"
-    ],
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "10:00〜12:00",
-    "age": "小学生以上",
-    "ages": [
-      "school"
-    ],
-    "free": false,
-    "fee": "1,500円",
-    "reserve": "required",
-    "reserveNote": "電話等で申込（申込順、定員10人）",
-    "summary": "相模湖畔の公園で開かれる、クリスマスリースを手作りする教室です。",
-    "tip": "相模湖エリアは最寄り駅からの距離があるため、車での来場が基本になります。屋外の自然の中での活動なので防寒着を用意すると安心です。",
-    "url": "https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_project_/00_common/koho/sagamihara20261101.pdf",
-    "source": "広報さがみはら2026年11月1日号"
-  },
-  {
-    "id": "yamato-polaris-christmas-puppet-1206",
-    "title": "あわてんぼうのクリスマス会 たのしい人形劇",
-    "category": "お祭り",
-    "city": "大和市",
-    "venue": "リンカングループ大和文化センター（大和市北部文化・子育てセンター、旧ポラリス）Room7・8（中央林間駅から徒歩3分）",
-    "dates": [
-      "2026-12-06"
-    ],
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "10:00〜10:30",
-    "age": "未就学児〜小学校低学年と保護者",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "none",
-    "reserveNote": "事前申込不要、先着30組",
-    "summary": "かわいらしい人形が歌ったり踊ったりする、クリスマスシーズンの短い人形劇です。",
-    "tip": "中央林間駅から徒歩3分の屋内施設での開催で、30分という短い上演時間なので未就学児でも飽きにくい長さです。先着順のため開場時刻に合わせて向かうのがよさそうです。",
-    "url": "https://yamato-bunka.jp/yamatomirai/files/web-yamatomirai10-12.pdf",
-    "source": "大和市文化創造拠点「YAMATOMIRAI」2026年10-12月号"
-  },
-  {
-    "id": "yamato-shogiou-1206",
-    "title": "チャレンジキッズ 将棋王（12月）",
-    "category": "室内・学び",
-    "city": "大和市",
-    "venue": "IKOZA 3階 渋谷学習センター 304会議室",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "10:00〜11:30",
-    "age": "小学生（2年生以下は保護者同伴）",
-    "ages": [
-      "school"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "required",
-    "reserveNote": "定員24人。申込は開催前月の第1日曜12:00から（11月1日正午〜）、電話または窓口（046-267-2027）",
-    "summary": "将棋未経験の小学生でも参加できる、毎月開催の将棋体験会です。",
-    "tip": "将棋を触ったことがない子でも係員が教えてくれるので、初めてでも参加しやすい内容です。",
-    "url": "https://iko-yo.net/events/569851",
-    "source": "いこーよ"
-  },
-  {
-    "id": "zama-honwatomodachi-1206",
-    "title": "本はともだち（ブックトーク）",
-    "category": "体験・工作",
-    "city": "座間市",
-    "venue": "座間市公民館 2階講座室",
-    "dates": [
-      "2026-12-06"
-    ],
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "13:30〜15:00",
-    "age": "対象年齢の記載なし（テーマ「しぜん」の絵本と工作）",
-    "ages": [
-      "kinder",
-      "school"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "required",
-    "reserveNote": "事前申込が必要。申込期限は2026年12月1日",
-    "summary": "「しぜん」をテーマにした絵本の読み聞かせと、まつぼっくりツリーの簡単工作を組み合わせたプログラム。",
-    "tip": "工作もあるため汚れてもよい服装で行くと安心。事前申込制なので早めに公民館へ連絡しておきたい。",
-    "url": "https://www.city.zama.kanagawa.jp/event/kyoiku/1001628/1008423.html",
-    "source": "座間市公式イベントカレンダー"
-  },
-  {
-    "id": "isehara-piyopiyo-naruse-1207",
-    "title": "ぴよぴよタイム（つどいの広場なるせ・12月）",
-    "category": "室内・学び",
-    "city": "伊勢原市",
-    "venue": "つどいの広場なるせ",
-    "start": "2026-12-07",
-    "end": "2026-12-07",
-    "age": "1歳未満の子とその保護者・妊婦",
-    "ages": [
-      "baby"
-    ],
-    "free": true,
-    "fee": "無料",
-    "reserve": "required",
-    "reserveNote": "電話で要予約（子育て支援センター 0463-74-5558）",
-    "summary": "1歳未満の赤ちゃんとふれあい遊びをしながら、保護者同士で情報交換もできる集まりです。",
-    "tip": "対象は主に1歳未満です。事前に電話予約が必要なので、行きたい日が決まったら早めに連絡しましょう。",
-    "url": "https://www.city.isehara.kanagawa.jp/kosodate-portal/docs/2024073000062/",
-    "source": "伊勢原市公式"
-  },
-  {
     "id": "atsugi-babymassage-dec2026",
     "title": "ベビーマッサージ（12月）",
     "category": "室内・学び",
@@ -1785,75 +1209,6 @@
     "tip": "各回15組までの抽選制のため早めの申込が必要。マッサージ用にタオルや着替えなど赤ちゃん用の持ち物を用意しておくとよい。",
     "url": "https://www.city.atsugi.kanagawa.jp/kosodate/asobu_manabu/oyako_event/47280.html",
     "source": "厚木市公式サイト"
-  },
-  {
-    "id": "isehara-rhythmic-baby-1209",
-    "title": "親子リトミック（ベビークラス）",
-    "category": "室内・学び",
-    "city": "伊勢原市",
-    "venue": "すくすくルーム（伊勢原市役所分庁舎「こどもみらいプラザ」2階）",
-    "dates": [
-      "2026-12-09"
-    ],
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "time": "要確認（午前・午後の回がある見込み）",
-    "age": "生後2か月〜あんよ前の赤ちゃんと保護者",
-    "ages": [
-      "baby"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "required",
-    "reserveNote": "11月25日(水)9:00から申込開始、定員12組",
-    "summary": "子育て支援センターのアドバイザーと一緒にリズムに合わせて遊ぶ、歩く前の赤ちゃん向けの教室です。",
-    "tip": "対象は歩き始め前の赤ちゃんに限られます。申込み開始後すぐに定員に達する可能性があるため、早めの申込みがおすすめです。",
-    "url": "https://www.city.isehara.kanagawa.jp/kosodate-portal/docs/2024050100051/",
-    "source": "伊勢原市公式"
-  },
-  {
-    "id": "yamato-sirius-monozukuri-1-2yo-1209",
-    "title": "親子でものづくり教室（1〜2歳向け・12月）",
-    "category": "体験・工作",
-    "city": "大和市",
-    "venue": "大和市文化創造拠点シリウス 屋内こども広場 多目的室",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "time": "10:00〜11:00",
-    "age": "1〜2歳の子と保護者",
-    "ages": [
-      "baby"
-    ],
-    "free": null,
-    "fee": "要確認",
-    "reserve": "check",
-    "summary": "1〜2歳の子どもが保護者と一緒に簡単な工作を楽しめる教室です。",
-    "tip": "対象年齢が低めなので、初めての工作体験にも向いています。",
-    "url": "https://yamato-bunka.jp/",
-    "source": "大和市文化創造拠点シリウス公式"
-  },
-  {
-    "id": "isehara-kagakukan-first-planetarium-2026",
-    "title": "はじめてのプラネタリウム",
-    "category": "室内・学び",
-    "city": "伊勢原市",
-    "venue": "伊勢原市立子ども科学館",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "age": "0〜5歳の未就学児と保護者",
-    "ages": [
-      "baby",
-      "kinder"
-    ],
-    "free": false,
-    "fee": "入館料のみ（大人300円・プラネタリウム観覧自体は無料）",
-    "reserve": "required",
-    "summary": "小さな子ども向けに構成された、プラネタリウムデビュー企画とみられる投影プログラムです。",
-    "tip": "乳幼児連れの場合、途中で泣いてしまっても大丈夫かなど、事前に科学館へ確認しておくと安心です。",
-    "url": "https://www.city.isehara.kanagawa.jp/kagakukan/",
-    "source": "伊勢原市立子ども科学館公式",
-    "time": "10:30〜11:15（受付10:20まで）",
-    "reserveNote": "11月1日からe-KANAGAWA電子申請システムで申込（先着順、定員20組・1組3人まで）"
   },
   {
     "id": "ayase-kouenhiroba-1210",
@@ -2185,6 +1540,85 @@
     "source": "いこーよ"
   },
   {
+    "id": "ebina-ebinya-play-1212",
+    "title": "えび～にゃとあそぼう♪",
+    "category": "室内・学び",
+    "city": "海老名市",
+    "venue": "えびなこどもセンター（海老名市中新田377）",
+    "dates": [
+      "2026-12-12"
+    ],
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "9:30〜、12:30〜",
+    "age": "未就学児",
+    "ages": [
+      "baby",
+      "kinder"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "check",
+    "summary": "海老名市のイメージキャラクター「えび～にゃ」と触れ合いながら遊べる、未就学児向けの催しです。",
+    "tip": "対象は未就学児で1日2回の開催です。料金や予約の有無は施設（046-233-6161）で確認するとよいでしょう。",
+    "url": "https://iko-yo.net/event_lites/detail/41503",
+    "source": "いこーよ"
+  },
+  {
+    "id": "ebina-universal-christmas-concert-1212",
+    "title": "Universal Christmas Concert",
+    "category": "室内・学び",
+    "city": "海老名市",
+    "venue": "ビナレッジ（海老名市さつき町51-2）",
+    "dates": [
+      "2026-12-12"
+    ],
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "14:00〜15:30",
+    "age": "0歳から",
+    "ages": [
+      "baby",
+      "kinder"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "closed",
+    "reserveNote": "申込締切（12月5日）は終了済み",
+    "summary": "0歳の赤ちゃんから参加できる、親子向けのクリスマスコンサートです。",
+    "tip": "申込は締め切られています。次回開催を希望する場合は早めの情報収集がおすすめです。",
+    "url": "https://iko-yo.net/event_lites/detail/39096",
+    "source": "いこーよ"
+  },
+  {
+    "id": "lalaport-ebina-gap-holiday-workshop-2026",
+    "title": "Gap Holiday Workshop フェルトでつくろう！ホリデーオーナメント",
+    "category": "体験・工作",
+    "city": "海老名市",
+    "venue": "ららぽーと海老名 2階 GAP",
+    "dates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "start": "2026-12-12",
+    "end": "2026-12-20",
+    "age": "3〜10歳くらい（保護者同伴可）",
+    "ages": [
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "required",
+    "reserveNote": "公式LINEから要予約。Gapブラナンクラブまたは三井ショッピングパークキッズクラブの会員が対象、定員あり",
+    "summary": "フェルトを使ってホリデーシーズンのオーナメントを作る、ららぽーと海老名のGap店内ワークショップです。",
+    "tip": "参加にはGapブラナンクラブまたは三井ショッピングパークキッズクラブの会員登録と、公式LINEでの事前予約が必要です。",
+    "url": "https://mitsui-shopping-park.com/lalaport/ebina/event/3710578.html",
+    "source": "ららぽーと海老名公式"
+  },
+  {
     "id": "aikawa-kakekko-academy-1213",
     "title": "かけっこ教室（ランニングアカデミー）",
     "category": "自然・外遊び",
@@ -2446,6 +1880,82 @@
     "source": "大和市文化創造拠点シリウス公式"
   },
   {
+    "id": "ebina-koza-cleancenter-illumination-2026",
+    "title": "高座クリーンセンター リユースイルミネーション＆展望室夜間開放",
+    "category": "おでかけ",
+    "city": "海老名市",
+    "venue": "高座クリーンセンター 環境プラザ（海老名市本郷1-1）",
+    "start": "2026-12-15",
+    "end": "2026-12-27",
+    "dateNote": "12月18日(金)18:00〜19:00にハンドベル演奏会「音の花束すずらん」あり",
+    "time": "展望室の夜間開放は20:00まで",
+    "age": "どなたでも",
+    "ages": [
+      "baby",
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "none",
+    "summary": "不要になったイルミネーションライトを再利用した光の展示と、地上約50mの展望室からの夜景を楽しめる期間限定の催しです。",
+    "tip": "普段は昼間だけ利用できる展望室が夜も開放される貴重な機会です。12月18日にはハンドベル演奏会もあります。",
+    "url": "https://www.townnews.co.jp/0402/2026/11/30/864151.html",
+    "source": "タウンニュース（座間・海老名・綾瀬版）"
+  },
+  {
+    "id": "ebina-vinamachi-xmas-toy-workshop-1215",
+    "title": "0〜3歳親子のクリスマス！おもちゃ制作＆軽食付き",
+    "category": "体験・工作",
+    "city": "海老名市",
+    "venue": "ビナまちリビング（ビナウォーク5番館2階）",
+    "dates": [
+      "2026-12-15"
+    ],
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "11:00〜12:30",
+    "age": "0〜3歳と保護者",
+    "ages": [
+      "baby",
+      "kinder"
+    ],
+    "free": false,
+    "fee": "1家族2,200円（税込）",
+    "reserve": "required",
+    "reserveNote": "予約サイトから申込",
+    "summary": "0〜3歳の親子を対象に、おもちゃ作りと軽食を楽しめるクリスマス企画です。",
+    "tip": "海老名駅直結のビナウォーク内での開催です。軽食付きのため、お昼の時間に合わせて参加すると過ごしやすいでしょう。",
+    "url": "https://iko-yo.net/events/613962",
+    "source": "いこーよ"
+  },
+  {
+    "id": "ebina-aeon-christmas-tree-drawing-1215",
+    "title": "クリスマスツリーを描こう！",
+    "category": "体験・工作",
+    "city": "海老名市",
+    "venue": "イオンカルチャークラブ海老名店（イオン海老名3階）",
+    "dates": [
+      "2026-12-15"
+    ],
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "time": "16:00〜17:15",
+    "age": "年長〜小学校低学年",
+    "ages": [
+      "kinder",
+      "school"
+    ],
+    "free": false,
+    "fee": "1人2,200円（税込、受講料・教材費込み）",
+    "reserve": "required",
+    "reserveNote": "定員5名。申込締切12月12日(土)。電話070-3323-4224",
+    "summary": "イオン海老名内の教室で、クリスマスツリーの絵を描く冬の工作講座です。",
+    "tip": "定員5名の少人数制で申込締切は12月12日です。参加希望の場合は早めの申込がおすすめです。",
+    "url": "https://iko-yo.net/events/617102",
+    "source": "いこーよ"
+  },
+  {
     "id": "isehara-kurulin-christmas-1216",
     "title": "クルリンにじっこひろば クリスマス会",
     "category": "室内・学び",
@@ -2469,6 +1979,30 @@
     "tip": "午前・午後の2部制です。対象年齢や予約の要否が公式ページに明記されていないため、参加前に施設へ確認すると安心です。",
     "url": "https://www.city.isehara.kanagawa.jp/kosodate-portal/docs/2024040800022/",
     "source": "伊勢原市公式"
+  },
+  {
+    "id": "ebina-romancecar-town-railway-exhibit-2026",
+    "title": "企画展「海老名のまちと鉄道 ～いま・むかし・これから～」",
+    "category": "室内・学び",
+    "city": "海老名市",
+    "venue": "ロマンスカーミュージアム 1階ロマンスカーギャラリー（海老名駅直結）",
+    "start": "2026-12-16",
+    "end": "2027-02-15",
+    "dateNote": "1月11日(月・祝)・2月13日(土)11:00〜11:30に学芸員による展示解説あり",
+    "age": "お子さまから大人まで",
+    "ages": [
+      "baby",
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認（通常入館料）",
+    "reserve": "none",
+    "reserveNote": "展示解説会は展示車両ロマンスカー(LSE)前に集合するだけで申込不要",
+    "summary": "海老名駅周辺の鉄道とまちの変化を、かつての駅と現在の駅を再現した1/150サイズのジオラマなどで紹介する企画展です。",
+    "tip": "海老名駅直結のロマンスカーミュージアム内の展示です。1月11日・2月13日の解説会は申込不要で、展示車両の前に集合すれば参加できます。",
+    "url": "https://resemom.jp/release/prtimes/20261207/237580.html",
+    "source": "ロマンスカーミュージアム（プレスリリース）"
   },
   {
     "id": "gion-stadium-preserved-flower-1218",
@@ -2693,13 +2227,14 @@
       "school"
     ],
     "free": false,
-    "fee": "要確認（博物館の通常プラネタリウム観覧料と同程度の見込み）",
-    "reserve": "check",
-    "reserveNote": "方式（先着か予約制か）は博物館サイトで要確認",
+    "fee": "大人500円、小中学生200円（市内在住・在学は無料）",
+    "reserve": "none",
+    "reserveNote": "予約不要、先着順で直接会場へ",
     "summary": "プラネタリウムの中で双眼鏡を使って星団などを観察する、博物館主催の冬の星空企画です。",
     "tip": "11月下旬に告知が出たばかりの企画で詳細情報がまだ少ないため、訪問前に博物館（042-750-8030）へ確認すると安心です。",
     "url": "https://sagamiharacitymuseum.jp/",
-    "source": "相模原市立博物館公式サイト"
+    "source": "相模原市立博物館公式サイト",
+    "time": "16:00〜16:40"
   },
   {
     "id": "ebina-vinawalk-xmas-ongakukai-1219",
@@ -2723,6 +2258,33 @@
     "tip": "長時間開催なので、買い物やお昼休憩の合間に立ち寄って一部だけ聴くという使い方もしやすい。",
     "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/405",
     "source": "ビナウォーク公式サイト"
+  },
+  {
+    "id": "ebina-crafters-christmas-market-2026",
+    "title": "海老名クラフターズマーケット（クリスマスマーケット）",
+    "category": "お祭り",
+    "city": "海老名市",
+    "venue": "海老名中央公園（海老名市中央1-4-1）",
+    "dates": [
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "time": "10:00〜17:00",
+    "age": "どなたでも",
+    "ages": [
+      "baby",
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認（マーケット出店の購入は別途）",
+    "reserve": "none",
+    "summary": "手作り品やパン、キッチンカーなどの出店が集まる、海老名中央公園のクリスマスマーケットです。フリーピアノの設置も予定されています。",
+    "tip": "屋外イベントのため雨天時は中止になります。防寒着で出かけましょう。",
+    "url": "https://iko-yo.net/event_lites/detail/40418",
+    "source": "いこーよ"
   },
   {
     "id": "lalaport-ebina-santa-photo-2026",
@@ -2957,6 +2519,55 @@
     "tip": "参加には当日ビナウォーク館内での買い物レシート提示が必要なので、持ち物を忘れずに。",
     "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/406",
     "source": "ビナウォーク公式サイト"
+  },
+  {
+    "id": "yamato-izuminomori-shizen-asobi-1220",
+    "title": "親子で楽しむ自然あそび",
+    "category": "自然・外遊び",
+    "city": "大和市",
+    "venue": "泉の森 自然観察センター・しらかしのいえ（大和市上草柳1728、相鉄線相模大塚駅から徒歩約15分）",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "age": "幼児〜小学校低学年と保護者",
+    "ages": [
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "required",
+    "reserveNote": "定員20人・先着順。開催日の1か月前から窓口・電話・ホームページで受付（しらかしのいえ 046-264-6633）",
+    "summary": "泉の森で草花遊びや虫探し、どんぐり工作、落ち葉アートなど季節の自然を使った遊びを楽しめる親子向けプログラムです。",
+    "tip": "対象は幼児〜小学校低学年で、先着の予約制です。相鉄線相模大塚駅から徒歩15分ほどあるので、ベビーカーなら時間に余裕を持って向かうとよいでしょう。",
+    "url": "https://iko-yo.net/event_lites/detail/41141",
+    "source": "いこーよ"
+  },
+  {
+    "id": "isehara-kagakukan-night-museum-1220",
+    "title": "ナイトミュージアム（夜の科学館）",
+    "category": "室内・学び",
+    "city": "伊勢原市",
+    "venue": "伊勢原市立子ども科学館",
+    "dates": [
+      "2026-12-20"
+    ],
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "time": "18:00〜19:30（最終入館19:00）",
+    "age": "記載なし（40組・1組5人まで）",
+    "ages": [
+      "baby",
+      "kinder",
+      "school"
+    ],
+    "free": false,
+    "fee": "入館料（大人300円・こども100円。当日の通常入館券・半券でも入館可）",
+    "reserve": "required",
+    "reserveNote": "12月1日からe-KANAGAWA電子申請で申込（先着順、40組・1組5人まで）",
+    "summary": "通常は夜間休館している子ども科学館を、特別に夜間開館する年数回の企画です。",
+    "tip": "開催は18時〜19時30分（最終入館19時）の夜間です。先着順の電子申請のため、申込開始後早めの申込がおすすめです。",
+    "url": "https://www.city.isehara.kanagawa.jp/kagakukan/docs/2026111700071/",
+    "source": "伊勢原市立子ども科学館公式"
   },
   {
     "id": "yamato-girls-soccer-experience-1221",
@@ -3306,6 +2917,29 @@
     "source": "本厚木ミロード公式サイト"
   },
   {
+    "id": "yamato-sirius-marinos-karuta-0102",
+    "title": "がんばれ！横浜F・マリノス かるた大会",
+    "category": "室内・学び",
+    "city": "大和市",
+    "venue": "大和市文化創造拠点シリウス 4階図書館 健康テラス",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "13:30〜14:30",
+    "age": "記載なし",
+    "ages": [
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "check",
+    "reserveNote": "予約方法の記載なし。問い合わせはシリウス（046-263-0211）",
+    "summary": "横浜F・マリノスの選手やチームへの応援コメントから作られたオリジナルかるたで遊ぶ大会です。かるたを多く取った上位者には景品も用意されています。",
+    "tip": "対象年齢の詳しい記載がないため、小さな子どもと参加する場合は事前に施設へ確認すると安心です。",
+    "url": "https://iko-yo.net/event_lites/detail/40477",
+    "source": "いこーよ"
+  },
+  {
     "id": "yamato-kodomo-daigaku-obakeyashiki-0105",
     "title": "大和こども市民大学「おばけ屋敷の裏側を知ろう！」",
     "category": "室内・学び",
@@ -3326,6 +2960,105 @@
     "tip": "お化け屋敷の仕掛けを作る側の視点を学べる珍しい企画で、冬休みの自由研究にも使えそう。",
     "url": "https://yamato-bunka.jp/learning/2026/014005.html",
     "source": "大和市文化創造拠点シリウス"
+  },
+  {
+    "id": "ebina-dcm-diy-event-jan2027",
+    "title": "DCM海老名店 DIYイベント（1月）",
+    "category": "体験・工作",
+    "city": "海老名市",
+    "venue": "DCM海老名店 DCM DIY倶楽部（海老名市本郷1568-1）",
+    "dates": [
+      "2027-01-05",
+      "2027-01-09",
+      "2027-01-10"
+    ],
+    "start": "2027-01-05",
+    "end": "2027-01-10",
+    "dateNote": "1月はこのほか16・19・23・24・30日にも開催予定（対象期間外）",
+    "age": "0歳〜大人（一人で作るのが難しい子は保護者と一緒に）",
+    "ages": [
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "required",
+    "reserveNote": "各開催日の2日前までに予約サイト・店頭・電話(046-237-4650)で申込",
+    "summary": "ホームセンターの工房で、スタッフの説明を受けながら手ぶらで参加できるDIY・工作のワークショップです。",
+    "tip": "初めてでもスタッフが教えてくれ、後片付けも不要です。各開催日の2日前までに予約が必要です。",
+    "url": "https://www.dcm-japan.co.jp/",
+    "source": "DCM海老名店公式"
+  },
+  {
+    "id": "ebina-romancecar-railway-summit-0109",
+    "title": "海老名鉄道サミット2027（鉄道おしごと体験・キャラクターグリーティング）",
+    "category": "室内・学び",
+    "city": "海老名市",
+    "venue": "ロマンスカーミュージアム",
+    "dates": [
+      "2027-01-09"
+    ],
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "クロストーク11:00〜11:45・13:00〜13:45、おしごと体験10:00〜16:00、キャラクターグリーティング10:30・14:00・15:00",
+    "age": "どなたでも",
+    "ages": [
+      "baby",
+      "kinder",
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "check",
+    "reserveNote": "各企画の参加条件・予約の要否は公式サイトで要確認",
+    "summary": "小田急・相鉄・JR東日本3社の駅長によるクロストークや、鉄道のおしごと体験、キャラクターグリーティングが1日限りで行われます。",
+    "tip": "電車好きの子どもにおすすめの特別な1日です。プログラムが複数の時間に分かれているので、見たい内容の時間を事前に確認しておくとよいでしょう。",
+    "url": "https://resemom.jp/release/prtimes/20261207/237580.html",
+    "source": "ロマンスカーミュージアム（プレスリリース）"
+  },
+  {
+    "id": "yamato-sirius-boardgame-club-winter-0109",
+    "title": "2027冬休み シリウスボードゲームクラブ",
+    "category": "室内・学び",
+    "city": "大和市",
+    "venue": "大和市生涯学習センター（シリウス内）",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "13:00〜16:00",
+    "age": "記載なし（小学3年生以下は保護者同伴）",
+    "ages": [
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "check",
+    "reserveNote": "予約方法は問い合わせ先（生涯学習センター 046-261-0491）へ確認",
+    "summary": "世界各国のボードゲームを、スタッフのサポートを受けながら世代を超えて楽しめる冬休みの催しです。",
+    "tip": "一人での参加も可能とされているので、兄弟で年齢が離れていても一緒に楽しみやすい内容です。小学3年生以下は保護者同伴が必要です。",
+    "url": "https://iko-yo.net/events/618591",
+    "source": "いこーよ"
+  },
+  {
+    "id": "yamato-silfide-enjoy-sports-0110",
+    "title": "エンジョイスポーツ with 大和シルフィード",
+    "category": "体験・工作",
+    "city": "大和市",
+    "venue": "大和なでしこ三機スタジアム（大和市上草柳1）",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "time": "12:00〜",
+    "age": "大和市内在住・在学の小中学生",
+    "ages": [
+      "school"
+    ],
+    "free": null,
+    "fee": "要確認",
+    "reserve": "required",
+    "reserveNote": "定員100人・先着順。12月1日〜28日に電話（スポーツ・ライフ推進課）または市公式LINEで申込",
+    "summary": "なでしこリーグ・大和シルフィードの選手が教える、サッカー未経験でも参加しやすい体験型のサッカー教室です。",
+    "tip": "対象は大和市内在住・在学の小中学生に限られます。動きやすい服装での参加が案内されています。",
+    "url": "https://iko-yo.net/event_lites/detail/41461",
+    "source": "いこーよ"
   },
   {
     "id": "isehara-footprint-art-workshop-jan2027",
