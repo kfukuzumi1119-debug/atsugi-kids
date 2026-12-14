@@ -165,8 +165,8 @@
    "reserve": "none",
    "summary": "本厚木駅周辺で冬の間続くイルミネーションです。駅前広場や歩道橋がライトで装飾されます。",
    "tip": "本厚木駅のすぐそばなので、買い物や外食のついでに気軽に見られます。",
-   "url": "https://iko-yo.net/events/611637",
-   "source": "いこーよ"
+   "url": "https://www.city.atsugi.kanagawa.jp/soshiki/shogyonigiwaika/illumination/atsugi-illumination/43724.html",
+   "source": "厚木市"
   },
   "aliases": [
    "atsugi-illumination-2026"
@@ -310,7 +310,7 @@
    "reserve": "none",
    "summary": "綾瀬市の木・鳥・花をテーマにした展示を行う文化芸術祭です。期間中はスタンプラリーもあります。",
    "tip": "スタンプを集めるとプレゼントがもらえるスタンプラリーがあり、子どもと一緒に楽しめます。",
-   "url": "https://iko-yo.net/event_lites/detail/36699",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -336,8 +336,8 @@
    "reserve": "none",
    "summary": "綾瀬市周辺の参加店舗を巡ってQRコードのスタンプを集める、クリスマス期間限定の街めぐりスタンプラリーです。",
    "tip": "好きな6か所を選んで回れる形式なので、小さな子どもの体力やお店の営業時間に合わせてコースを組みやすいイベントです。各スポットの駐車場事情は店舗ごとに異なるので事前に確認しておきましょう。",
-   "url": "https://iko-yo.net/events/615280",
-   "source": "いこーよ"
+   "url": "https://ayasekaze.shop/hoshi/",
+   "source": "星のクリスマス実行委員会"
   },
   "aliases": [
    "ayase-hoshi-no-christmas-2026"
@@ -363,8 +363,9 @@
    "reserve": "none",
    "summary": "綾瀬市内で出土した縄文時代の土器や石器を、市役所内の展示スペースで無料公開しています。",
    "tip": "市役所への用事のついでに立ち寄れる展示です。小学生の社会科見学や自由研究のネタ探しにも向いています。",
-   "url": "https://iko-yo.net/event_lites/detail/31684",
-   "source": "いこーよ"
+   "url": "",
+   "source": "綾瀬市 生涯学習課",
+   "reserveNote": "くわしくは 綾瀬市 生涯学習課（0467-70-5637） へ"
   },
   "aliases": [
    "ayase-jomon-exhibit-2026"
@@ -392,8 +393,8 @@
    "reserve": "none",
    "summary": "海老名駅周辺で行われる冬のイルミネーション企画です。駅の自由通路や公園、商業施設周辺が光で装飾されます。",
    "tip": "駅周辺を歩きながら気軽に見られる無料の企画です。夕方以降は冷え込むので、防寒着があると安心です。公式サイトでの最終確認はできていないため、最新情報は海老名市（商工課046-235-8439）に確認するとより確実です。",
-   "url": "https://www.enjoytokyo.jp/feature/illumi/area_kanto/4/",
-   "source": "レッツエンジョイ東京"
+   "url": "https://www.city.ebina.kanagawa.jp/shisei/profile/kanko/1014870.html",
+   "source": "海老名市"
   },
   "aliases": [
    "ebina-city-lights-2026"
@@ -419,7 +420,7 @@
    "reserve": "none",
    "summary": "小田急の特急車両「EXE」の就役30周年を記念した企画展で、歴史や車内サービスの変遷を紹介しています。",
    "tip": "電車好きの子どもなら、常設展示とあわせて長い時間楽しめます。",
-   "url": "https://iko-yo.net/event_lites/detail/38328",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -481,7 +482,7 @@
    "reserveNote": "予約制。公式LINEまたは電話（090-1816-2170）で要確認",
    "summary": "運動が苦手な子どもも参加しやすい、体づくりをテーマにした体験ワークショップです。",
    "tip": "海老名駅から徒歩7分と駅から近く、通いやすい立地です。",
-   "url": "https://iko-yo.net/events/606866",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -510,8 +511,8 @@
    "reserve": "none",
    "summary": "陶芸・木工・ガラス工芸・手織りなど、クリスマス限定の体験メニューが複数用意されている体験工房。",
    "tip": "予約不要でいつでも参加できるが、陶芸は完成品が後日の受け取りになるため、当日持ち帰りたい場合は木工やレジンなどのメニューを選ぶとよい。屋内体験のため雨天でも楽しめる。",
-   "url": "https://iko-yo.net/events/606326",
-   "source": "いこーよ"
+   "url": "https://fujino-art.jp/event/christmasmenu-2026-1/",
+   "source": "藤野芸術の家"
   },
   "aliases": [
    "fujino-art-house-christmas-crafts-2026"
@@ -903,8 +904,8 @@
    "reserve": "check",
    "summary": "親子で体を動かして遊べる、屋上のスポーツ体験施設の週末企画です。",
    "tip": "屋外の屋上施設です。動きやすい服装で行くとよく遊べます。",
-   "url": "https://iko-yo.net/events/602148",
-   "source": "いこーよ"
+   "url": "https://zfutsal.com/sagamihara/oyakosaru/",
+   "source": "主催：Zフットサルスクエア相模原"
   },
   "aliases": [
    "sagamihara-oyako-saru-2026"
@@ -932,8 +933,8 @@
    "reserve": "none",
    "summary": "園内を彩る光の演出と、夜限定で運行する特別アトラクションが楽しめる冬のイルミネーションです。",
    "tip": "スライダーや空中サイクルなど夜だけの光演出アトラクションがあり、小学生くらいの子にちょうど良い非日常感です。防寒対策をしていきましょう。",
-   "url": "https://report.iko-yo.net/articles/33088",
-   "source": "いこーよニュース"
+   "url": "https://kanagawa-kankou.or.jp/event/1400",
+   "source": "観光かながわNOW（神奈川県観光協会）"
   },
   "aliases": [
    "sagamiko-morimori-illumillion-2026"
@@ -1057,8 +1058,8 @@
    "reserve": "none",
    "summary": "室内型キッズ施設で、人気YouTubeチャンネル「サンサンキッズTV」とコラボした期間限定の装飾やコンテンツが楽しめます。",
    "tip": "全天候型の室内施設なので雨の日でも遊べます。料金は年齢・平日休日で細かく分かれているので、事前に公式サイトで確認すると安心です。",
-   "url": "https://iko-yo.net/events/612157",
-   "source": "いこーよ"
+   "url": "https://litpla.com/space/toylo_yamatotsuruma/",
+   "source": "リトルプラネット"
   },
   "aliases": [
    "yamato-tsuruma-littleplanet-sunsun-collab"
@@ -1193,7 +1194,7 @@
    "time": "13:00〜15:00",
    "tip": "解説員さんが生き物のことを教えてくれるので、虫や植物が好きな子にぴったり。足もとがでこぼこしているので、歩きやすい靴で行きましょう。",
    "title": "ミニ観察会（自然環境保全センター）",
-   "url": "https://iko-yo.net/events/570189",
+   "url": "",
    "venue": "神奈川県自然環境保全センター（厚木市七沢657）",
    "id": "nanasawa-mini-kansatsu"
   },
@@ -1254,7 +1255,7 @@
    "reserveNote": "Googleフォームで申込。締切11/21(土)、定員30人",
    "summary": "紙とプラスチックで作る本格的なモデルロケットを組み立てて、実際に打ち上げる体験ワークショップです。",
    "tip": "対象は小学4年生以上で、打ち上げまで含めて10時〜15時とやや長時間です。参加費がかかる点は事前に確認してください。",
-   "url": "https://iko-yo.net/events/607895",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -1283,7 +1284,7 @@
    "reserveNote": "申込不要",
    "summary": "大和市内の各地区で開かれる、地域のふれあいを目的としたミニイベントです。開催地区や時間は日によって異なります。",
    "tip": "会場や時間が地区ごとに異なり、雨天時は中止になる日もあるので、お住まいの地区の会場と当日の実施有無を事前に確認しておくと安心です。",
-   "url": "https://iko-yo.net/event_lites/detail/34822",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -1465,8 +1466,8 @@
    "reserveNote": "体験希望日の3日前までに電話または来館で予約",
    "summary": "黒曜石と鹿の角を使って旧石器時代の石器「尖頭器」作りを体験できる、12月限定の体験教室。",
    "tip": "対象は小学4年生以上のため未就学児には難しいが、歴史や考古学が好きな子にはおすすめ。長袖・長ズボンで参加し、軍手やゴーグルがあれば持参すると安心。",
-   "url": "https://iko-yo.net/facilities/41985/news/129057",
-   "source": "いこーよ"
+   "url": "https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_page_/001/010/295/2026/r0812_sekki.pdf",
+   "source": "相模原市（チラシ）"
   },
   "aliases": [
    "kyuseki-hatenakan-stone-tool-workshop-dec2026"
@@ -1758,7 +1759,7 @@
    "reserve": "none",
    "summary": "館内のクリスマス装飾やパネルを手がかりに全7問の謎を解く、親子で楽しめる周遊型のクリスマス企画。",
    "tip": "館内を歩き回るのでベビーカーでも周りやすいが、休日は混み合うので開店直後の時間を狙うとスムーズ。",
-   "url": "https://iko-yo.net/events/615866",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -2338,7 +2339,7 @@
    "reserveNote": "定員24人。申込は開催前月の第1日曜12:00から（11月1日正午〜）、電話または窓口（046-267-2027）",
    "summary": "将棋未経験の小学生でも参加できる、毎月開催の将棋体験会です。",
    "tip": "将棋を触ったことがない子でも係員が教えてくれるので、初めてでも参加しやすい内容です。",
-   "url": "https://iko-yo.net/events/569851",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -2551,8 +2552,8 @@
    "reserveNote": "定員20人。海老名市文化会館（046-232-3231）に電話で事前予約",
    "summary": "未就園児の親子が参加できる、海老名市文化会館の交流サロンです。",
    "tip": "海老名駅から徒歩10分とアクセスがよく、定員20人のため早めの電話予約がおすすめです。",
-   "url": "https://iko-yo.net/events/607231",
-   "source": "いこーよ"
+   "url": "https://www.ebina-bunka.jp/series/%e3%81%af%e3%81%98%e3%82%81%e3%81%a6-%e3%81%88%e3%81%b3%e3%81%aa%e3%83%bc%e3%83%88%e5%80%b6%e6%a5%bd%e9%83%a8-2-2-3-2-3-4-2-2/",
+   "source": "海老名市文化会館"
   },
   "aliases": [
    "ebina-yochipiyo-salon-1112"
@@ -3042,7 +3043,7 @@
    "reserve": "none",
    "summary": "キッチンカーやハンドメイド雑貨の出店、ワークショップ、地元の子どもたちによるダンスステージなどが並ぶ、大和駅近くの公園マルシェです。",
    "tip": "屋外の公園イベントなので冬の寒さに対応した服装で。キッズダンスステージの時間は事前に公式Instagramで確認しておくと見逃しにくくなります。",
-   "url": "https://iko-yo.net/event_lites/detail/34251",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -3287,8 +3288,8 @@
    "reserveNote": "専用フォームから申込。応募締切2026年12月18日",
    "summary": "親子で楽しめる参加型のクリスマスコンサートで、演奏の後に音楽に合わせてクリスマスの飾りを作る時間があります。",
    "tip": "橋本駅直結のミウィ橋本内なので雨天でも安心です。0歳から入場できますが、小さな子ども連れは出入りしやすい後方の席を選ぶとよいでしょう。作った飾りは持ち帰れます。",
-   "url": "https://iko-yo.net/events/614689",
-   "source": "いこーよ"
+   "url": "https://kigamyu.crayonsite.info/",
+   "source": "主催：気軽に♪ミュージック"
   },
   "aliases": [
    "hashimoto-morinohall-xmas-concert-1219"
@@ -4004,7 +4005,7 @@
    "reserve": "none",
    "summary": "全国各地の焼き芋やいもを使ったスイーツが集まる食のイベントです。ステージでの催しや抽選会も行われます。",
    "tip": "飲食目的の屋外イベントのため昼前後は混みやすいです。座って食べられるこたつ席があるようなので、防寒しつつゆっくり過ごせます。",
-   "url": "https://www.eveco.me/events/719-20261127",
+   "url": "",
    "source": "イベコ"
   },
   "aliases": [
@@ -4035,7 +4036,7 @@
    "reserve": "none",
    "summary": "史跡公園の広場で、トランポリンやバランスボールなど昔ながらの遊具を使って体を動かせる外遊びの時間です。地元産野菜の販売もあります。",
    "tip": "雨天中止です。専用駐車場がないため、公共交通か近くに車を置いて歩いて向かう必要があります。小学2年生以下は保護者が付き添ってください。",
-   "url": "https://iko-yo.net/event_lites/detail/39928",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4095,7 +4096,7 @@
    "reserve": "none",
    "summary": "美術や写真の展示、音楽、演劇など、村民による発表が集まる文化祭です。",
    "tip": "村の施設での開催のため規模は大きくありませんが、地域の雰囲気を感じられる催しです。",
-   "url": "https://www.eveco.me/events/736-20261127",
+   "url": "",
    "source": "イベコ"
   },
   "aliases": [
@@ -4132,7 +4133,7 @@
    "reserve": "none",
    "summary": "12月8日に伝わる「ヨーカゾー」という行事にちなみ、目カゴを使った再現展示とパネル解説、スタンプラリーが行われます。",
    "tip": "古民家での展示のため段差があります。スタンプラリーがあると子どもも飽きずに回れます。",
-   "url": "https://iko-yo.net/event_lites/detail/38484",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4162,7 +4163,7 @@
    "reserve": "required",
    "summary": "フリスビーを使ったニュースポーツ「アルティメット」と、障がい者スポーツを体験できる教室です。",
    "tip": "体を動かす内容なので動きやすい服装で行くとよいです。予約制のため事前の申込みが必要です。",
-   "url": "https://iko-yo.net/event_lites/detail/38485",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4192,7 +4193,7 @@
    "reserve": "none",
    "summary": "大和駅周辺の広場で開かれる飲食中心のマルシェです。屋台やステージ、花や植物の展示が楽しめます。",
    "tip": "屋台が多く昼前後は並ぶことがあります。駅前広場での開催なのでベビーカーでも歩きやすいです。",
-   "url": "https://iko-yo.net/event_lites/detail/36536",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4218,8 +4219,8 @@
    "reserve": "none",
    "summary": "里山の景観が残る公園で、池に映る紅葉など落ち着いた散策が楽しめます。",
    "tip": "遊歩道には里山らしい起伏があるので、ある程度歩ける年齢の子向けです。双眼鏡があれば野鳥観察も楽しめます。",
-   "url": "https://iko-yo.net/events/604818",
-   "source": "いこーよ"
+   "url": "https://www.kanagawa-park.or.jp/zamayatoyama/",
+   "source": "県立座間谷戸山公園"
   },
   "aliases": [
    "zama-yatoyama-autumn-leaves-2026"
@@ -4248,7 +4249,7 @@
    "reserve": "none",
    "summary": "ボランティア活動の体験ブースや福祉機器の体験、ニュースポーツ、介助犬のデモンストレーションなどが行われる催しです。",
    "tip": "福祉や介助犬について学べるブースがあり、小学生くらいの子には社会見学のような学びになります。",
-   "url": "https://iko-yo.net/event_lites/detail/33093",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4308,7 +4309,7 @@
    "reserve": "required",
    "summary": "元陸上日本代表の指導者から、走る・跳ぶ・投げるといった基本動作を学べる運動教室です。",
    "tip": "対象学年ごとに時間が分かれているので、参加できる回を事前に確認してください。",
-   "url": "https://iko-yo.net/event_lites/detail/38477",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4337,7 +4338,7 @@
    "reserve": "ticket",
    "summary": "空を飛ぶ夢に挑むかえるが主人公の、劇団うりんこによる子ども向け舞台劇です。",
    "tip": "小さい子向けに作られた演劇ですが、座って見続ける時間があるので、飽きやすい子には配慮してあげるとよいです。",
-   "url": "https://iko-yo.net/event_lites/detail/38223",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4367,7 +4368,7 @@
    "reserve": "none",
    "summary": "ハンドメイド作家の雑貨やフードが並ぶマルシェです。ワークショップやチャリティーコンサートも行われます。",
    "tip": "ワークショップは整理券制になる場合があるので、興味があるものは早めに会場で確認するとよいです。",
-   "url": "https://iko-yo.net/event_lites/detail/37372",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4429,7 +4430,7 @@
    "reserve": "none",
    "summary": "学生の部活動やサークルによる発表・展示が集まるイベントです。",
    "tip": "学生の発表を見る内容のため、小学生以上の子が楽しみやすい内容です。",
-   "url": "https://www.eveco.me/events/717-20261212",
+   "url": "",
    "source": "イベコ"
   },
   "aliases": [
@@ -4489,8 +4490,9 @@
    "reserve": "none",
    "summary": "未就学児と保護者向けの絵本の読み聞かせ会です。",
    "tip": "申込不要で参加しやすく、小さい子向けの短めの内容が中心です。",
-   "url": "https://iko-yo.net/event_lites/detail/35192",
-   "source": "いこーよ"
+   "url": "",
+   "source": "中央林間図書館",
+   "reserveNote": "くわしくは 中央林間図書館（046-277-8030） へ"
   },
   "aliases": [
    "yamato-ohanashi-no-hiroba-1219"
@@ -4517,8 +4519,8 @@
    "reserve": "required",
    "summary": "プロ選手と一緒にボールを蹴って楽しむ、女子向けのサッカー体験会です。",
    "tip": "未経験でも参加しやすい内容です。運動できる服と靴で行くとよいです。",
-   "url": "https://iko-yo.net/event_lites/detail/21513",
-   "source": "いこーよ"
+   "url": "",
+   "source": ""
   },
   "aliases": [
    "yamato-girls-soccer-experience-1221"
@@ -4546,8 +4548,9 @@
    "reserve": "none",
    "summary": "0〜4歳くらいの小さな子向けに、絵本とわらべうたを楽しむおはなし会です。",
    "tip": "申込不要でそのまま参加できます。クリスマスイブの時間調整にも使いやすいです。",
-   "url": "https://iko-yo.net/event_lites/detail/31552",
-   "source": "いこーよ"
+   "url": "",
+   "source": "つきみ野学習センター",
+   "reserveNote": "くわしくは つきみ野学習センター（046-275-0088） へ"
   },
   "aliases": [
    "yamato-yochiyochi-ohanashikai-1224"
@@ -4572,8 +4575,8 @@
    "reserve": "none",
    "summary": "大山の山上にある古社で初詣ができます。下社まではケーブルカーも利用できます。",
    "tip": "参道には階段や坂が多く、ベビーカーでの参拝は難しい場所です。山の上は冷えるので防寒と歩きやすい靴で出かけてください。",
-   "url": "https://www.eveco.me/events/718-20270101",
-   "source": "イベコ"
+   "url": "https://www.afuri.or.jp/wp/annual/130/",
+   "source": "大山阿夫利神社"
   },
   "aliases": [
    "isehara-oyama-hatsumode"
@@ -4600,8 +4603,8 @@
    "reserve": "none",
    "summary": "相鉄バスのキャラクター「そうペン」のスタンプ帳を持って、綾瀬・旭・横浜の3営業所を巡るスタンプラリー。",
    "tip": "バス移動がメインの企画なので、バス好きの子にぴったり。スタンプ帳は数量限定なので早めの入手がおすすめ。",
-   "url": "https://iko-yo.net/events/614224",
-   "source": "いこーよ"
+   "url": "https://pass.ryde-go.com/products/VD3E94S5Q430",
+   "source": "相鉄バス（販売ページ）"
   },
   "aliases": [
    "ayase-soutetsubus-stamp-rally-2026"
@@ -4628,8 +4631,9 @@
    "reserve": "none",
    "summary": "大正〜昭和前期に鉄道会社が発行した「沿線案内」のパンフレットなどを集めた企画展。",
    "tip": "電車好きの子にはたまらない展示内容。展示解説日に行くとより楽しめる。",
-   "url": "https://iko-yo.net/event_lites/detail/41030",
-   "source": "いこーよ"
+   "url": "",
+   "source": "海老名市温故館",
+   "reserveNote": "くわしくは 海老名市温故館（046-235-4925） へ"
   },
   "aliases": [
    "ebina-onkokan-sharyoannai-kikakuten"
@@ -4656,8 +4660,9 @@
    "reserve": "none",
    "summary": "児童館でクリスマス工作や干支工作、伝承あそびなどを季節ごとに楽しめる定番プログラム。",
    "tip": "入館時に手洗いが必要なのでハンカチ・タオルを持参すると安心。材料がなくなると終了するので早めの来館がおすすめ。",
-   "url": "https://iko-yo.net/event_lites/detail/41121",
-   "source": "いこーよ"
+   "url": "",
+   "source": "西鶴間児童館",
+   "reserveNote": "くわしくは 西鶴間児童館（046-276-3447） へ"
   },
   "aliases": [
    "yamato-nishitsuruma-jidokan-kousaku"
@@ -4717,7 +4722,7 @@
    "reserve": "check",
    "summary": "小田急電鉄主催の鉄道系ファミリーイベントで、仕事体験やロボットプログラミング体験、キャラクターステージなど約70ブースが並ぶ。",
    "tip": "鉄道好きの子どもに人気が高く混雑しやすいので、午前中の早い時間の来場がおすすめ。",
-   "url": "https://report.iko-yo.net/articles/29307",
+   "url": "",
    "source": "小田急電鉄/いこーよ"
   },
   "aliases": [
@@ -4745,7 +4750,7 @@
    "reserveNote": "申込不要、幼児枠は定員25名",
    "summary": "大和おはなしの会による、絵本の読み聞かせとは違う「語り」で昔話などを聞かせてくれる会。",
    "tip": "幼児から大人まで一緒に楽しめる内容。申込不要で直接会場に行けば参加できる。",
-   "url": "https://iko-yo.net/event_lites/detail/40480",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4805,7 +4810,7 @@
    "reserveNote": "海老名市公式LINEから申込み。定員10組",
    "summary": "ヴァイオリンの生演奏を聴きながら童謡を歌ったり体を動かしたりする、0〜3歳向けの親子音楽プログラム。",
    "tip": "会場内でのおむつ替え・授乳に対応しているとされ、小さな赤ちゃん連れでも参加しやすい。定員10組と少人数制なので早めの申込みがおすすめ。",
-   "url": "https://iko-yo.net/events/597344",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -4835,8 +4840,8 @@
    "reserveNote": "神奈川県電子申請システムで事前申込（抽選制）",
    "summary": "ビジュアルプログラミングでロボットを動かし、迷路やロボットバトルなどの課題に挑戦する体験会。",
    "tip": "本厚木駅から徒歩4分と通いやすい場所。プログラミング未経験の子でも参加しやすい内容。",
-   "url": "https://iko-yo.net/event_lites/detail/34666",
-   "source": "いこーよ"
+   "url": "https://www.pref.kanagawa.jp/docs/ch3/kagaku/robopro.html",
+   "source": "神奈川県立青少年センター"
   },
   "aliases": [
    "atsugi-seishonen-robot-programming-2026"
@@ -4982,8 +4987,8 @@
    "reserveNote": "予約不要、当日会場で受付",
    "summary": "寝転んで360度映像を楽しめる移動式プラネタリウム「ドームプラネット」と、来年の干支「羊」の絵付け体験を同時に楽しめる年末恒例のイベント。",
    "tip": "予約不要でふらっと立ち寄れるのが魅力。上映は入れ替え制で待ち時間が出ることもあるので、小さい子連れは時間に余裕をもって訪れたい。",
-   "url": "https://iko-yo.net/events/616097",
-   "source": "いこーよ"
+   "url": "https://space-creations.com/schedule/",
+   "source": "主催：スペースクリエイションズ"
   },
   "aliases": [
    "yamato-aeon-dome-planet-nenmatsu-2026"
@@ -5065,8 +5070,8 @@
    "reserve": "none",
    "summary": "県立相模湖公園とJR相模湖駅前広場で行われる、冬の無料イルミネーション企画です。",
    "tip": "相模湖駅前から公園まで歩いて行ける立地です。点灯時間や料金の公式情報がまだ確認できていないため、お出かけ前に相模原市へ確認すると安心です。",
-   "url": "https://ekitan.com/event/station-2174",
-   "source": "えきたん"
+   "url": "",
+   "source": ""
   },
   "aliases": [
    "sagamiko-yamanami-illumination-2026"
@@ -5095,7 +5100,7 @@
    "reserve": "check",
    "summary": "海老名市のイメージキャラクター「えび～にゃ」と触れ合いながら遊べる、未就学児向けの催しです。",
    "tip": "対象は未就学児で1日2回の開催です。料金や予約の有無は施設（046-233-6161）で確認するとよいでしょう。",
-   "url": "https://iko-yo.net/event_lites/detail/41503",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -5126,7 +5131,7 @@
    "reserveNote": "申込締切（12月5日）は終了済み",
    "summary": "0歳の赤ちゃんから参加できる、親子向けのクリスマスコンサートです。",
    "tip": "申込は締め切られています。次回開催を希望する場合は早めの情報収集がおすすめです。",
-   "url": "https://iko-yo.net/event_lites/detail/39096",
+   "url": "",
    "source": "いこーよ"
   },
   "aliases": [
@@ -5190,8 +5195,8 @@
    "reserveNote": "定員5名。申込締切12月12日(土)。電話070-3323-4224",
    "summary": "イオン海老名内の教室で、クリスマスツリーの絵を描く冬の工作講座です。",
    "tip": "定員5名の少人数制で申込締切は12月12日です。参加希望の場合は早めの申込がおすすめです。",
-   "url": "https://iko-yo.net/events/617102",
-   "source": "いこーよ"
+   "url": "https://online.aeonculture.jp/course/detail/14804/",
+   "source": "イオンカルチャークラブ"
   },
   "aliases": [
    "ebina-aeon-christmas-tree-drawing-1215"
@@ -5219,8 +5224,8 @@
    "reserve": "none",
    "summary": "不要になったイルミネーションライトを再利用した光の展示と、地上約50mの展望室からの夜景を楽しめる期間限定の催しです。",
    "tip": "普段は昼間だけ利用できる展望室が夜も開放される貴重な機会です。12月18日にはハンドベル演奏会もあります。",
-   "url": "https://www.townnews.co.jp/0402/2026/11/30/864151.html",
-   "source": "タウンニュース（座間・海老名・綾瀬版）"
+   "url": "",
+   "source": ""
   },
   "aliases": [
    "ebina-koza-cleancenter-illumination-2026"
@@ -5250,8 +5255,8 @@
    "reserveNote": "予約サイトから申込",
    "summary": "0〜3歳の親子を対象に、おもちゃ作りと軽食を楽しめるクリスマス企画です。",
    "tip": "海老名駅直結のビナウォーク内での開催です。軽食付きのため、お昼の時間に合わせて参加すると過ごしやすいでしょう。",
-   "url": "https://iko-yo.net/events/613962",
-   "source": "いこーよ"
+   "url": "https://bebitorelunch.my.canva.site/ebina",
+   "source": "主催者"
   },
   "aliases": [
    "ebina-vinamachi-xmas-toy-workshop-1215"
@@ -5279,8 +5284,8 @@
    "reserveNote": "展示解説会は展示車両ロマンスカー(LSE)前に集合するだけで申込不要",
    "summary": "海老名駅周辺の鉄道とまちの変化を、かつての駅と現在の駅を再現した1/150サイズのジオラマなどで紹介する企画展です。",
    "tip": "海老名駅直結のロマンスカーミュージアム内の展示です。1月11日・2月13日の解説会は申込不要で、展示車両の前に集合すれば参加できます。",
-   "url": "https://resemom.jp/release/prtimes/20261207/237580.html",
-   "source": "ロマンスカーミュージアム（プレスリリース）"
+   "url": "https://www.odakyu.jp/romancecarmuseum/news/railwaytown_ebina_2026/",
+   "source": "ロマンスカーミュージアム"
   },
   "aliases": [
    "ebina-romancecar-town-railway-exhibit-2026"
@@ -5311,8 +5316,8 @@
    "reserve": "none",
    "summary": "手作り品やパン、キッチンカーなどの出店が集まる、海老名中央公園のクリスマスマーケットです。フリーピアノの設置も予定されています。",
    "tip": "屋外イベントのため雨天時は中止になります。防寒着で出かけましょう。",
-   "url": "https://iko-yo.net/event_lites/detail/40418",
-   "source": "いこーよ"
+   "url": "",
+   "source": ""
   },
   "aliases": [
    "ebina-crafters-christmas-market-2026"
@@ -5367,11 +5372,11 @@
    "free": null,
    "fee": "要確認",
    "reserve": "required",
-   "reserveNote": "定員20人・先着順。開催日の1か月前から窓口・電話・ホームページで受付（しらかしのいえ 046-264-6633）",
+   "reserveNote": "定員20人・先着順。開催日の1か月前から窓口・電話・ホームページで受付（しらかしのいえ 046-264-6633） くわしくは 泉の森 自然観察センター・しらかしのいえ（046-264-6633） へ",
    "summary": "泉の森で草花遊びや虫探し、どんぐり工作、落ち葉アートなど季節の自然を使った遊びを楽しめる親子向けプログラムです。",
    "tip": "対象は幼児〜小学校低学年で、先着の予約制です。相鉄線相模大塚駅から徒歩15分ほどあるので、ベビーカーなら時間に余裕を持って向かうとよいでしょう。",
-   "url": "https://iko-yo.net/event_lites/detail/41141",
-   "source": "いこーよ"
+   "url": "",
+   "source": "泉の森 自然観察センター・しらかしのいえ"
   },
   "aliases": [
    "yamato-izuminomori-shizen-asobi-1220"
@@ -5398,8 +5403,8 @@
    "reserveNote": "予約方法の記載なし。問い合わせはシリウス（046-263-0211）",
    "summary": "横浜F・マリノスの選手やチームへの応援コメントから作られたオリジナルかるたで遊ぶ大会です。かるたを多く取った上位者には景品も用意されています。",
    "tip": "対象年齢の詳しい記載がないため、小さな子どもと参加する場合は事前に施設へ確認すると安心です。",
-   "url": "https://iko-yo.net/event_lites/detail/40477",
-   "source": "いこーよ"
+   "url": "https://yamato-bunka.jp/library/2026/014124.html",
+   "source": "大和市文化創造拠点シリウス"
   },
   "aliases": [
    "yamato-sirius-marinos-karuta-0102"
@@ -5463,8 +5468,8 @@
    "reserveNote": "各企画の参加条件・予約の要否は公式サイトで要確認",
    "summary": "小田急・相鉄・JR東日本3社の駅長によるクロストークや、鉄道のおしごと体験、キャラクターグリーティングが1日限りで行われます。",
    "tip": "電車好きの子どもにおすすめの特別な1日です。プログラムが複数の時間に分かれているので、見たい内容の時間を事前に確認しておくとよいでしょう。",
-   "url": "https://resemom.jp/release/prtimes/20261207/237580.html",
-   "source": "ロマンスカーミュージアム（プレスリリース）"
+   "url": "https://www.odakyu.jp/romancecarmuseum/news/railwaytown_ebina_2026/",
+   "source": "ロマンスカーミュージアム"
   },
   "aliases": [
    "ebina-romancecar-railway-summit-0109"
@@ -5490,8 +5495,8 @@
    "reserveNote": "予約方法は問い合わせ先（生涯学習センター 046-261-0491）へ確認",
    "summary": "世界各国のボードゲームを、スタッフのサポートを受けながら世代を超えて楽しめる冬休みの催しです。",
    "tip": "一人での参加も可能とされているので、兄弟で年齢が離れていても一緒に楽しみやすい内容です。小学3年生以下は保護者同伴が必要です。",
-   "url": "https://iko-yo.net/events/618591",
-   "source": "いこーよ"
+   "url": "https://yamato-bunka.jp/learning/2026/014093.html",
+   "source": "大和市文化創造拠点シリウス"
   },
   "aliases": [
    "yamato-sirius-boardgame-club-winter-0109"
@@ -5517,8 +5522,8 @@
    "reserveNote": "定員100人・先着順。12月1日〜28日に電話（スポーツ・ライフ推進課）または市公式LINEで申込",
    "summary": "なでしこリーグ・大和シルフィードの選手が教える、サッカー未経験でも参加しやすい体験型のサッカー教室です。",
    "tip": "対象は大和市内在住・在学の小中学生に限られます。動きやすい服装での参加が案内されています。",
-   "url": "https://iko-yo.net/event_lites/detail/41461",
-   "source": "いこーよ"
+   "url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/enjoy-sports/26797.html",
+   "source": "大和市"
   },
   "aliases": [
    "yamato-silfide-enjoy-sports-0110"
