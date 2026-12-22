@@ -324,6 +324,7 @@ def page(*, title, description, path, body, prefix, og_type="article", jsonld=No
       <a href="{prefix}">イベント一覧</a>
       <a href="{prefix}about.html">このサイトについて・お問い合わせ</a>
       <a href="{prefix}privacy.html">プライバシーポリシー</a>
+      <a href="https://hibitool.com/">ひびツール（ほかのツール）</a>
       <a href="https://hibitool.com/guide/kids/">hibitool のサイト紹介</a>
       <a href="https://hibitool.com/yomimono/kenou-odekake/">読み物：子連れのおでかけ先を選ぶコツ</a>
       <a href="https://hibitool.com/yomimono/ame-no-hi-asobi/">読み物：雨の日の子どもの過ごし方</a>
