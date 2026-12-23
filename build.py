@@ -244,6 +244,9 @@ def hero(photo_key, prefix, place_suffix=""):
   </figure>"""
 
 
+ADSENSE_JS = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3965836277553422" crossorigin="anonymous"></script>\n'
+
+
 def page(*, title, description, path, body, prefix, og_type="article", jsonld=None, crumbs=None):
     url = SITE + path
     ld = []
@@ -267,13 +270,14 @@ def page(*, title, description, path, body, prefix, og_type="article", jsonld=No
         parts = [f'<a href="{prefix}{href}">{e(name)}</a>' for name, href in crumbs[:-1]]
         parts.append(f"<span>{e(crumbs[-1][0])}</span>")
         crumb_html = f'<nav class="crumbs" aria-label="現在地">{" › ".join(parts)}</nav>'
+    # AdSense 対策（2026-12-23）：広告は施設ガイドと読み物の特集だけ（トップは index.html 側）。イベント・市町村・一覧の特集には出さない
+    ad_html = ADSENSE_JS if (path.startswith("venue/") or (path.startswith("feature/") and og_type == "article")) else ""
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="google-adsense-account" content="ca-pub-3965836277553422">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3965836277553422" crossorigin="anonymous"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+{ad_html}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{url}">
