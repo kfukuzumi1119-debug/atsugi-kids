@@ -597,20 +597,24 @@ def venue_chips(prefix, only=None):
     return " ".join(f'<a class="chip-link" href="{prefix}venue/{v["slug"]}.html">{e(v["name"])}</a>' for v in vs)
 
 
+def build_top_ld(events, n=12):
+    """トップの一覧の構造化データ。app.js が一覧を描き直しても消えないように、一覧の中ではなく <head> に置く。"""
+    ld = {"@context": "https://schema.org", "@type": "ItemList",
+          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + f"event/{file_id(x)}.html", "name": x["title"]}
+                              for i, x in enumerate(events[:n])]}
+    data = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{data}</script>'
+
+
 def build_top_list(events, today, n=12):
     """JavaScript を使わなくても読める、トップの最初の一覧（app.js が読み込んだあと絞り込みつきの一覧に置きかえる）。"""
     items = events[:n]
     cards = "\n".join(card(x, "", today=today) for x in items)
-    ld = {"@context": "https://schema.org", "@type": "ItemList",
-          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + f"event/{file_id(x)}.html", "name": x["title"]}
-                              for i, x in enumerate(items)]}
-    data = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     return f"""<section class="group">
   <h2 class="group-title">近日開かれるイベント</h2>
   <div class="cards">{cards}</div>
   <p class="more">ほかに{max(0, len(events) - n)}件あります。期間や年齢で絞り込むには、このページを JavaScript が使えるブラウザで開いてください。エリア別・特集のページからも探せます。</p>
-</section>
-<script type="application/ld+json">{data}</script>"""
+</section>"""
 
 
 def build_area_page(city, slug, events, today, updated, range_end):
@@ -900,6 +904,8 @@ def main():
                    index, flags=re.S)
     index = re.sub(r"(<!-- BUILD:LIST -->).*?(<!-- /BUILD:LIST -->)",
                    lambda m: m.group(1) + "\n" + build_top_list(events, today) + "\n" + m.group(2), index, flags=re.S)
+    index = re.sub(r"(<!-- BUILD:LD -->).*?(<!-- /BUILD:LD -->)",
+                   lambda m: m.group(1) + "\n" + build_top_ld(events) + "\n" + m.group(2), index, flags=re.S)
     index = re.sub(r'(<p class="meta" id="meta">).*?(</p>)',
                    lambda m: m.group(1) + f"{md(updated)} 更新　／　{md(range_end)}までの情報　／　{len(events)}件掲載" + m.group(2), index)
     index_path.write_text(index, encoding="utf-8")
