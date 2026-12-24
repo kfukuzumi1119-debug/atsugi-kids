@@ -183,8 +183,8 @@
     "2026-11-27"
    ],
    "start": "2026-11-27",
-   "end": "2027-01-01",
-   "dateNote": "点灯期間は2027年1月11日まで（このサイトでは対象期間内の分を表示）",
+   "end": "2027-01-11",
+   "dateNote": "点灯期間は2026年11月27日〜2027年1月11日。",
    "time": "17:00〜20:00",
    "age": "対象年齢の制限なし",
    "ages": [
@@ -1007,32 +1007,32 @@
  },
  "yamato-sirius-fureru-chikyu": {
   "ev": {
-   "id": "yamato-sirius-fureru-chikyu-1128",
-   "title": "触れる地球ワークショップ（11月）",
+   "id": "yamato-sirius-fureru-chikyu-0123",
+   "title": "触れる地球ワークショップ",
    "category": "室内・学び",
    "city": "大和市",
-   "venue": "大和市立図書館（シリウス）4階 健康テラス",
+   "venue": "大和市立図書館 4階 健康テラス",
    "dates": [
-    "2026-11-28"
+    "2027-01-23"
    ],
-   "start": "2026-11-28",
-   "end": "2026-11-28",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
    "time": "13:30〜14:15",
-   "age": "どなたでも",
+   "age": "小学生以上推奨（保護者同伴歓迎）",
    "ages": [
-    "kinder",
     "school"
    ],
    "free": true,
    "fee": "無料",
    "reserve": "none",
-   "reserveNote": "予約不要、直接会場へ",
-   "summary": "デジタル地球儀を使って地理や環境について楽しく学べる体験型ワークショップです。",
-   "tip": "予約不要なので気軽に立ち寄れます。地図や地球儀が好きな子に向いています。",
-   "url": "https://yamato-bunka.jp/library/2026/013900.html",
-   "source": "大和市立図書館公式"
+   "reserveNote": "申込不要、直接会場へ",
+   "summary": "デジタル地球儀「触れる地球」を使い、世界の人口や食料・資源の偏りについて考える講座。",
+   "tip": "小学生以上の子に社会科的な学びを与えられる珍しい企画。自由研究のヒントにも。",
+   "url": "https://yamato-bunka.jp/library/2026/014158.html",
+   "source": "大和市立図書館"
   },
   "aliases": [
+   "yamato-sirius-fureru-chikyu-0123",
    "yamato-sirius-fureru-chikyu-1128"
   ]
  },
@@ -1550,18 +1550,16 @@
    "city": "清川村",
    "venue": "保健福祉センターやまびこ館 2階 母子保健室（愛甲郡清川村煤ヶ谷2216）",
    "dates": [
-    "2026-11-25",
-    "2026-11-26",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-16",
-    "2026-12-23",
-    "2026-12-24"
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-27",
+    "2027-01-28"
    ],
-   "start": "2026-11-25",
-   "end": "2026-12-24",
+   "start": "2027-01-06",
+   "end": "2027-01-28",
    "dateNote": "毎週水・木曜の午前に開催（年末年始等で休みの場合あり）",
    "time": "9:30〜12:00",
    "age": "妊婦とその家族、乳幼児とその保護者",
@@ -2382,27 +2380,32 @@
  },
  "isehara-piyopiyo-naruse": {
   "ev": {
-   "id": "isehara-piyopiyo-naruse-1207",
-   "title": "ぴよぴよタイム（つどいの広場なるせ・12月）",
+   "id": "isehara-piyopiyo-naruse",
+   "title": "ぴよぴよタイム（つどいの広場なるせ）",
    "category": "室内・学び",
    "city": "伊勢原市",
-   "venue": "つどいの広場なるせ",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "age": "1歳未満の子とその保護者・妊婦",
+   "venue": "つどいの広場なるせ（旧石田西集会所、伊勢原市石田878-4）",
+   "dates": [
+    "2027-01-18"
+   ],
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "time": "13:30〜15:20",
+   "age": "1歳未満の子とその保護者・妊娠中の方",
    "ages": [
     "baby"
    ],
-   "free": true,
-   "fee": "無料",
-   "reserve": "required",
-   "reserveNote": "電話で要予約（子育て支援センター 0463-74-5558）",
-   "summary": "1歳未満の赤ちゃんとふれあい遊びをしながら、保護者同士で情報交換もできる集まりです。",
-   "tip": "対象は主に1歳未満です。事前に電話予約が必要なので、行きたい日が決まったら早めに連絡しましょう。",
+   "free": null,
+   "fee": "要確認",
+   "reserve": "check",
+   "reserveNote": "申込方法の記載なし。子育て支援センター(0463-74-5558)へ要確認",
+   "summary": "1歳未満の乳児を育てる保護者や妊娠中の人のための交流の場。月1回、月曜開催。",
+   "tip": "0歳児の子連れでも安心して参加できる少人数の集い。",
    "url": "https://www.city.isehara.kanagawa.jp/kosodate-portal/docs/2024073000062/",
-   "source": "伊勢原市公式"
+   "source": "伊勢原市子育てポータル"
   },
   "aliases": [
+   "isehara-piyopiyo-naruse",
    "isehara-piyopiyo-naruse-1207"
   ]
  },
@@ -2501,12 +2504,11 @@
    "city": "座間市",
    "venue": "北地区文化センター 第2会議室または和室",
    "dates": [
-    "2026-11-25",
-    "2026-12-09",
-    "2026-12-23"
+    "2027-01-13",
+    "2027-01-27"
    ],
-   "start": "2026-11-25",
-   "end": "2026-12-23",
+   "start": "2027-01-13",
+   "end": "2027-01-27",
    "dateNote": "原則第2・第4水曜日に開催",
    "time": "10:30〜11:00",
    "age": "親子向け",
@@ -2538,11 +2540,13 @@
     "2026-11-12",
     "2026-11-26",
     "2026-12-10",
-    "2026-12-22"
+    "2026-12-22",
+    "2027-01-14",
+    "2027-01-26"
    ],
    "start": "2026-11-12",
-   "end": "2026-12-22",
-   "dateNote": "毎月木曜に開催（11月12日・26日、12月10日・22日）",
+   "end": "2027-01-26",
+   "dateNote": "毎月木曜に開催。1月は1/14・1/26に開催",
    "time": "10:30〜11:30",
    "age": "未就園児と保護者",
    "ages": [
@@ -3554,33 +3558,34 @@
  },
  "yamato-sirius-otanjoubikai": {
   "ev": {
-   "id": "yamato-sirius-otanjoubikai-1220",
-   "title": "おたんじょうびかい（11月・12月生まれ対象）",
+   "id": "yamato-sirius-otanjoubikai-0124",
+   "title": "おたんじょうびかい（屋内こども広場・12月1月生まれ対象）",
    "category": "おでかけ",
    "city": "大和市",
-   "venue": "文化創造拠点シリウス 屋内こども広場 げんきっこ広場（大和駅から徒歩3分）",
+   "venue": "大和市文化創造拠点シリウス 屋内こども広場 げんきっこ広場",
    "dates": [
-    "2026-12-20"
+    "2027-01-24"
    ],
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "time": "11:00〜12:45（第2クール）",
-   "age": "11月・12月生まれの小学2年生までの子どもと保護者",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "第2クール 11:00〜12:45",
+   "age": "小学2年生までと保護者（12月・1月生まれが対象）",
    "ages": [
     "baby",
     "kinder",
     "school"
    ],
-   "free": null,
-   "fee": "要確認（げんきっこ広場の通常利用券が必要）",
+   "free": false,
+   "fee": "げんきっこ広場の通常利用料金が必要（事前の利用者登録が必要）",
    "reserve": "none",
-   "reserveNote": "事前申込不要、先着75組。げんきっこ広場の利用には事前の利用者登録が必要",
-   "summary": "今月（11月・12月）生まれの子どもをみんなでお祝いする、屋内こども広場の毎月恒例の誕生会です。",
-   "tip": "通常の遊び場利用券を購入して入場する形式で、特別な事前申込はありません。利用登録済みでないと入場できないため、初めて利用する場合は本人確認書類の持参が必要です。",
-   "url": "https://yamato-bunka.jp/plaza/2026/013931.html",
-   "source": "大和市文化創造拠点シリウス"
+   "reserveNote": "申込不要。先着75組。げんきっこ広場の利用者登録（本人確認書類必要）が別途必要。",
+   "summary": "げんきっこ広場内で、12月・1月生まれの子をみんなでお祝いする誕生日会。",
+   "tip": "いつもの広場遊びのついでに誕生日イベントに参加できる気軽さが魅力。",
+   "url": "https://yamato-bunka.jp/plaza/2026/014066.html",
+   "source": "大和市文化創造拠点シリウス 屋内こども広場"
   },
   "aliases": [
+   "yamato-sirius-otanjoubikai-0124",
    "yamato-sirius-otanjoubikai-1220"
   ]
  },
@@ -3653,10 +3658,10 @@
    "city": "座間市",
    "venue": "県立座間谷戸山公園（里山体験館前に集合）",
    "dates": [
-    "2026-12-20"
+    "2027-01-17"
    ],
-   "start": "2026-12-20",
-   "end": "2026-12-20",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
    "dateNote": "毎月第3日曜日の定例イベント",
    "time": "13:00〜15:00",
    "age": "どなたでも（親子での参加歓迎）",
@@ -4832,10 +4837,11 @@
    "venue": "神奈川県立青少年センター科学部（プロミティあつぎビル2階）",
    "dates": [
     "2026-12-12",
-    "2026-12-27"
+    "2026-12-27",
+    "2027-01-10"
    ],
    "start": "2026-12-12",
-   "end": "2026-12-27",
+   "end": "2027-01-10",
    "age": "小中学生",
    "ages": [
     "school"
@@ -4843,8 +4849,8 @@
    "free": true,
    "fee": "無料",
    "reserve": "required",
-   "reserveNote": "神奈川県電子申請システムで事前申込（抽選制）",
-   "summary": "ビジュアルプログラミングでロボットを動かし、迷路やロボットバトルなどの課題に挑戦する体験会。",
+   "reserveNote": "神奈川県電子申請システムで事前申込（抽選制）。1/10分は申込12/10〜12/23。",
+   "summary": "ビジュアルプログラミングでロボットを動かし、迷路やロボットバトルなどの課題に挑戦する体験会。1月10日は「迷路を脱出しよう！」がテーマ（対象小3〜小6）。",
    "tip": "本厚木駅から徒歩4分と通いやすい場所。プログラミング未経験の子でも参加しやすい内容。",
    "url": "https://www.pref.kanagawa.jp/docs/ch3/kagaku/robopro.html",
    "source": "神奈川県立青少年センター"
@@ -5876,8 +5882,8 @@
    "city": "綾瀬市",
    "venue": "綾瀬市保健福祉プラザ",
    "start": "2026-12-24",
-   "end": "2026-12-24",
-   "dateNote": "原則毎月第4木曜日開催",
+   "end": "2027-01-28",
+   "dateNote": "原則毎月第4木曜日開催。1月は1/28の予定（要確認）",
    "time": "13:30〜15:00",
    "age": "生後2か月〜未歩行の子と保護者（市内在住）",
    "ages": [
@@ -5891,7 +5897,11 @@
    "tip": "対象が生後2か月〜未歩行に限定されているので、月齢の近い赤ちゃん同士で交流したいご家庭向けです。",
    "url": "https://www.city.ayase.kanagawa.jp/soshiki/kodomokatesenta/kosodateshiensite/4/2/1094.html",
    "source": "綾瀬市子育て支援センター",
-   "snsUrl": ""
+   "snsUrl": "",
+   "dates": [
+    "2026-12-24",
+    "2027-01-28"
+   ]
   },
   "aliases": [
    "ayase-akachan-salon-1224"
@@ -6235,6 +6245,2021 @@
   },
   "aliases": [
    "yamato-oyako-birdwatching-0117"
+  ]
+ },
+ "aquarium-sagamihara-ikimono-dako-workshop": {
+  "ev": {
+   "id": "aquarium-sagamihara-ikimono-dako-workshop-2026",
+   "title": "いきもの凧づくりワークショップ",
+   "category": "体験・工作",
+   "city": "相模原市",
+   "venue": "相模川ふれあい科学館 アクアリウムさがみはら（緑区水郷田名1-5-1）",
+   "start": "2026-12-25",
+   "end": "2027-01-11",
+   "dateNote": "期間中毎日開催",
+   "time": "受付10:00〜15:00（制作目安10分）",
+   "age": "未就学児・小学生（未就学児は保護者同伴）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "300円（年間パスポート会員250円）",
+   "reserve": "none",
+   "reserveNote": "予約不要、開催時間内に直接会場へ",
+   "summary": "好きな生き物をぬりえし、タコ糸としっぽを付けてオリジナルの凧を作るワークショップ。",
+   "tip": "予約不要・短時間で完成するので、水族館見学のついでにふらっと参加しやすい。",
+   "url": "https://sagamigawa-fureai.com/workshop/",
+   "source": "アクアリウムさがみはら公式サイト"
+  },
+  "aliases": [
+   "aquarium-sagamihara-ikimono-dako-workshop-2026"
+  ]
+ },
+ "fujino-art-soup-cup-making-winter2026": {
+  "ev": {
+   "id": "fujino-art-soup-cup-making-winter2026",
+   "title": "陶芸シーズナルテーマ「スープカップづくり」",
+   "category": "体験・工作",
+   "city": "相模原市",
+   "venue": "藤野芸術の家 1F工房（緑区小渕1826）",
+   "start": "2026-11-11",
+   "end": "2027-02-15",
+   "dateNote": "毎週火曜休館。年末年始（12/28頃〜1/4または1/5）も休館の可能性があり要確認",
+   "time": "1F工房9:00〜17:00",
+   "age": "指定なし",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認（別途、受取手続き料100円／組または配送手続き料200円／個＋送料）",
+   "reserve": "check",
+   "reserveNote": "電話（042-689-3030）または問合せフォームで確認",
+   "summary": "期間限定でスープカップをテーマにした陶芸体験ができる常設ワークショップ。",
+   "tip": "予約状況によっては当日ふらっと参加できる可能性もあり、冬の屋内体験先として使える。",
+   "url": "https://fujino-art.jp/event/seasonalthema-winter2026-1111-2027-0215",
+   "source": "藤野芸術の家公式サイト"
+  },
+  "aliases": [
+   "fujino-art-soup-cup-making-winter2026"
+  ]
+ },
+ "isehara-kagakukan-planetarium-dec2026": {
+  "ev": {
+   "id": "isehara-kagakukan-planetarium-dec2026",
+   "title": "プラネタリウム特別投影「チコちゃんに叱られる2」「ハナビリウム」",
+   "category": "室内・学び",
+   "city": "伊勢原市",
+   "venue": "伊勢原市立子ども科学館 プラネタリウム",
+   "start": "2026-12-25",
+   "end": "2027-01-11",
+   "dateNote": "日・祝10:30／土日祝13:00（チコちゃん）、土日祝14:20（ハナビリウム）",
+   "age": "4歳〜",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "おとな500円、4歳〜中学生200円",
+   "reserve": "none",
+   "summary": "人気番組コラボのプラネタリウム番組とショート作品「ハナビリウム」を上映。",
+   "tip": "未就学児から楽しめる短時間プログラムで、雨の日のお出かけ先にぴったり。",
+   "url": "https://www.city.isehara.kanagawa.jp/kagakukan/docs/2026110100018/",
+   "source": "伊勢原市立子ども科学館"
+  },
+  "aliases": [
+   "isehara-kagakukan-planetarium-dec2026"
+  ]
+ },
+ "primo-fureai-pony-photo-christmas": {
+  "ev": {
+   "id": "primo-fureai-pony-photo-christmas-2026",
+   "title": "クリスマス特別企画「ポニーと写真撮影」",
+   "category": "自然・外遊び",
+   "city": "相模原市",
+   "venue": "プリモふれあい動物広場（相模原市南区麻溝台2317-1）",
+   "dates": [
+    "2026-12-25"
+   ],
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "time": "13:30〜14:30",
+   "age": "幼児〜小学生",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "1回500円（クリスマス限定缶バッジ付き・なくなり次第終了）",
+   "reserve": "none",
+   "summary": "サンタ衣装をまとったポニーと一緒に記念撮影ができるクリスマス限定企画。",
+   "tip": "動物とのふれあいと写真撮影が一度に楽しめる単発企画。缶バッジがなくなり次第終了なので早めが安心。",
+   "url": "https://asamizo-animal-square.com/",
+   "source": "プリモふれあい動物広場管理事務所"
+  },
+  "aliases": [
+   "primo-fureai-pony-photo-christmas-2026"
+  ]
+ },
+ "sagamihara-museum-mimamori-time": {
+  "ev": {
+   "id": "sagamihara-museum-mimamori-time-1225",
+   "title": "博物館deみまもりタイム",
+   "category": "室内・学び",
+   "city": "相模原市",
+   "venue": "相模原市立博物館（中央区高根3-1-15）",
+   "dates": [
+    "2026-12-25"
+   ],
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "dateNote": "14:00〜15:15頃（受付13:50〜）。定員5組に達し次第早期締切の可能性あり",
+   "time": "14:00〜15:15頃",
+   "age": "未就学児",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": false,
+   "fee": "プラネタリウム観覧料500円（保育自体は無料）",
+   "reserve": "required",
+   "reserveNote": "申込フォームから事前予約。定員5組（1組2名まで）",
+   "summary": "プラネタリウム観覧中、保育スタッフが未就学児を1階多目的スペースで見守ってくれるサービス。",
+   "tip": "子どもを預けて保護者だけでゆっくりプラネタリウムを楽しめます。授乳室・おむつ交換台あり。",
+   "url": "https://sagamiharacitymuseum.jp/blog/2026/12/20/2026%e5%b9%b412%e6%9c%8825%e6%97%a5%ef%bc%88%e9%87%91%ef%bc%89%e5%8d%9a%e7%89%a9%e9%a4%a8de%e3%81%bf%e3%81%be%e3%82%82%e3%82%8a%e3%82%bf%e3%82%a4%e3%83%a0%f0%9f%91%b6%f0%9f%91%a7/",
+   "source": "相模原市立博物館公式サイト"
+  },
+  "aliases": [
+   "sagamihara-museum-mimamori-time-1225"
+  ]
+ },
+ "sagamiko-led-poi-performance": {
+  "ev": {
+   "id": "sagamiko-led-poi-performance-2026",
+   "title": "LEDポイパフォーマンス",
+   "category": "おでかけ",
+   "city": "相模原市",
+   "venue": "さがみ湖MORI MORI（緑区若柳1634）イルミネーション会場",
+   "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-11"
+   ],
+   "start": "2026-12-25",
+   "end": "2027-01-11",
+   "time": "1日3回（17時・18時・19時）",
+   "age": "指定なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料（入園料・イルミリオン観覧料は別途）",
+   "reserve": "none",
+   "reserveNote": "荒天時は予告なく中止の場合あり",
+   "summary": "イルミネーション会場で行われる光るポイ（LED）を使ったパフォーマンスショー。",
+   "tip": "さがみ湖イルミリオン・やまなみイルミネーション鑑賞と合わせて楽しめる無料ショー。",
+   "url": "https://www.sagamiko-resort.jp/pickup/poi.html",
+   "source": "さがみ湖MORI MORI公式サイト"
+  },
+  "aliases": [
+   "sagamiko-led-poi-performance-2026"
+  ]
+ },
+ "yamato-aeon-ema-eto": {
+  "ev": {
+   "id": "yamato-aeon-ema-eto-1225",
+   "title": "オリジナル絵馬作りイベント",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "イオンモール大和 2F ライトコートエスカレーター脇（サンマルクカフェ前）",
+   "start": "2026-12-25",
+   "end": "2026-12-28",
+   "time": "10:30〜18:30（絵馬がなくなり次第終了）",
+   "age": "子どもから大人まで（お一人様1回）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "none",
+   "reserveNote": "先着順、絵馬がなくなり次第終了",
+   "summary": "無地の絵馬に来年の干支（羊）シールを貼り、願い事やイラストを描くワークショップ。",
+   "tip": "モール内の空き時間にサッと参加できるクラフト。年末の買い物のついでにどうぞ。",
+   "url": "https://yamato.aeonmall.jp/event/2295dec7-d5bb-4169-8e72-44a70063b3de",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-ema-eto-1225"
+  ]
+ },
+ "ebina-romancecar-otonoha-concert": {
+  "ev": {
+   "id": "ebina-romancecar-otonoha-concert-1226",
+   "title": "第13回 おとのはコンサート",
+   "category": "おでかけ",
+   "city": "海老名市",
+   "venue": "ロマンスカーミュージアム 1階 ロマンスカーギャラリー（VSE付近）",
+   "dates": [
+    "2026-12-26"
+   ],
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "12:00〜12:30、14:00〜14:30",
+   "age": "お子様から大人まで",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "聴講無料（入館料のみ必要）",
+   "reserve": "none",
+   "summary": "プロヴァイオリニストの生演奏が楽しめるミニコンサート。",
+   "tip": "入館すれば無料で聴けて、電車を眺めながら音楽にふれられます。",
+   "url": "https://www.odakyu.jp/romancecarmuseum/2026winterconcert",
+   "source": "ロマンスカーミュージアム（小田急電鉄）"
+  },
+  "aliases": [
+   "ebina-romancecar-otonoha-concert-1226"
+  ]
+ },
+ "kiyokawa-recycle-kousaku": {
+  "ev": {
+   "id": "kiyokawa-recycle-kousaku-1226",
+   "title": "冬休みリサイクル工作教室・施設見学会",
+   "category": "体験・工作",
+   "city": "清川村",
+   "venue": "あつぎクリーンセンター（厚木市金田1610-1）",
+   "dates": [
+    "2026-12-26"
+   ],
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "13:30〜15:30（13:20集合）",
+   "age": "村内在住の高校3年生相当までの子と同世帯の方（小学生は保護者同伴、身長120cm以上）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "required",
+   "reserveNote": "12/7(月)から電話受付。応募多数時は抽選のため、既に定員に達している可能性あり",
+   "summary": "ペットボトルを使ったオリジナルライト作りと、ごみ処理施設の見学会。",
+   "tip": "ものづくりと社会科見学が同時にできる清川村の子ども向け無料教室（開催地は厚木市内）。",
+   "url": "",
+   "source": "清川村（広報きよかわ12月号、問合せ：(株)あつぎあいこうEサービス046-206-5885）"
+  },
+  "aliases": [
+   "kiyokawa-recycle-kousaku-1226"
+  ]
+ },
+ "sagamihara-museum-dokidoki-touch-dec-jan": {
+  "ev": {
+   "id": "sagamihara-museum-dokidoki-touch-dec-jan",
+   "title": "土器×2タッチ（どきどきタッチ）",
+   "category": "室内・学び",
+   "city": "相模原市",
+   "venue": "相模原市立博物館（中央区高根3-1-15）",
+   "dates": [
+    "2026-12-26",
+    "2027-01-23"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-01-23",
+   "time": "13:30〜15:30",
+   "age": "子どもと一緒に歴史・考古にふれたい家族向け",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "本物の土器などに実際に触れられる体験イベント。",
+   "tip": "普段は展示ケース越しにしか見られない土器に直接触れられる、考古学好きの子に人気の企画。",
+   "url": "https://sagamiharacitymuseum.jp/dokidoki/",
+   "source": "相模原市立博物館公式サイト"
+  },
+  "aliases": [
+   "sagamihara-museum-dokidoki-touch-dec-jan"
+  ]
+ },
+ "sagamiko-sasuke-kids-academy": {
+  "ev": {
+   "id": "sagamiko-sasuke-kids-academy-1226",
+   "title": "SASUKEキッズアカデミー",
+   "category": "自然・外遊び",
+   "city": "相模原市",
+   "venue": "さがみ湖MORI MORI（緑区若柳1634）SASUKEキッズアドベンチャー",
+   "dates": [
+    "2026-12-26"
+   ],
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "要問合せ",
+   "age": "9歳以下・身長120cm未満は保護者等の付き添いが必要",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "参加自体は無料。利用には別途SASUKEキッズアドベンチャー料金（800円予定）が必要",
+   "reserve": "check",
+   "summary": "人気番組「SASUKE」にちなんだキッズ向けアスレチックイベント。",
+   "tip": "普段のSASUKEキッズアドベンチャーの延長で楽しめる特別企画で、体を動かすのが好きな子におすすめ。",
+   "url": "https://www.sagamiko-resort.jp/SASUKE-KidsAdventure/index.html",
+   "source": "さがみ湖MORI MORI公式サイト"
+  },
+  "aliases": [
+   "sagamiko-sasuke-kids-academy-1226"
+  ]
+ },
+ "yamato-aeon-kids-nail": {
+  "ev": {
+   "id": "yamato-aeon-kids-nail-1226",
+   "title": "キッズネイルチップワークショップ「macaron nail」",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "イオンモール大和 3F ライトコートエスカレーター脇（三井住友銀行前）",
+   "dates": [
+    "2026-12-26"
+   ],
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "10:00〜17:00",
+   "age": "6歳以上",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "税込2,300円〜（現金のみ）",
+   "reserve": "none",
+   "reserveNote": "当日会場で受付",
+   "summary": "好きなカラーとパーツを選んでオリジナルのネイルチップを手作りできるワークショップ。",
+   "tip": "ネイルデビューしたい小学生の女の子に人気の出そうな企画。現金のみ対応に注意。",
+   "url": "https://yamato.aeonmall.jp/event/e77a82c8-124d-4c85-a10d-dcc4ec61af91",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-kids-nail-1226"
+  ]
+ },
+ "ebina-romancecar-brass-band-concert": {
+  "ev": {
+   "id": "ebina-romancecar-brass-band-concert-1227",
+   "title": "海老名市立海老名中学校吹奏楽部コンサート",
+   "category": "おでかけ",
+   "city": "海老名市",
+   "venue": "ロマンスカーミュージアム 1階 ロマンスカーギャラリー（VSE付近）",
+   "dates": [
+    "2026-12-27"
+   ],
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time": "11:00〜11:30、14:00〜14:30",
+   "age": "記載なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "聴講無料（入館料のみ必要）",
+   "reserve": "none",
+   "summary": "地元中学校の吹奏楽部による演奏会。入館料のみで聴けます。",
+   "tip": "地元中学生の演奏を間近で聴けるアットホームな雰囲気で、予約不要で立ち寄れます。",
+   "url": "https://www.odakyu.jp/romancecarmuseum/2026winterconcert",
+   "source": "ロマンスカーミュージアム（小田急電鉄）"
+  },
+  "aliases": [
+   "ebina-romancecar-brass-band-concert-1227"
+  ]
+ },
+ "ebina-vinamachiliving-pandorobo-bread": {
+  "ev": {
+   "id": "ebina-vinamachiliving-pandorobo-bread-1228",
+   "title": "パンどろぼうのパンを焼こう！",
+   "category": "体験・工作",
+   "city": "海老名市",
+   "venue": "ビナウォーク コミュニティルーム「ビナまちリビング」（5番館M2階）",
+   "dates": [
+    "2026-12-28"
+   ],
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "time": "11:00〜12:30",
+   "age": "記載なし（親子向け）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "3,500円（税込、きょうだい参加は2人目から+1,000円）",
+   "reserve": "required",
+   "reserveNote": "定員5組。予約はビナまちリビング公式サイト／SNS経由。",
+   "summary": "絵本『パンどろぼう』の世界観をテーマにした親子パン作り教室。",
+   "tip": "人気絵本のキャラクターをモチーフにした工作感覚のパン作りで子どもが夢中になれます。",
+   "url": "https://www.odakyu-sc.com/vinawalk/theme/odk-vinawalk/files/event/ID00000196-20261127_110342-pdf.pdf",
+   "source": "ビナウォーク コミュニティルーム「ビナまちリビング」"
+  },
+  "aliases": [
+   "ebina-vinamachiliving-pandorobo-bread-1228"
+  ]
+ },
+ "ebina-vinamachiliving-wakuwaku-tankyu-fes": {
+  "ev": {
+   "id": "ebina-vinamachiliving-wakuwaku-tankyu-fes-1229",
+   "title": "わくわく探究フェス！（好奇心スタジオ）",
+   "category": "体験・工作",
+   "city": "海老名市",
+   "venue": "ビナウォーク コミュニティルーム「ビナまちリビング」（5番館M2階）",
+   "dates": [
+    "2026-12-29"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "time": "10:00〜16:00",
+   "age": "記載なし（中学生以下無料）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "入場料300円/人（中学生以下無料）",
+   "reserve": "none",
+   "reserveNote": "予約不要",
+   "summary": "本物の化石発掘体験や科学あそび・観察コーナーが楽しめる親子向け体験フェス。",
+   "tip": "予約不要で立ち寄れ、化石を1つ持ち帰れるので自由研究のお土産にもなります。",
+   "url": "https://www.odakyu-sc.com/vinawalk/theme/odk-vinawalk/files/event/ID00000196-20261127_110342-pdf.pdf",
+   "source": "ビナウォーク コミュニティルーム「ビナまちリビング」"
+  },
+  "aliases": [
+   "ebina-vinamachiliving-wakuwaku-tankyu-fes-1229"
+  ]
+ },
+ "yamato-aeon-hitsuji-etoiro": {
+  "ev": {
+   "id": "yamato-aeon-hitsuji-etoiro-1229",
+   "title": "絵付けワークショップ「羊の絵付け体験」2027年干支ver.",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F ライトコート",
+   "dates": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "time": "10:00〜12:00／13:00〜18:00（最終受付17:45）",
+   "age": "年齢制限なし（小学2年生以下は保護者同伴）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "1つ税込500円",
+   "reserve": "none",
+   "reserveNote": "事前予約不可、当日受付順",
+   "summary": "3Dプリンターで作った白い羊の人形に自由に絵付けする、来年の干支モチーフの工作イベント。",
+   "tip": "既存のドームプラネット(12/29-30)と合わせて立ち寄れる、ちょうどいい時間つぶし工作。",
+   "url": "https://yamato.aeonmall.jp/event/c7f3b294-f4dc-4360-ae44-cdf7a8d6a38d",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-hitsuji-etoiro-1229"
+  ]
+ },
+ "yamato-aeon-negaigoto-ema": {
+  "ev": {
+   "id": "yamato-aeon-negaigoto-ema-1230",
+   "title": "2027 願いごとお正月絵馬",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F ライトコート入口 風除室",
+   "start": "2026-12-30",
+   "end": "2027-01-03",
+   "time": "営業時間内",
+   "age": "指定なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "none",
+   "reserveNote": "数に限りがあり、なくなり次第展示のみ",
+   "summary": "イオンモールオリジナルの絵馬に願いごとを書いて奉納する、お正月限定の企画。期間終了後は神社へ奉納される。",
+   "tip": "初詣気分を味わえる正月企画。書いた絵馬が実際に奉納されるのも子どもには新鮮。",
+   "url": "https://yamato.aeonmall.jp/event/d7063ac0-46ac-4904-be37-b6b855d11c8f",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-negaigoto-ema-1230"
+  ]
+ },
+ "atsugi-ichigoichien-berry": {
+  "ev": {
+   "id": "atsugi-ichigoichien-berry-2027",
+   "title": "いちご狩り（苺一縁）",
+   "category": "おでかけ",
+   "city": "厚木市",
+   "venue": "苺一縁（厚木市三田）",
+   "start": "2027-01-01",
+   "end": "2027-05-31",
+   "dateNote": "例年1月〜5月頃開催（開始日は要確認）。定休日は月曜・金曜",
+   "time": "9:00〜15:30（最終入園15:00）",
+   "age": "全年齢（要予約）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "時期により変動（要確認。支払いは現金のみ）",
+   "reserve": "required",
+   "reserveNote": "公式サイトまたはじゃらんで要予約",
+   "summary": "厚木市三田にある観光農園。高設栽培のハウスでいちご狩りが楽しめます。",
+   "tip": "ハウスが高設栽培でベビーカーでも入りやすいのが子連れに嬉しいポイント。本厚木駅からバス「睦合東中学校入口」下車徒歩5分。",
+   "url": "https://ichigo-ichien.jp/",
+   "source": "苺一縁（アグリ農縁）公式サイト",
+   "snsUrl": "https://www.instagram.com/agurinouen_ichigoichien/"
+  },
+  "aliases": [
+   "atsugi-ichigoichien-berry-2027"
+  ]
+ },
+ "yamato-aeon-shishimai": {
+  "ev": {
+   "id": "yamato-aeon-shishimai-0101",
+   "title": "開運 獅子舞練り歩き",
+   "category": "お祭り",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F 専門店街",
+   "dates": [
+    "2027-01-01"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "①11:45〜12:00　②13:45〜14:00",
+   "age": "指定なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "観覧無料",
+   "reserve": "none",
+   "summary": "頭を獅子に噛まれると厄除けになるという獅子舞が館内を練り歩く、お正月恒例のイベント。",
+   "tip": "元旦の買い物ついでに獅子舞に頭を噛んでもらえる、子どもの初笑いポイント。",
+   "url": "https://yamato.aeonmall.jp/event/c985ec2b-5bde-403c-9d3c-5a51b3379d26",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-shishimai-0101"
+  ]
+ },
+ "ebina-vinawalk-lion-dance": {
+  "ev": {
+   "id": "ebina-vinawalk-lion-dance-0102",
+   "title": "獅子舞練り歩き",
+   "category": "お祭り",
+   "city": "海老名市",
+   "venue": "ビナウォーク（4番館・5番館・6番館）",
+   "dates": [
+    "2027-01-02"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "11:00／13:30／15:00（1日3回）",
+   "age": "年齢制限なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "観覧無料",
+   "reserve": "none",
+   "summary": "ビナウォーク館内を獅子舞が練り歩く新春恒例の催し。",
+   "tip": "観覧無料・予約不要で小さな子でも気軽に見られるお正月らしい演出です。",
+   "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/409",
+   "source": "ビナウォーク（小田急SC開発）"
+  },
+  "aliases": [
+   "ebina-vinawalk-lion-dance-0102"
+  ]
+ },
+ "yamato-aeon-omikuji": {
+  "ev": {
+   "id": "yamato-aeon-omikuji-0102",
+   "title": "びっくり！おみくじ",
+   "category": "お祭り",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F ライトコート",
+   "dates": [
+    "2027-01-02"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "①10:00〜12:00　②13:00〜17:00",
+   "age": "指定なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "高さ3メートルの巨大おみくじが登場する、お正月恒例の無料企画。",
+   "tip": "大きなおみくじを見るだけでも子どもは盛り上がる、写真映えする新春スポット。",
+   "url": "https://yamato.aeonmall.jp/event/fab59b62-fa14-433d-966f-e1e5553f8582",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-omikuji-0102"
+  ]
+ },
+ "yamato-aeon-omochitsuki": {
+  "ev": {
+   "id": "yamato-aeon-omochitsuki-0102",
+   "title": "新春！おもちつき大会",
+   "category": "お祭り",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F ウォーターコート",
+   "dates": [
+    "2027-01-02"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "①11:30〜12:30　②15:00〜16:00",
+   "age": "指定なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "reserveNote": "各回先着220名。整理券配布（①9:30〜　②13:00〜）",
+   "summary": "みんなでおもちつきを楽しみ、参加者には「福もち」がプレゼントされる新春イベント。",
+   "tip": "実際に杵でおもちをつく体験ができるかも。整理券配布は早めなので開始前の来場がおすすめ。",
+   "url": "https://yamato.aeonmall.jp/event/c38f34bd-3022-4395-91f0-8105f753c747",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-omochitsuki-0102"
+  ]
+ },
+ "ebina-vinawalk-sheep-petting-zoo": {
+  "ev": {
+   "id": "ebina-vinawalk-sheep-petting-zoo-0103",
+   "title": "未年記念 ひつじふれあい動物園",
+   "category": "自然・外遊び",
+   "city": "海老名市",
+   "venue": "ビナウォーク5番館1階 ウエスタンスクエア",
+   "dates": [
+    "2027-01-03"
+   ],
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": "11:00〜16:00（12:30〜13:30は動物休憩）",
+   "age": "年齢制限なし（小学生未満は保護者同伴）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認（エサやりは先着各80組限定・条件あり）",
+   "reserve": "none",
+   "reserveNote": "事前予約不可。当日、公式Instagram・公式LINE・小田急ポイントアプリいずれかの提示が参加条件。",
+   "summary": "ひつじと実際にふれあえる体験型のミニ動物園がビナウォークに登場。",
+   "tip": "小さな子でも動物にやさしく触れられる企画で、新春の記念撮影にもぴったり。",
+   "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/410",
+   "source": "ビナウォーク（小田急SC開発）"
+  },
+  "aliases": [
+   "ebina-vinawalk-sheep-petting-zoo-0103"
+  ]
+ },
+ "yamato-aeon-hitsuji-light": {
+  "ev": {
+   "id": "yamato-aeon-hitsuji-light-0103",
+   "title": "ひつじの七色ライトづくり",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F ウォーターコート",
+   "dates": [
+    "2027-01-03"
+   ],
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": "10:00〜17:00",
+   "age": "指定なし",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "税込500円",
+   "reserve": "none",
+   "reserveNote": "先着順、定員100名に達し次第終了。混雑時は整理券配布。",
+   "summary": "来年の干支「ひつじ」を工作し、完成すると七色に光るライトになるワークショップ。",
+   "tip": "できあがったら光る工作なので、お正月の自由研究・お土産にもなる一品。",
+   "url": "https://yamato.aeonmall.jp/event/bb0f97c0-9e77-4e95-a2bc-a777f7bb4038",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-hitsuji-light-0103"
+  ]
+ },
+ "kyuseki-hatenakan-haniwa-workshop-jan2027": {
+  "ev": {
+   "id": "kyuseki-hatenakan-haniwa-workshop-jan2027",
+   "title": "1月の体験教室「埴輪づくり」",
+   "category": "体験・工作",
+   "city": "相模原市",
+   "venue": "相模原市立史跡田名向原遺跡旧石器時代学習館（旧石器ハテナ館、中央区田名塩田3-23-11）",
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "dateNote": "月替わり体験教室。予約は1月4日(月)から受付開始、体験希望日の3日前までに要予約",
+   "time": "約2時間（要問合せ）",
+   "age": "小学4年生以上（小学生は保護者同伴）",
+   "ages": [
+    "school"
+   ],
+   "free": false,
+   "fee": "1人500円",
+   "reserve": "required",
+   "reserveNote": "電話（042-777-6371）または来館で、希望日の3日前までに予約",
+   "summary": "「踊る埴輪」をモデルに、焼かない粘土でオリジナルの埴輪を作って当日持ち帰れる体験教室。",
+   "tip": "定員1グループ5人程度と小規模なので、家族や少人数グループでじっくり取り組める。",
+   "url": "https://www.city.sagamihara.kanagawa.jp/kankou/bunka/1022295/bunkazai/1014688/1010295.html",
+   "source": "相模原市公式サイト"
+  },
+  "aliases": [
+   "kyuseki-hatenakan-haniwa-workshop-jan2027"
+  ]
+ },
+ "zama-higashi-tanpopo-ohanashikai": {
+  "ev": {
+   "id": "zama-higashi-tanpopo-ohanashikai",
+   "title": "おはなしサークルたんぽぽ（東地区文化センターおはなし会）",
+   "category": "室内・学び",
+   "city": "座間市",
+   "venue": "東地区文化センター",
+   "dates": [
+    "2027-01-06",
+    "2027-01-20"
+   ],
+   "start": "2027-01-06",
+   "end": "2027-01-20",
+   "dateNote": "毎月第1・3水曜",
+   "time": "11:00〜11:30",
+   "age": "乳幼児〜未就園児と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "絵本の読み聞かせを中心にした乳幼児向けおはなし会。",
+   "tip": "0歳からでも短時間なので赤ちゃん連れでも参加しやすい。",
+   "url": "https://www.city.zama.kanagawa.jp/kosodate/shien/network/1003117.html",
+   "source": "座間市公式サイト「ざまこそだてネットワーク」"
+  },
+  "aliases": [
+   "zama-higashi-tanpopo-ohanashikai"
+  ]
+ },
+ "zama-sakuranbo-ohanashikai": {
+  "ev": {
+   "id": "zama-sakuranbo-ohanashikai",
+   "title": "おはなしぐるーぷさくらんぼ（座間市公民館おはなし会）",
+   "category": "室内・学び",
+   "city": "座間市",
+   "venue": "座間市公民館",
+   "dates": [
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "start": "2027-01-06",
+   "end": "2027-01-27",
+   "dateNote": "毎週水曜開催",
+   "time": "11:00〜11:30",
+   "age": "0〜4歳と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "毎週水曜開催の乳幼児向けおはなし会。",
+   "tip": "毎週開催なので都合の良い週に参加しやすい。",
+   "url": "https://www.city.zama.kanagawa.jp/kosodate/shien/network/1003117.html",
+   "source": "座間市公式サイト「ざまこそだてネットワーク」"
+  },
+  "aliases": [
+   "zama-sakuranbo-ohanashikai"
+  ]
+ },
+ "ayase-koen-hiroba": {
+  "ev": {
+   "id": "ayase-koen-hiroba",
+   "title": "公園ひろば（子育て支援センター出張ひろば）",
+   "category": "自然・外遊び",
+   "city": "綾瀬市",
+   "venue": "蓼川公園／寺尾中央公園／小園西公園（週替わり）",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-21",
+   "dateNote": "毎週木曜開催（雨天荒天中止）。第1木=蓼川公園、第2木=寺尾中央公園、第3木=小園西公園。",
+   "time": "10:30〜11:00",
+   "age": "生後3か月以上の乳幼児と保護者",
+   "ages": [
+    "baby"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "綾瀬市子育て支援センターが公園で開く出張型の乳幼児ひろば。",
+   "tip": "外遊びデビューの赤ちゃん・幼児向け。駐車場なしのため近隣からの来場がおすすめ。",
+   "url": "https://www.city.ayase.kanagawa.jp/soshiki/kodomokatesenta/kosodateshiensite/4/2/572.html",
+   "source": "綾瀬市公式サイト"
+  },
+  "aliases": [
+   "ayase-koen-hiroba"
+  ]
+ },
+ "isehara-piyopiyo-kosodatehiroba": {
+  "ev": {
+   "id": "isehara-piyopiyo-kosodatehiroba",
+   "title": "ぴよぴよタイム（子育てひろば）",
+   "category": "室内・学び",
+   "city": "伊勢原市",
+   "venue": "子育てひろば",
+   "dates": [
+    "2027-01-07"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "age": "1歳以上（きょうだい参加可）",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "none",
+   "reserveNote": "予約不要",
+   "summary": "きょうだいのことや子育ての悩みについておしゃべりする時間。",
+   "tip": "予約不要で気軽に立ち寄れ、きょうだい一緒に参加できる。",
+   "url": "https://www.city.isehara.kanagawa.jp/kosodate-portal/docs/2024073000093/",
+   "source": "伊勢原市子育てポータル"
+  },
+  "aliases": [
+   "isehara-piyopiyo-kosodatehiroba"
+  ]
+ },
+ "zama-kita-toy-hospital": {
+  "ev": {
+   "id": "zama-kita-toy-hospital-0109",
+   "title": "北地区文化センター おもちゃ病院",
+   "category": "体験・工作",
+   "city": "座間市",
+   "venue": "北地区文化センター",
+   "dates": [
+    "2027-01-09"
+   ],
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "dateNote": "奇数月の第2土曜日開催",
+   "time": "10:00〜12:00（受付は11:30まで）",
+   "age": "小学生以下と保護者",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "修理無料（部品代等は実費の場合あり）",
+   "reserve": "check",
+   "reserveNote": "来館時間の指定が必要な場合あり。詳細はセンターへ要確認",
+   "summary": "座間市おもちゃドクターの会による出張おもちゃ病院。壊れたおもちゃを無料で修理してもらえる。",
+   "tip": "大事にしているおもちゃを一緒に直してもらう体験ができ、待ち時間も含めて親子で楽しめる。",
+   "url": "https://www.city.zama.kanagawa.jp/kosodate/shien/network/1003117.html",
+   "source": "座間市公式サイト「ざまこそだてネットワーク」"
+  },
+  "aliases": [
+   "zama-kita-toy-hospital-0109"
+  ]
+ },
+ "isehara-kagakukan-koma-jan2027": {
+  "ev": {
+   "id": "isehara-kagakukan-koma-jan2027",
+   "title": "入館者向け工作・実験教室「いろいろなコマを作ろう」",
+   "category": "体験・工作",
+   "city": "伊勢原市",
+   "venue": "伊勢原市立子ども科学館",
+   "dates": [
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "start": "2027-01-10",
+   "end": "2027-01-31",
+   "time": "13:15〜14:15",
+   "age": "小学生〜中学生（小学4年生以下は保護者同伴）",
+   "ages": [
+    "school"
+   ],
+   "free": null,
+   "fee": "入館料のみ（各回先着8名、空きがあれば当日参加可）",
+   "reserve": "ticket",
+   "reserveNote": "e-kanagawa電子申請。1/17・24・31分の申込受付は1/1開始",
+   "summary": "科学の不思議を体験する工作・実験教室。1月は「いろいろなコマ」作り。",
+   "tip": "日曜開催・定員に空きがあれば飛び入り参加もでき、冬休み明けの週末のお出かけ先に。",
+   "url": "https://www.city.isehara.kanagawa.jp/kagakukan/docs/2026111700095/",
+   "source": "伊勢原市立子ども科学館"
+  },
+  "aliases": [
+   "isehara-kagakukan-koma-jan2027"
+  ]
+ },
+ "kiyokawa-dezomeshiki": {
+  "ev": {
+   "id": "kiyokawa-dezomeshiki-20270110",
+   "title": "清川村消防出初式",
+   "category": "お祭り",
+   "city": "清川村",
+   "venue": "緑小学校校庭（例年）",
+   "dates": [
+    "2027-01-10"
+   ],
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "age": "指定なし（見学自由）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "村消防団による分列行進・一斉放水、例年は幼稚園児の演技もある新春恒例行事。",
+   "tip": "消防車両や一斉放水を間近で見られ、小さな子どもも楽しめる新春行事。時間・詳細は村に要確認。",
+   "url": "",
+   "source": "清川村（広報きよかわ12月号、問合せ：総務課046-288-1212）"
+  },
+  "aliases": [
+   "kiyokawa-dezomeshiki-20270110"
+  ]
+ },
+ "kiyokawa-helicopter-kyoudo-sanpo": {
+  "ev": {
+   "id": "kiyokawa-helicopter-kyoudo-sanpo-20270111",
+   "title": "清川村制70周年記念事業「ヘリコプター郷土空中散策」",
+   "category": "おでかけ",
+   "city": "清川村",
+   "venue": "清川消防訓練所臨時ヘリポート",
+   "dates": [
+    "2027-01-11"
+   ],
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "dateNote": "雨天時は1/16(土)12:30〜14:30に延期",
+   "time": "14:00〜16:00（受付はフライト20分前）",
+   "age": "村内在住・在勤の3歳以上",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "1人7,000円",
+   "reserve": "required",
+   "reserveNote": "定員8組（1組3〜4名）先着順。申込みは12/1〜12/25に生涯学習課(046-288-3733)へ。村内在住・在勤者限定。",
+   "summary": "村制70周年を記念し、ヘリコプターで村内上空を遊覧する特別企画。",
+   "tip": "子どもと一緒にめったにできない空中散策ができるが、対象・定員・申込締切に注意。",
+   "url": "",
+   "source": "清川村（広報きよかわ12月号、問合せ：生涯学習課046-288-3733）"
+  },
+  "aliases": [
+   "kiyokawa-helicopter-kyoudo-sanpo-20270111"
+  ]
+ },
+ "yamato-aeon-shodo-performance": {
+  "ev": {
+   "id": "yamato-aeon-shodo-performance-0111",
+   "title": "書道パフォーマンス（神奈川県立向洋高校書道部）",
+   "category": "おでかけ",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F ライトコート",
+   "dates": [
+    "2027-01-11"
+   ],
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "time": "①13:00〜　②14:30〜",
+   "age": "指定なし（観覧無料）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "観覧無料",
+   "reserve": "none",
+   "summary": "神奈川県立向洋高校書道部による迫力ある書道パフォーマンスステージ。",
+   "tip": "大きな筆で大きな紙に文字を書く迫力は子どもも引き込まれる無料ステージ。買い物途中の休憩がてら見学可。",
+   "url": "https://yamato.aeonmall.jp/event/3c8bd0c2-c084-4690-9a1f-cca6ce650355",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-shodo-performance-0111"
+  ]
+ },
+ "atsugi-babymassage-jan2027": {
+  "ev": {
+   "id": "atsugi-babymassage-jan2027",
+   "title": "ベビーマッサージ（1月）",
+   "category": "室内・学び",
+   "city": "厚木市",
+   "venue": "あつぎ市民交流プラザ（アミューあつぎ）",
+   "dates": [
+    "2027-01-14",
+    "2027-01-30"
+   ],
+   "start": "2027-01-14",
+   "end": "2027-01-30",
+   "time": "10:30〜11:30",
+   "age": "生後1〜6カ月の赤ちゃんと保護者",
+   "ages": [
+    "baby"
+   ],
+   "free": false,
+   "fee": "300円",
+   "reserve": "required",
+   "reserveNote": "抽選。1/14開催分は申込12/15〜1/5、1/30開催分は申込12/15〜1/14。子育て支援センターへ申込",
+   "summary": "オイルを使ったマッサージを通じて赤ちゃんとの関わり方を学ぶ、市の子育て支援講座。",
+   "tip": "各回15組までの抽選制のため早めの申込が必要。マッサージ用にタオルや着替えなど赤ちゃん用の持ち物を用意しておくとよい。",
+   "url": "https://www.city.atsugi.kanagawa.jp/kosodate/asobu_manabu/oyako_event/47280.html",
+   "source": "厚木市公式サイト"
+  },
+  "aliases": [
+   "atsugi-babymassage-jan2027"
+  ]
+ },
+ "aikawa-tanzawa-oyama-miyagase-stamprally": {
+  "ev": {
+   "id": "aikawa-tanzawa-oyama-miyagase-stamprally-2027",
+   "title": "ぐるっと丹沢・大山×宮ヶ瀬スタンプラリー",
+   "category": "おでかけ",
+   "city": "愛川町",
+   "venue": "愛川町・清川村・伊勢原市・厚木市・秦野市内の観光スポット20カ所",
+   "start": "2027-01-15",
+   "end": "2027-03-19",
+   "age": "指定なし（ファミリー向け）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "reserveNote": "チラシ・ポスターの二次元コードからスマホで参加",
+   "summary": "県央やまなみ地域の観光地を巡るデジタルスタンプラリー。7カ所集めると先着700名にタンブラー進呈。",
+   "tip": "伊勢原・愛川・清川にまたがる周遊企画。ドライブがてら親子でスタンプ集めを楽しめる。",
+   "url": "https://www.town.aikawa.kanagawa.jp/event/16626.html",
+   "source": "愛川町公式サイト"
+  },
+  "aliases": [
+   "aikawa-tanzawa-oyama-miyagase-stamprally-2027"
+  ]
+ },
+ "zama-babuchan-choro-salon": {
+  "ev": {
+   "id": "zama-babuchan-choro-salon-0115",
+   "title": "子育てサロン ばぶちゃん＆ちょろちゃんROOM（座間市公民館）",
+   "category": "室内・学び",
+   "city": "座間市",
+   "venue": "座間市公民館",
+   "dates": [
+    "2027-01-15"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "dateNote": "毎月第1・3金曜",
+   "time": "10:00〜12:00",
+   "age": "0〜4歳と妊娠中の方",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "乳幼児とその保護者が自由に過ごせる交流サロン。",
+   "tip": "妊娠中の方も参加でき、先輩ママ・パパと交流できる。",
+   "url": "https://www.city.zama.kanagawa.jp/kosodate/shien/network/1003117.html",
+   "source": "座間市公式サイト「ざまこそだてネットワーク」"
+  },
+  "aliases": [
+   "zama-babuchan-choro-salon-0115"
+  ]
+ },
+ "ebina-romancecar-vse-crew-experience": {
+  "ev": {
+   "id": "ebina-romancecar-vse-crew-experience-0116",
+   "title": "VSE乗務員体験ツアー",
+   "category": "体験・工作",
+   "city": "海老名市",
+   "venue": "ロマンスカーミュージアム",
+   "dates": [
+    "2027-01-16"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "age": "未就学児〜大人",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "3,500円（税込）/1組（別途入館料必要）",
+   "reserve": "required",
+   "reserveNote": "EMotオンラインチケットで事前購入。1/16分は1/8(金)10時頃発売開始。1組の体験者1〜2名、同伴者3名まで。",
+   "summary": "実際の特急ロマンスカーVSEで乗務員気分を体験できる特別ツアー。",
+   "tip": "本物の車両設備で記念撮影もでき、鉄道好きの子どもに特別な思い出になります。",
+   "url": "https://www.odakyu.jp/romancecarmuseum/news/vse_crew_experience_2026/",
+   "source": "ロマンスカーミュージアム（小田急電鉄）"
+  },
+  "aliases": [
+   "ebina-romancecar-vse-crew-experience-0116"
+  ]
+ },
+ "hashimoto-morinohall-ensemble-concert": {
+  "ev": {
+   "id": "hashimoto-morinohall-ensemble-concert-0116",
+   "title": "第26回 杜のホールはしもと アンサンブルコンサート",
+   "category": "おでかけ",
+   "city": "相模原市",
+   "venue": "杜のホールはしもと（緑区橋本3-28-1 ミウィ橋本7・8階）",
+   "dates": [
+    "2027-01-16"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "10:00開場、第1部10:30〜・第2部13:00〜・第3部14:30〜",
+   "age": "0歳から鑑賞可",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "入場無料",
+   "reserve": "none",
+   "reserveNote": "予約不要。問合せ：アンサンブルコンサート実行委員会090-5414-7419",
+   "summary": "地域の奏者らによるアンサンブル演奏会。0歳児から入場できる親子に優しいコンサート。",
+   "tip": "0歳からOK・無料・予約不要なので、赤ちゃん連れでも気兼ねなく音楽に触れられる。",
+   "url": "https://hall-net.or.jp/02hashimoto/event/11758/",
+   "source": "杜のホールはしもと公式サイト"
+  },
+  "aliases": [
+   "hashimoto-morinohall-ensemble-concert-0116"
+  ]
+ },
+ "sagamihara-museum-ikimono-mini-salon": {
+  "ev": {
+   "id": "sagamihara-museum-ikimono-mini-salon-0116",
+   "title": "生きものミニサロン",
+   "category": "室内・学び",
+   "city": "相模原市",
+   "venue": "相模原市立博物館（中央区高根3-1-15）",
+   "dates": [
+    "2027-01-16"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "12:00〜（約30分）",
+   "age": "どなたでも",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "学芸員が生きものについて気軽に解説してくれるミニ講座。毎月1回開催。",
+   "tip": "予約不要・無料・30分程度なので、小さな子連れでも気軽に立ち寄れる。",
+   "url": "https://sagamiharacitymuseum.jp/mini_kansatsukai/",
+   "source": "相模原市立博物館公式サイト"
+  },
+  "aliases": [
+   "sagamihara-museum-ikimono-mini-salon-0116"
+  ]
+ },
+ "shokugyotaiken-expo-sagamihara": {
+  "ev": {
+   "id": "shokugyotaiken-expo-sagamihara-0116",
+   "title": "職業体験EXPO2026 in相模原",
+   "category": "室内・学び",
+   "city": "相模原市",
+   "venue": "ソレイユさがみ セミナールーム1／橋本公民館 大会議室（緑区橋本6-2-1）",
+   "dates": [
+    "2027-01-16"
+   ],
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "第1部11:30〜14:00、第2部14:30〜17:00（入れ替え制）",
+   "age": "小学5・6年生、中学生、高校生等（保護者同伴可）",
+   "ages": [
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "required",
+   "reserveNote": "公式サイトから事前予約制・入れ替え制。保護者は子ども1名につき大人2名まで予約不要、未就学児同伴も予約不要。",
+   "summary": "相模原市主催、市内企業による小中高生向け職業体験イベント。保育士・消防士など市職員の仕事紹介ブースも出展。",
+   "tip": "小学生の弟妹が未就学児であれば予約なしで一緒に入場でき、家族で参加しやすい。",
+   "url": "https://shokugyotaiken.com/event/276",
+   "source": "職業体験EXPO公式サイト／相模原市"
+  },
+  "aliases": [
+   "shokugyotaiken-expo-sagamihara-0116"
+  ]
+ },
+ "yamato-sirius-origami-orihon": {
+  "ev": {
+   "id": "yamato-sirius-origami-orihon-0117",
+   "title": "読み聞かせと折り紙教室",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "大和市立図書館 4階 健康テラス",
+   "dates": [
+    "2027-01-17"
+   ],
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "time": "13:30〜14:15",
+   "age": "指定なし（親子向け、先着20名）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "reserveNote": "先着20名、直接会場へ",
+   "summary": "季節のお話の読み聞かせのあと、折り紙でコマを作ってみんなで回して遊ぶ。",
+   "tip": "工作と読み聞かせがセットになった短時間プログラムで、未就学児の待ち時間対策にも良い。",
+   "url": "https://yamato-bunka.jp/library/2026/014147.html",
+   "source": "大和市立図書館"
+  },
+  "aliases": [
+   "yamato-sirius-origami-orihon-0117"
+  ]
+ },
+ "ayase-idou-salon": {
+  "ev": {
+   "id": "ayase-idou-salon-0119",
+   "title": "移動サロン（綾北福祉会館）",
+   "category": "室内・学び",
+   "city": "綾瀬市",
+   "venue": "綾瀬市綾北福祉会館2階",
+   "dates": [
+    "2027-01-19"
+   ],
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "dateNote": "毎月第3火曜",
+   "time": "10:00〜11:30（栄養相談は11:10まで）",
+   "age": "生後3か月以上の綾瀬市在住乳幼児と保護者",
+   "ages": [
+    "baby"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "保健福祉プラザ以外の地域で開催する子育てサロン。管理栄養士の栄養相談も無料で受けられる。",
+   "tip": "プラザまで行きにくい家庭向けの地域開催。直接会場へ行けばOK。",
+   "url": "https://www.city.ayase.kanagawa.jp/soshiki/kodomokatesenta/kosodateshiensite/4/2/406.html",
+   "source": "綾瀬市公式サイト"
+  },
+  "aliases": [
+   "ayase-idou-salon-0119"
+  ]
+ },
+ "zama-konpeito-warabeuta": {
+  "ev": {
+   "id": "zama-konpeito-warabeuta-0120",
+   "title": "わらべうたサークル こんぺいとう（座間市公民館）",
+   "category": "室内・学び",
+   "city": "座間市",
+   "venue": "座間市公民館",
+   "dates": [
+    "2027-01-20"
+   ],
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "dateNote": "毎月第3水曜",
+   "time": "10:30〜11:00",
+   "age": "0〜4歳と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "わらべうた・手遊びを楽しむ乳幼児向けの集まり。",
+   "tip": "言葉かけ遊び中心で赤ちゃんとの触れ合い時間にぴったり。",
+   "url": "https://www.city.zama.kanagawa.jp/kosodate/shien/network/1003117.html",
+   "source": "座間市公式サイト「ざまこそだてネットワーク」"
+  },
+  "aliases": [
+   "zama-konpeito-warabeuta-0120"
+  ]
+ },
+ "atsugi-oyako-fureai-asobi-jan2027": {
+  "ev": {
+   "id": "atsugi-oyako-fureai-asobi-jan2027",
+   "title": "子育て講座 親子ふれあい遊び（1月）",
+   "category": "室内・学び",
+   "city": "厚木市",
+   "venue": "あつぎ市民交流プラザ（アミューあつぎ）",
+   "dates": [
+    "2027-01-22",
+    "2027-01-26"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-01-26",
+   "dateNote": "1/22=1歳児、1/26=7カ月〜歩きはじめの子ども、と対象年齢ごとに日程が分かれる",
+   "time": "10:30〜11:20",
+   "age": "生後7カ月〜2歳ごろの子どもと保護者（日程により対象年齢が異なる）",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "required",
+   "reserveNote": "抽選制。1歳児(1/22)は申込12/14〜1/13、7カ月〜歩きはじめ(1/26)は申込12/10〜1/17。市HPで要確認",
+   "summary": "親子で触れ合い遊びを楽しむ、月齢・年齢別に分かれた市の子育て講座。",
+   "tip": "各回15人程度の抽選制で、保護者は1組2人までという制限がある。対象年齢が日程ごとに異なるため、申し込み前に自分の子どもの年齢に合う回を確認するとよい。",
+   "url": "https://www.city.atsugi.kanagawa.jp/kosodate/asobu_manabu/oyako_event/47282.html",
+   "source": "厚木市公式サイト"
+  },
+  "aliases": [
+   "atsugi-oyako-fureai-asobi-jan2027"
+  ]
+ },
+ "yamato-sirius-tokotan-0122": {
+  "ev": {
+   "id": "yamato-sirius-tokotan-0122",
+   "title": "とこたん〜みんなのこれから おうえんします〜（1月22日開催分）",
+   "category": "室内・学び",
+   "city": "大和市",
+   "venue": "大和市文化創造拠点シリウス 屋内こども広場 多目的室",
+   "dates": [
+    "2027-01-22"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": "10:00〜11:30",
+   "age": "2026年1〜4月生まれの第一子とお母さん（生後9〜12か月頃）",
+   "ages": [
+    "baby"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "required",
+   "reserveNote": "定員10組。申込期間は2026年12月21日10:00〜12月25日12:00。当選者のみ約1週間後に連絡。",
+   "summary": "親子のふれあい遊び、絵本紹介、子育て情報交換のおしゃべりタイムを行う赤ちゃん向けプログラム。",
+   "tip": "同年代の0歳児ママと悩みを共有できる貴重な場。申込締切が12/25正午とタイトなので急ぎ確認を。",
+   "url": "https://yamato-bunka.jp/plaza/2026/014065.html",
+   "source": "大和市文化創造拠点シリウス 屋内こども広場"
+  },
+  "aliases": [
+   "yamato-sirius-tokotan-0122"
+  ]
+ },
+ "aeonmall-zama-dome-planet-tours": {
+  "ev": {
+   "id": "aeonmall-zama-dome-planet-tours-2027",
+   "title": "ドームプラネットツアーズ in イオンモール座間",
+   "category": "体験・工作",
+   "city": "座間市",
+   "venue": "イオンモール座間 3階 イオンホール",
+   "dates": [
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "time": "10:00〜18:00（12:00〜13:00休止、最終受付17:45）",
+   "age": "0歳〜大人",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "1コンテンツ500円、2コンテンツ900円、3コンテンツ1,300円（2歳以下無料）",
+   "reserve": "none",
+   "reserveNote": "予約不要・当日先着（定員制）",
+   "summary": "360度ドーム映像とVRで流氷の生き物や星空、サンゴの海を体験できる移動型アトラクション。",
+   "tip": "商業施設内で手軽に没入体験ができ、小学2年生以下は保護者同伴が必要です。",
+   "url": "https://space-creations.com/schedule/",
+   "source": "株式会社スペースクリエイションズ"
+  },
+  "aliases": [
+   "aeonmall-zama-dome-planet-tours-2027"
+  ]
+ },
+ "ebina-sukusuku-omocha-hiroba": {
+  "ev": {
+   "id": "ebina-sukusuku-omocha-hiroba-0123",
+   "title": "おもちゃの広場がやってくる",
+   "category": "室内・学び",
+   "city": "海老名市",
+   "venue": "海老名市立子育て支援センター すくすく（えびなこどもセンター3階）",
+   "dates": [
+    "2027-01-23"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "9:30〜11:30（0歳児）／13:30〜15:30（1歳〜未就学児）",
+   "age": "0歳〜未就学児と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "参加無料",
+   "reserve": "none",
+   "reserveNote": "予約不要・直接会場へ",
+   "summary": "おもちゃコンサルタントが選んだ良質なおもちゃに自由にふれあえる出張イベント。",
+   "tip": "予約不要でふらっと立ち寄れ、普段家にないおもちゃに触れる良い機会です。",
+   "url": "https://www.city.ebina.kanagawa.jp/guide/kosodate/shien/1016010.html",
+   "source": "海老名市立子育て支援センター すくすく"
+  },
+  "aliases": [
+   "ebina-sukusuku-omocha-hiroba-0123"
+  ]
+ },
+ "isehara-kosodate-workshop-2nd-jan2027": {
+  "ev": {
+   "id": "isehara-kosodate-workshop-2nd-jan2027",
+   "title": "子育てワークショップ（全3回の第2回）",
+   "category": "室内・学び",
+   "city": "伊勢原市",
+   "venue": "伊勢原市役所分庁舎 こどもみらいプラザ2階会議室",
+   "dates": [
+    "2027-01-23"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "dateNote": "全3回シリーズ（第1回12/19、第3回2/27）のうち対象期間内は第2回のみ。1回のみの参加も可",
+   "time": "9:45〜12:00",
+   "age": "おおむね1歳〜小学4年生の保護者（父親の参加も歓迎）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "required",
+   "reserveNote": "定員16人。託児あり（保育カードを事前記入・当日持参）。申込方法は伊勢原市（0463-74-5558）へ要確認",
+   "summary": "子育てについて保護者同士で話し合うワークショップで、子どもは同じ施設内で託児を受けられます。",
+   "tip": "託児を利用する場合は保育カードを事前に記入して当日持参する必要があります。定員16人のため早めの申し込みがおすすめです。",
+   "url": "https://www.city.isehara.kanagawa.jp/kosodate-portal/docs/2024070900105/",
+   "source": "伊勢原市公式（子育て情報ポータル）"
+  },
+  "aliases": [
+   "isehara-kosodate-workshop-2nd-jan2027"
+  ]
+ },
+ "odasaga-plaza-hajimete-yose": {
+  "ev": {
+   "id": "odasaga-plaza-hajimete-yose-0123",
+   "title": "おださがプラザへ行こう！はじめて寄席",
+   "category": "おでかけ",
+   "city": "相模原市",
+   "venue": "おださがプラザ（小田急相模原駅北口）",
+   "dates": [
+    "2027-01-23"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "13:30開場、14:00開演",
+   "age": "子ども向け・0歳から",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "全席自由　大人800円・子ども100円",
+   "reserve": "ticket",
+   "reserveNote": "チケットMove（オンライン・電話042-742-9999）またはおださがプラザ窓口で販売",
+   "summary": "落語をはじめて体験する子どもや家族向けに企画された寄席。",
+   "tip": "子ども料金100円と手頃で、落語入門にちょうど良い内容。",
+   "url": "https://hall-net.or.jp/05odasaga/event/9100/",
+   "source": "杜のホールはしもと公式サイト"
+  },
+  "aliases": [
+   "odasaga-plaza-hajimete-yose-0123"
+  ]
+ },
+ "yamato-dentoubunka-festival": {
+  "ev": {
+   "id": "yamato-dentoubunka-festival-0123",
+   "title": "第14回 やまと伝統文化フェスティバル",
+   "category": "お祭り",
+   "city": "大和市",
+   "venue": "大和市文化創造拠点シリウス メインホール・サブホール・ギャラリー等（予定）",
+   "dates": [
+    "2027-01-23"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "dateNote": "日付は例年実績・まとめサイト情報に基づく暫定情報のため要事前確認。",
+   "age": "幼児〜高校生（「やまと子ども伝統文化塾」生徒の発表会／見学は制限なし）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料（観覧）",
+   "reserve": "check",
+   "reserveNote": "日時・詳細が公式サイトでまだ確認できず。大和市伝統文化伝承事業実行委員会事務局（公益財団法人大和市スポーツ・よか・みどり財団 046-263-3100）に確認を推奨。",
+   "summary": "大和市内の子どもたちが詩吟・雅楽・能楽・茶道・華道・書道・箏・三味線・百人一首かるた等の稽古の成果を発表するお祭り。",
+   "tip": "着物姿の子どもたちの発表やお茶会など、和文化に触れる貴重な無料イベント。日程未確定のため直前に要確認。",
+   "url": "",
+   "source": "大和市伝統文化伝承事業実行委員会（事務局：公益財団法人大和市スポーツ・よか・みどり財団）"
+  },
+  "aliases": [
+   "yamato-dentoubunka-festival-0123"
+  ]
+ },
+ "zama-higashi-toy-hospital": {
+  "ev": {
+   "id": "zama-higashi-toy-hospital-0123",
+   "title": "東地区文化センター おもちゃ病院",
+   "category": "体験・工作",
+   "city": "座間市",
+   "venue": "東地区文化センター",
+   "dates": [
+    "2027-01-23"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "dateNote": "奇数月の第4土曜日開催",
+   "time": "10:00〜12:00（受付は11:30まで）",
+   "age": "小学生以下と保護者",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": null,
+   "fee": "修理無料（部品代等は実費の場合あり）",
+   "reserve": "check",
+   "summary": "座間市おもちゃドクターの会による出張おもちゃ病院。北地区文化センターとは別日程・別会場で開催。",
+   "tip": "北地区分が合わない場合の予備日程としても便利。",
+   "url": "https://www.city.zama.kanagawa.jp/kosodate/shien/network/1003117.html",
+   "source": "座間市公式サイト「ざまこそだてネットワーク」"
+  },
+  "aliases": [
+   "zama-higashi-toy-hospital-0123"
+  ]
+ },
+ "ebina-romancecar-hise-curator-tour": {
+  "ev": {
+   "id": "ebina-romancecar-hise-curator-tour-0124",
+   "title": "HiSE（10000形）学芸員解説ツアー",
+   "category": "室内・学び",
+   "city": "海老名市",
+   "venue": "ロマンスカーミュージアム",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "11:00、14:00の2回（各回45分・定員各20名）",
+   "age": "小学生以上（未就学児は保護者1名につき2名まで無料同伴可）",
+   "ages": [
+    "kinder",
+    "school"
+   ],
+   "free": false,
+   "fee": "1名1,000円（税込、別途入館料）",
+   "reserve": "none",
+   "reserveNote": "事前申込不要。当日入館後、体験型コンテンツ専用券売機でチケット購入。",
+   "summary": "学芸員がロマンスカーHiSEの魅力を解説してくれるガイドツアー。",
+   "tip": "小学生以上の子どもと一緒に専門家の解説で鉄道の知識を深められます。",
+   "url": "https://www.odakyu.jp/romancecarmuseum/news/curator_guide/",
+   "source": "ロマンスカーミュージアム（小田急電鉄）"
+  },
+  "aliases": [
+   "ebina-romancecar-hise-curator-tour-0124"
+  ]
+ },
+ "ebina-vinawalk-ehon-exchange": {
+  "ev": {
+   "id": "ebina-vinawalk-ehon-exchange-0124",
+   "title": "絵本交換会",
+   "category": "室内・学び",
+   "city": "海老名市",
+   "venue": "ビナウォーク5番館M2階 ビナまちリビング",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "12:00〜15:00",
+   "age": "絵本・児童書・図鑑のあるお子さん向け",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "参加無料",
+   "reserve": "none",
+   "reserveNote": "読まなくなった絵本等を1冊以上持参（5冊まで持ち帰り可、寄贈のみも可）",
+   "summary": "読まなくなった絵本を持ち寄って交換できる親子向けリユースイベント。",
+   "tip": "家の絵本を持っていくだけで参加でき、新しい絵本との出会いにもなります。",
+   "url": "https://www.odakyu-sc.com/vinawalk/eventcampaign/detail/266",
+   "source": "ビナウォーク（小田急SC開発）"
+  },
+  "aliases": [
+   "ebina-vinawalk-ehon-exchange-0124"
+  ]
+ },
+ "fujino-art-oyako-rokuro-workshop": {
+  "ev": {
+   "id": "fujino-art-oyako-rokuro-workshop-0124",
+   "title": "親子電動ろくろ体験ワークショップ",
+   "category": "体験・工作",
+   "city": "相模原市",
+   "venue": "藤野芸術の家（緑区小渕1826）",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "午前の部10:00〜12:00／午後の部14:00〜16:00（各定員4組）",
+   "age": "小学1年生〜6年生と保護者",
+   "ages": [
+    "school"
+   ],
+   "free": false,
+   "fee": "親子1組4,900円（材料費・焼成費込み）",
+   "reserve": "required",
+   "reserveNote": "電話（042-689-3030）で先着順予約",
+   "summary": "親子で電動ろくろを使って陶芸作品を作れる体験ワークショップ。",
+   "tip": "1組2〜4名まで参加でき、兄弟一緒でも楽しめる。完成品は後日受け取りか宅配。",
+   "url": "https://fujino-art.jp/event/potterswheel-workshop-forfamily2026",
+   "source": "藤野芸術の家公式サイト"
+  },
+  "aliases": [
+   "fujino-art-oyako-rokuro-workshop-0124"
+  ]
+ },
+ "yamato-izuminomori-kongun-watching": {
+  "ev": {
+   "id": "yamato-izuminomori-kongun-watching-0124",
+   "title": "野鳥と森の自然散策「小鳥たちの混群ウォッチング」",
+   "category": "自然・外遊び",
+   "city": "大和市",
+   "venue": "泉の森 しらかしのいえ 集合",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "9:20〜11:30（9:10受付開始）",
+   "age": "小学5年生以上",
+   "ages": [
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "required",
+   "reserveNote": "抽選制。申込締切2027年1月10日17:00、結果は1月15日までにメール通知。定員10名。",
+   "summary": "専門スタッフと一緒に、複数の鳥の種類が混ざって行動する「混群」を観察する探鳥会。",
+   "tip": "対象年齢が小5以上と高めなので、鳥好きな高学年の子にぴったり。",
+   "url": "https://docs.google.com/forms/d/1uNSor7D9Ot-EX61HBrFd2e9cqFVBfJG0tkbQjrOwd0g/edit",
+   "source": "公益財団法人大和市スポーツ・よか・みどり財団 しらかしのいえ"
+  },
+  "aliases": [
+   "yamato-izuminomori-kongun-watching-0124"
+  ]
+ },
+ "yamato-sirius-duo-stella-concert": {
+  "ev": {
+   "id": "yamato-sirius-duo-stella-concert-0124",
+   "title": "Duo Stella(デュオ ステラ) テラスコンサート",
+   "category": "室内・学び",
+   "city": "大和市",
+   "venue": "大和市立図書館 4階 健康テラス",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "13:30〜14:30（開場13:00）",
+   "age": "指定なし（先着40名）",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "reserveNote": "申込不要、先着40名",
+   "summary": "エレクトーンとフルートの演奏会。子どもに馴染みのある曲も演奏される。",
+   "tip": "テーマ・選曲が親しみやすく、小さな子ども連れでも楽しめそう。先着順なので早めの来場が安心。",
+   "url": "https://yamato-bunka.jp/library/2026/014149.html",
+   "source": "大和市立図書館"
+  },
+  "aliases": [
+   "yamato-sirius-duo-stella-concert-0124"
+  ]
+ },
+ "yamato-sirius-eigo-ehon-ohanashikai": {
+  "ev": {
+   "id": "yamato-sirius-eigo-ehon-ohanashikai-0124",
+   "title": "ボランティアによる英語絵本のおはなし会",
+   "category": "室内・学び",
+   "city": "大和市",
+   "venue": "大和市立図書館 3階こども図書館「おはなしのへや」",
+   "dates": [
+    "2027-01-24"
+   ],
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "time": "14:00〜",
+   "age": "乳幼児〜小学生と保護者",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "reserveNote": "申込不要、直接会場へ",
+   "summary": "ボランティアによる英語絵本の読み聞かせ会。保護者同伴が条件。",
+   "tip": "英語に親しむ最初の一歩として気軽に参加できる無料イベント。",
+   "url": "https://yamato-bunka.jp/library/2026/013833.html",
+   "source": "大和市立図書館"
+  },
+  "aliases": [
+   "yamato-sirius-eigo-ehon-ohanashikai-0124"
+  ]
+ },
+ "atsugi-rokuyasai-daruma": {
+  "ev": {
+   "id": "atsugi-rokuyasai-daruma-2027",
+   "title": "六夜祭・だるま市",
+   "category": "お祭り",
+   "city": "厚木市",
+   "venue": "浅間山七沢神社ふもと（厚木市七沢1210付近）",
+   "dates": [
+    "2027-01-26"
+   ],
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "dateNote": "毎年1月26日開催",
+   "time": "要確認",
+   "age": "全年齢",
+   "ages": [
+    "baby",
+    "kinder",
+    "school"
+   ],
+   "free": true,
+   "fee": "参拝無料（屋台の飲食等は別途）",
+   "reserve": "none",
+   "summary": "七沢神社ふもとの小さな路地に屋台が並ぶ、相州だるまを求める人で賑わう地域の祭礼です。",
+   "tip": "規模は小さめですが参道の屋台巡りが子どもも楽しめます。駐車場は広沢寺前駐車場（無料）、最寄りバス停は「広沢寺温泉入口」。",
+   "url": "https://www.atsugi-kankou.jp/soshiki/atsugi-ta/rokuyasai.html",
+   "source": "あつぎ観光なび（東丹沢七沢観光案内所）"
+  },
+  "aliases": [
+   "atsugi-rokuyasai-daruma-2027"
+  ]
+ },
+ "yamato-sirius-tanjoubi-tegata": {
+  "ev": {
+   "id": "yamato-sirius-tanjoubi-tegata-0126",
+   "title": "たんじょうび手形をとろう",
+   "category": "体験・工作",
+   "city": "大和市",
+   "venue": "大和市文化創造拠点シリウス 屋内こども広場 多目的室",
+   "dates": [
+    "2027-01-26"
+   ],
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "time": "10:00〜11:00",
+   "age": "2026年1月生まれ（1歳）・2025年1月生まれ（2歳）と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "closed",
+   "reserveNote": "申込期間は2026年12月14日〜18日で既に終了。定員10組。",
+   "summary": "手形をとる記念制作と、みんなでお祝いするお誕生会。",
+   "tip": "申込は既に締め切られていますが、キャンセル枠が出る可能性もあります。汚れてもよい服や着替えの持参を。",
+   "url": "https://yamato-bunka.jp/plaza/2026/014067.html",
+   "source": "大和市文化創造拠点シリウス 屋内こども広場"
+  },
+  "aliases": [
+   "yamato-sirius-tanjoubi-tegata-0126"
+  ]
+ },
+ "zama-pokkapoka-salon": {
+  "ev": {
+   "id": "zama-pokkapoka-salon-0126",
+   "title": "子育てサロン ぽっかぽか（北地区文化センター）",
+   "category": "室内・学び",
+   "city": "座間市",
+   "venue": "北地区文化センター",
+   "dates": [
+    "2027-01-26"
+   ],
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "dateNote": "毎月第4火曜",
+   "time": "10:30〜11:45",
+   "age": "乳幼児〜未就学児と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "自由遊びと保護者同士の交流ができる子育てサロン。",
+   "tip": "予約不要でふらっと立ち寄れる室内の遊び場。",
+   "url": "https://www.city.zama.kanagawa.jp/kosodate/shien/network/1003117.html",
+   "source": "座間市公式サイト「ざまこそだてネットワーク」"
+  },
+  "aliases": [
+   "zama-pokkapoka-salon-0126"
+  ]
+ },
+ "atsugi-library-ohizani-dakko-jan2027": {
+  "ev": {
+   "id": "atsugi-library-ohizani-dakko-jan2027",
+   "title": "おひざにだっこのおはなし会（1月）",
+   "category": "室内・学び",
+   "city": "厚木市",
+   "venue": "厚木市立中央図書館 3階視聴覚ホール（厚木シティプラザ3階）",
+   "dates": [
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "time": "10:30〜11:00／11:30〜12:00（各日2回、内容は同じ）",
+   "age": "1〜4歳と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "reserveNote": "事前申込不要、当日会場へ直接",
+   "summary": "1〜4歳頃の小さな子ども向けに、絵本の読み聞かせやわらべうたを楽しむ中央図書館の定例おはなし会です。",
+   "tip": "同じ内容が1日2回あるので、下の子のお昼寝時間などに合わせて空いていそうな回を選ぶとゆったり過ごせます。",
+   "url": "https://www.city.atsugi.kanagawa.jp/kosodate/asobu_manabu/oyako_event/55212.html",
+   "source": "厚木市公式"
+  },
+  "aliases": [
+   "atsugi-library-ohizani-dakko-jan2027"
+  ]
+ },
+ "ayase-hiyoko-salon-setsubun": {
+  "ev": {
+   "id": "ayase-hiyoko-salon-setsubun-0128",
+   "title": "子育てサロン「ひよこサロン」〜節分〜",
+   "category": "体験・工作",
+   "city": "綾瀬市",
+   "venue": "綾瀬市立中央公民館",
+   "dates": [
+    "2027-01-28"
+   ],
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "time": "10:00〜11:00",
+   "age": "未就学児と保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": true,
+   "fee": "無料",
+   "reserve": "none",
+   "summary": "節分をテーマにした製作・ふれあい遊びを楽しめる子育てサロン。",
+   "tip": "予約不要・無料。季節行事を親子で体験できる。",
+   "url": "https://www.city.ayase.kanagawa.jp/kosodate/eventjoho/eventichiran/25495.html",
+   "source": "綾瀬市公式サイト 子育てイベント情報"
+  },
+  "aliases": [
+   "ayase-hiyoko-salon-setsubun-0128"
+  ]
+ },
+ "isehara-kururin-birthday-jan": {
+  "ev": {
+   "id": "isehara-kururin-birthday-jan",
+   "title": "子育て支援センター「クルリンにじっこひろば」誕生会",
+   "category": "室内・学び",
+   "city": "伊勢原市",
+   "venue": "子育て支援センター クルリンにじっこひろば（市役所分庁舎こどもみらいプラザ2階）",
+   "dates": [
+    "2027-01-28"
+   ],
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "age": "乳幼児とその保護者",
+   "ages": [
+    "baby",
+    "kinder"
+   ],
+   "free": null,
+   "fee": "要確認",
+   "reserve": "check",
+   "summary": "誕生月の子に誕生カードを贈り、みんなでお祝いする会。",
+   "tip": "お誕生月の子をみんなでお祝いしてもらえるほっこり企画。",
+   "url": "https://www.city.isehara.kanagawa.jp/kosodate-portal/docs/2024030100064/",
+   "source": "伊勢原市子育てポータル"
+  },
+  "aliases": [
+   "isehara-kururin-birthday-jan"
+  ]
+ },
+ "yamato-aeon-oyako-happyday": {
+  "ev": {
+   "id": "yamato-aeon-oyako-happyday-0129",
+   "title": "親子で楽しむハッピーDAY（ベビーヨガ・手遊び・お正月絵馬作り）",
+   "category": "室内・学び",
+   "city": "大和市",
+   "venue": "イオンモール大和 1F ウォーターコート",
+   "dates": [
+    "2027-01-29"
+   ],
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "time": "10:30〜11:30",
+   "age": "未就園児と保護者",
+   "ages": [
+    "baby"
+   ],
+   "free": false,
+   "fee": "お子さま1人税込700円（兄弟・双子は1,400円）",
+   "reserve": "required",
+   "reserveNote": "定員20名（先着）。講師インスタグラム（@kaede_baby_yoga.0411）へDMで氏名・子の名前と月齢等を送って申込。空きがあれば当日参加も可。",
+   "summary": "親子ふれあい遊び、手遊び、ハイハイレース、お正月絵馬作り、誕生日月の子へのミニお祝いなどを行う未就園児向けプログラム。",
+   "tip": "1月後半は数少ない未就園児向け室内プログラムの一つ。インスタDMでの申込みという点に注意。",
+   "url": "https://yamato.aeonmall.jp/event/495b6ed7-af95-4b46-827a-188c47dd5d20",
+   "source": "イオンモール大和"
+  },
+  "aliases": [
+   "yamato-aeon-oyako-happyday-0129"
   ]
  }
 }
